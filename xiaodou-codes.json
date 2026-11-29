@@ -1,7 +1,75 @@
 {
-  "lastUpdated": "2026-11-29 08:45 北京时间",
-  "lastSinceId": "2126836549014933668",
+  "lastUpdated": "2026-11-29 19:51 北京时间",
+  "lastSinceId": "2127005901605540021",
   "codes": [
+    {
+      "code": "UDSW4H",
+      "postId": "2127005871423246801",
+      "author": "xiaoobtc",
+      "postUrl": "https://x.com/xiaoobtc/status/2127005871423246801",
+      "postedAt": "2026-11-29 19:44:52 北京时间",
+      "postedAtUtc": "2026-11-29T11:44:52.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "7ZS5KH",
+      "postId": "2127005002468303032",
+      "author": "xxxdemo9",
+      "postUrl": "https://x.com/xxxdemo9/status/2127005002468303032",
+      "postedAt": "2026-11-29 19:41:25 北京时间",
+      "postedAtUtc": "2026-11-29T11:41:25.000Z",
+      "replyCount": 0,
+      "status": "maybe_available"
+    },
+    {
+      "code": "M-UCVQRX",
+      "postId": "2127001135903113704",
+      "author": "Pei33f",
+      "postUrl": "https://x.com/Pei33f/status/2127001135903113704",
+      "postedAt": "2026-11-29 19:26:03 北京时间",
+      "postedAtUtc": "2026-11-29T11:26:03.000Z",
+      "replyCount": 0,
+      "status": "maybe_used",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-UCVQRX",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-UCVQRX",
+      "expires": "2026-12-01 10:44"
+    },
+    {
+      "code": "UCVQRX",
+      "postId": "2127001135903113704",
+      "author": "Pei33f",
+      "postUrl": "https://x.com/Pei33f/status/2127001135903113704",
+      "postedAt": "2026-11-29 19:26:03 北京时间",
+      "postedAtUtc": "2026-11-29T11:26:03.000Z",
+      "replyCount": 0,
+      "status": "maybe_used",
+      "expires": "2026-12-01 10:44"
+    },
+    {
+      "code": "M-SEL2YL",
+      "postId": "2126992903906152806",
+      "author": "syngji245370",
+      "postUrl": "https://x.com/syngji245370/status/2126992903906152806",
+      "postedAt": "2026-11-29 18:53:20 北京时间",
+      "postedAtUtc": "2026-11-29T10:53:20.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "officialUrl": "https://activity.doubao.com/ug/invite-share/M-SEL2YL",
+      "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-SEL2YL",
+      "expires": "2026-12-01 18:21"
+    },
+    {
+      "code": "SEL2YL",
+      "postId": "2126992903906152806",
+      "author": "syngji245370",
+      "postUrl": "https://x.com/syngji245370/status/2126992903906152806",
+      "postedAt": "2026-11-29 18:53:20 北京时间",
+      "postedAtUtc": "2026-11-29T10:53:20.000Z",
+      "replyCount": 0,
+      "status": "maybe_available",
+      "expires": "2026-12-01 18:21"
+    },
     {
       "code": "KCKAT2",
       "postId": "2126836549014933668",
@@ -495,8 +563,8 @@
       "postUrl": "https://x.com/peng_xun/status/2126242317350944792",
       "postedAt": "2026-11-27 17:10:46 北京时间",
       "postedAtUtc": "2026-11-27T09:10:46.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "officialUrl": "https://activity.doubao.com/ug/invite-share/M-Z5U953",
       "note": "官方邀请页 https://activity.doubao.com/ug/invite-share/M-Z5U953",
       "expires": "2026-11-29 17:01"
@@ -508,8 +576,8 @@
       "postUrl": "https://x.com/peng_xun/status/2126242317350944792",
       "postedAt": "2026-11-27 17:10:46 北京时间",
       "postedAtUtc": "2026-11-27T09:10:46.000Z",
-      "replyCount": 0,
-      "status": "maybe_available",
+      "replyCount": 1,
+      "status": "maybe_used",
       "expires": "2026-11-29 17:01"
     },
     {
