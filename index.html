@@ -1804,7 +1804,7 @@ body.tw-modal-open{overflow:hidden}
  *   tier 100=权威, 50=推荐, 20=实用
  */
 window.TOKEN_WORKBENCH_DATA = {
-  "lastUpdated": "2026-12-03T00:25:46+08:00",
+  "lastUpdated": "2026-12-04T00:21:33+08:00",
   "nextCheck": "每日 09:00 自动搜索更新",
   "offers": [
     {
@@ -3768,6 +3768,36 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-03",
       "statusTag": "active",
       "image": "img__featherless-ai.webp"
+    },
+    {
+      "id": "axforge",
+      "provider": "AxForge",
+      "title": "新账号每 30 天 300 万 Serverless Tokens",
+      "type": "LLM API",
+      "quota": "每个新账号每 30 天 300 万 serverless tokens（完成卡片验证后解锁，验证不扣费）",
+      "quotaTier": 50,
+      "cadence": "每 30 天",
+      "claimMethod": "在 axforge.ai 注册账号，完成卡片验证（不产生扣费）后自动获得免费额度；用 OpenAI 兼容 API（api.axforge.ai/v1）直接调用",
+      "url": "https://axforge.ai/",
+      "deadline": null,
+      "deadlineText": "官方标注为 launch offer，条款允许平台通知后调整",
+      "requirements": [
+        "卡片验证（不扣费）",
+        "欧盟 Stockholm 区域"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://axforge.ai/pricing",
+      "tags": [
+        "OpenAI 兼容",
+        "欧盟",
+        "Serverless",
+        "开源模型"
+      ],
+      "notes": "2026-12-04 复核：官方定价页与 Quickstart 均确认每 30 天 300 万免费 tokens；免费模型含 Qwen3.8 27B、Qwen3.8 Flash Next、GLM-5.3-Flash、MiMo-V2.6-Flash；免费层 120 次/分钟、1 并发，网页搜索限付费档。",
+      "statusTag": "active",
+      "discoveredAt": "2026-12-04",
+      "image": "img__axforge.webp"
     }
   ],
   "resources": [
@@ -5376,7 +5406,7 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "2026-11-29 复核官网：已赞助 1197+ 个开源项目，自动审核通过后发放实例，机房位于美国休斯顿，自有 AS 网络，100% 在线 SLA。",
       "discoveredAt": "2026-11-29",
       "statusTag": "active",
-      "image": "th__ai-project.webp"
+      "image": "img__res-dartnode.webp"
     },
     {
       "id": "res-vtexs",
@@ -5407,7 +5437,7 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "2026-11-29 收录：人工审核较慢（约 1-2 周），通过后按项目需求分配实例，之后可提交升级申请；申请材料需如实填写，抄袭他人项目会被拒绝。",
       "discoveredAt": "2026-11-29",
       "statusTag": "active",
-      "image": "th__ai-project.webp"
+      "image": "img__res-vtexs.webp"
     },
     {
       "id": "dartnode",
@@ -5437,7 +5467,67 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "机房位于美国休斯顿，已赞助 1197 个以上开源项目；自动审核通过后发放免费实例，保留 README 标注即持续有效。",
       "discoveredAt": "2026-11-30",
       "statusTag": "active",
-      "image": "th__ai-project.webp"
+      "image": "img__dartnode.webp"
+    },
+    {
+      "id": "daytona",
+      "provider": "Daytona",
+      "title": "AI 代码云沙箱：新账号送 $200 算力额度",
+      "type": "云主机",
+      "quota": "新账号 $200 一次性算力赠金（约可跑 1200 小时 2核4GB 沙箱）；前 5 GiB 存储免费",
+      "quotaTier": 50,
+      "cadence": "一次性",
+      "claimMethod": "打开 daytona.io 注册账号并完成邮箱验证，新账号自动获得 $200 算力额度，无需绑卡；用 Python/TS/Ruby/Go SDK 创建沙箱按秒计费",
+      "url": "https://daytona.io/",
+      "deadline": null,
+      "deadlineText": "官方未写截止日；赠金为一次性，用完后按量付费",
+      "requirements": [
+        "邮箱注册",
+        "免绑卡"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://aifree.dev/offer/daytona-free-compute-credits",
+      "tags": [
+        "沙箱",
+        "免绑卡",
+        "Agent 运行",
+        "按秒计费"
+      ],
+      "notes": "2026-12-04 复核：官方定价页标注 $200 免费算力、免信用卡；免费额度仅限 CPU 沙箱，不可用于 GPU 沙箱；按预留资源计费，闲置沙箱也消耗额度，用完记得归档或删除。",
+      "statusTag": "active",
+      "discoveredAt": "2026-12-04",
+      "image": "img__daytona.webp"
+    },
+    {
+      "id": "e2b",
+      "provider": "E2B",
+      "title": "Agent 代码沙箱：注册送 $100 赠金",
+      "type": "云主机",
+      "quota": "Hobby 免费档一次性 $100 额度，免信用卡；单沙箱最长连续运行 1 小时，最多 20 并发、10 GiB 存储、最高 8 vCPU/8 GiB",
+      "quotaTier": 50,
+      "cadence": "一次性",
+      "claimMethod": "在 e2b.dev 注册账号，Hobby 档无需信用卡即赠 $100 额度；额度用尽后按秒计费，暂停后不计费但保留状态",
+      "url": "https://e2b.dev/",
+      "deadline": null,
+      "deadlineText": "赠金一次性，用完后按量计费",
+      "requirements": [
+        "邮箱注册",
+        "免信用卡"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://aitujian.cn/deals.html",
+      "tags": [
+        "沙箱",
+        "免信用卡",
+        "Agent",
+        "Firecracker"
+      ],
+      "notes": "2026-12-04 复核：E2B 为 Firecracker 微虚拟机沙箱，专为 AI Agent 跑代码设计，适合代码解释器与自动化评测场景。",
+      "statusTag": "active",
+      "discoveredAt": "2026-12-04",
+      "image": "img__e2b.webp"
     }
   ],
   "githubTrending": [
@@ -5469,9 +5559,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "elementalsouls/Claude-BugHunter",
       "language": "Python",
-      "stars": 32682,
-      "forks": 3275,
-      "gain": 1593,
+      "stars": 34054,
+      "forks": 3347,
+      "gain": 1418,
       "description": "Claude Code 漏洞挖掘技能包：84 个技能、15 个斜杠命令、覆盖 24 类漏洞的 681 份公开报告模式，并含企业身份与基础设施攻击矩阵。",
       "url": "https://github.com/elementalsouls/Claude-BugHunter",
       "discoveredAt": "2026-11-23",
@@ -5487,9 +5577,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "obra/superpowers",
       "language": "Shell",
-      "stars": 331123,
-      "forks": 29635,
-      "gain": 975,
+      "stars": 332020,
+      "forks": 29706,
+      "gain": 906,
       "description": "智能体技能框架与软件开发方法论，提供可组合技能与规范化工作流，帮助编码代理按流程完成工程任务。",
       "url": "https://github.com/obra/superpowers",
       "discoveredAt": "2026-11-23",
@@ -5505,9 +5595,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "HKUDS/CLI-Anything",
       "language": "Python",
-      "stars": 69776,
-      "forks": 6550,
-      "gain": 578,
+      "stars": 70347,
+      "forks": 6600,
+      "gain": 588,
       "description": "让所有软件原生支持智能体的命令行框架，通过 CLI-Hub 将桌面与专业软件封装为可调用工具。",
       "url": "https://github.com/HKUDS/CLI-Anything",
       "discoveredAt": "2026-11-23",
@@ -5523,9 +5613,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "jingyaogong/minimind",
       "language": "Python",
-      "stars": 74689,
-      "forks": 9907,
-      "gain": 557,
+      "stars": 75197,
+      "forks": 9963,
+      "gain": 512,
       "description": "两小时从零训练 64M 参数小模型的完整教程与代码，覆盖数据、预训练、监督微调与评估。",
       "url": "https://github.com/jingyaogong/minimind",
       "discoveredAt": "2026-11-23",
@@ -5541,9 +5631,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "cursor/plugins",
       "language": "TypeScript",
-      "stars": 20993,
-      "forks": 2498,
-      "gain": 232,
+      "stars": 21298,
+      "forks": 2525,
+      "gain": 287,
       "description": "Cursor 插件规范与官方插件集合，展示如何为编辑器扩展智能体能力。",
       "url": "https://github.com/cursor/plugins",
       "discoveredAt": "2026-11-23",
@@ -5559,9 +5649,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "firecrawl/firecrawl",
       "language": "TypeScript",
-      "stars": 215027,
-      "forks": 11460,
-      "gain": 842,
+      "stars": 216009,
+      "forks": 11519,
+      "gain": 969,
       "description": "为智能体提供搜索、抓取与结构化抽取的知识基础设施，把网页转成 LLM 可用的数据。",
       "url": "https://github.com/firecrawl/firecrawl",
       "discoveredAt": "2026-11-23",
@@ -5577,9 +5667,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "nginx/nginx",
       "language": "C",
-      "stars": 34225,
-      "forks": 8690,
-      "gain": 130,
+      "stars": 34324,
+      "forks": 8692,
+      "gain": 119,
       "description": "NGINX 开源官方仓库，高性能 Web 服务器与反向代理。",
       "url": "https://github.com/nginx/nginx",
       "discoveredAt": "2026-11-23",
@@ -5594,9 +5684,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "openvinotoolkit/openvino",
       "language": "C++",
-      "stars": 13559,
-      "forks": 4035,
-      "gain": 157,
+      "stars": 13697,
+      "forks": 4047,
+      "gain": 128,
       "description": "英特尔开源 AI 推理优化与部署工具套件，支持跨硬件加速。",
       "url": "https://github.com/openvinotoolkit/openvino",
       "discoveredAt": "2026-11-23",
@@ -5612,9 +5702,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "cathrynlavery/diagram-design",
       "language": "HTML",
-      "stars": 77632,
-      "forks": 5413,
-      "gain": 807,
+      "stars": 78390,
+      "forks": 5451,
+      "gain": 761,
       "description": "面向 Claude Code、Codex 等编码助手的编辑级图表设计技能，生成更专业的架构与流程示意图。",
       "url": "https://github.com/cathrynlavery/diagram-design",
       "discoveredAt": "2026-11-23",
@@ -5630,9 +5720,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "mjmirza/app-store-compliance",
       "language": "Shell",
-      "stars": 10457,
-      "forks": 874,
-      "gain": 395,
+      "stars": 10849,
+      "forks": 884,
+      "gain": 399,
       "description": "开源审核手册与技能，帮助应用规避 App Store 与 Google Play 常见拒绝理由。",
       "url": "https://github.com/mjmirza/app-store-compliance",
       "discoveredAt": "2026-11-23",
@@ -5648,9 +5738,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "Tracer-Cloud/opensre",
       "language": "Python",
-      "stars": 17504,
-      "forks": 2390,
-      "gain": 303,
+      "stars": 17895,
+      "forks": 2410,
+      "gain": 366,
       "description": "面向 CI/CD 可靠性的开源智能体，自动诊断与修复流水线故障。",
       "url": "https://github.com/Tracer-Cloud/opensre",
       "discoveredAt": "2026-11-23",
@@ -5666,9 +5756,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "toeverything/AFFiNE",
       "language": "TypeScript",
-      "stars": 81583,
-      "forks": 6121,
-      "gain": 466,
+      "stars": 82003,
+      "forks": 6150,
+      "gain": 448,
       "description": "集文档、白板与数据库于一体的开源知识协作工具，可替代 Notion 与 Miro。",
       "url": "https://github.com/toeverything/AFFiNE",
       "discoveredAt": "2026-11-23",
@@ -5684,9 +5774,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "XiaoYouChR/Ghost-Downloader-3",
       "language": "Python",
-      "stars": 23273,
-      "forks": 1632,
-      "gain": 771,
+      "stars": 24089,
+      "forks": 1699,
+      "gain": 834,
       "description": "开源下载器集大成者，支持多站点、多协议与批量任务管理。",
       "url": "https://github.com/XiaoYouChR/Ghost-Downloader-3",
       "discoveredAt": "2026-11-23",
@@ -5701,9 +5791,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "backnotprop/plannotator",
       "language": "TypeScript",
-      "stars": 16161,
-      "forks": 1427,
-      "gain": 1222,
+      "stars": 16310,
+      "forks": 1390,
+      "gain": 1177,
       "description": "智能体工作区：在同一界面规划、评审与跟踪多个编码代理任务，保持对进度的掌控。",
       "url": "https://github.com/backnotprop/plannotator",
       "discoveredAt": "2026-11-23",
@@ -5719,9 +5809,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "google-labs-code/stitch-skills",
       "language": "TypeScript",
-      "stars": 15538,
-      "forks": 1855,
-      "gain": 399,
+      "stars": 16015,
+      "forks": 1843,
+      "gain": 2668,
       "description": "配合 Stitch MCP 服务器使用的 Agent Skills 库，用于生成和编辑界面设计稿。",
       "url": "https://github.com/google-labs-code/stitch-skills",
       "discoveredAt": "2026-11-23",
@@ -5730,8 +5820,8 @@ window.TOKEN_WORKBENCH_DATA = {
         "MCP",
         "AI Agent"
       ],
-      "rankToday": 9,
-      "notes": "同一仓库今日榜第 11、本周榜第 2，已合并为一条。 GitHub 官方数据：今日榜第 9、本周榜第 2，已合并为一条。"
+      "rankToday": 11,
+      "notes": "同一仓库今日榜第 11、本周榜第 2，已合并为一条。"
     },
     {
       "id": "weekly-googlechrome-modern-web-guidance",
@@ -5739,9 +5829,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "GoogleChrome/modern-web-guidance-src",
       "language": "TypeScript",
-      "stars": 12356,
-      "forks": 806,
-      "gain": 1487,
+      "stars": 12486,
+      "forks": 785,
+      "gain": 1420,
       "description": "Chrome 团队维护的现代 Web 开发指南源，让编码代理持续遵循最新浏览器最佳实践。",
       "url": "https://github.com/GoogleChrome/modern-web-guidance-src",
       "discoveredAt": "2026-11-23",
@@ -5757,9 +5847,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "alibaba/open-code-review",
       "language": "Go",
-      "stars": 57854,
-      "forks": 4672,
-      "gain": 1761,
+      "stars": 58006,
+      "forks": 4631,
+      "gain": 1678,
       "description": "阿里巴巴开源的混合架构代码审查智能体，强调安全、快速与大规模实战。",
       "url": "https://github.com/alibaba/open-code-review",
       "discoveredAt": "2026-11-23",
@@ -5775,9 +5865,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "mvanhorn/last30days-skill",
       "language": "Python",
-      "stars": 79360,
-      "forks": 7210,
-      "gain": 691,
+      "stars": 80048,
+      "forks": 7367,
+      "gain": 4684,
       "description": "智能体技能：聚合 Reddit、X、YouTube、HN 等近 30 天内容，自动调研任意主题并生成报告。",
       "url": "https://github.com/mvanhorn/last30days-skill",
       "discoveredAt": "2026-11-23",
@@ -5795,9 +5885,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "ChromeDevTools/chrome-devtools-mcp",
       "language": "TypeScript",
-      "stars": 60171,
-      "forks": 4849,
-      "gain": 969,
+      "stars": 60326,
+      "forks": 4855,
+      "gain": 922,
       "description": "把 Chrome DevTools 暴露为 MCP 工具，供编码代理调试页面、检查网络与性能。",
       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
       "discoveredAt": "2026-11-23",
@@ -5813,9 +5903,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "tradermonty/claude-trading-skills",
       "language": "Python",
-      "stars": 9468,
-      "forks": 1553,
-      "gain": 1116,
+      "stars": 9607,
+      "forks": 1529,
+      "gain": 1076,
       "description": "面向股票投资者与交易者的 Claude Code 技能集，涵盖市场分析、选股与风险管理。",
       "url": "https://github.com/tradermonty/claude-trading-skills",
       "discoveredAt": "2026-11-23",
@@ -5831,9 +5921,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "ag-ui-protocol/ag-ui",
       "language": "TypeScript",
-      "stars": 22468,
-      "forks": 2114,
-      "gain": 883,
+      "stars": 22550,
+      "forks": 2070,
+      "gain": 808,
       "description": "AG-UI 智能体与前端交互协议，标准化事件流与状态同步。",
       "url": "https://github.com/ag-ui-protocol/ag-ui",
       "discoveredAt": "2026-11-23",
@@ -5849,9 +5939,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "meta/astryx",
       "language": "TypeScript",
-      "stars": 34404,
-      "forks": 2680,
-      "gain": 1529,
+      "stars": 34654,
+      "forks": 2696,
+      "gain": 1429,
       "description": "Meta 开源的可完全定制、面向智能体的设计系统。",
       "url": "https://github.com/meta/astryx",
       "discoveredAt": "2026-11-23",
@@ -5867,9 +5957,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "pookjw/HermesEnabler",
       "language": "Objective-C",
-      "stars": 2751,
+      "stars": 2775,
       "forks": 217,
-      "gain": 253,
+      "gain": 251,
       "description": "让任意 Apple Watch 设备启用 Hermès 表盘的开源工具。",
       "url": "https://github.com/pookjw/HermesEnabler",
       "discoveredAt": "2026-11-23",
@@ -5884,9 +5974,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "we-promise/sure",
       "language": "Ruby",
-      "stars": 18790,
-      "forks": 1612,
-      "gain": 1015,
+      "stars": 18955,
+      "forks": 1609,
+      "gain": 945,
       "description": "面向所有人的开源个人理财应用，支持协作与多平台。",
       "url": "https://github.com/we-promise/sure",
       "discoveredAt": "2026-11-23",
@@ -5901,9 +5991,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "dream-num/univer",
       "language": "TypeScript",
-      "stars": 32387,
-      "forks": 2857,
-      "gain": 826,
+      "stars": 32468,
+      "forks": 2852,
+      "gain": 731,
       "description": "Univer Office SDK：用开源套件构建自己的 AI 办公应用，支持编辑、表格与协作。",
       "url": "https://github.com/dream-num/univer",
       "discoveredAt": "2026-11-23",
@@ -5919,9 +6009,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "kajisho5/ffmpeg-skill",
       "language": "Python",
-      "stars": 13608,
-      "forks": 1082,
-      "gain": 2804,
+      "stars": 13935,
+      "forks": 1095,
+      "gain": 2675,
       "description": "本地视频编辑技能，为编码代理提供 42 个 FFmpeg 工具与机器可读接口。",
       "url": "https://github.com/kajisho5/ffmpeg-skill",
       "discoveredAt": "2026-11-23",
@@ -5937,9 +6027,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "today",
       "fullName": "zhouxiaoka/autoclip",
       "language": "Python",
-      "stars": 20770,
-      "forks": 2915,
-      "gain": 793,
+      "stars": 21433,
+      "forks": 2978,
+      "gain": 702,
       "description": "AutoClip：一个链接一键出片的开源 AI 视频剪辑桌面工具，自动切片长视频并生成字幕、封面与发布文案。",
       "url": "https://github.com/zhouxiaoka/autoclip",
       "discoveredAt": "2026-11-23",
@@ -6855,9 +6945,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "n8n-io/nod",
       "language": "TypeScript",
-      "stars": 6145,
-      "forks": 895,
-      "gain": 2504,
+      "stars": 6454,
+      "forks": 937,
+      "gain": 2709,
       "description": "n8n 出品的开源个人智能体：拥有自己的「电脑」，能追发票、准备通话、在真实网站上取消试用，行动前会先征求你的同意；在本地运行，模型自选。",
       "url": "https://github.com/n8n-io/nod",
       "discoveredAt": "2026-11-29",
@@ -6876,9 +6966,9 @@ window.TOKEN_WORKBENCH_DATA = {
       "period": "week",
       "fullName": "obsidianmd/obsidian-skills",
       "language": "Shell",
-      "stars": 55785,
-      "forks": 3949,
-      "gain": 1935,
+      "stars": 56019,
+      "forks": 3956,
+      "gain": 2082,
       "description": "教智能体使用 Obsidian 及 Markdown、Bases、JSON Canvas 等开放格式，让 Agent 直接读写笔记库。",
       "url": "https://github.com/obsidianmd/obsidian-skills",
       "discoveredAt": "2026-11-30",
@@ -6889,6 +6979,27 @@ window.TOKEN_WORKBENCH_DATA = {
       ],
       "notes": "GitHub Trending 本周榜第 13，Shell 语言，54895 stars / 3904 forks / 周增 1179；今日榜未上榜，已合并为一条。",
       "image": "img__obsidianmd-obsidian-skills.webp"
+    },
+    {
+      "id": "weekly-jiwoochris-artex-global",
+      "rank": 16,
+      "period": "week",
+      "fullName": "jiwoochris/artex-global",
+      "language": "Go",
+      "stars": 5726,
+      "forks": 4295,
+      "gain": 658,
+      "description": "ARTEX 全球版：LLM 多智能体自主渗透测试框架，英语默认、可切换韩/中/西/日，仅限授权防御与检测用途（上游 Autumn-27/ARTEX，AGPL-3.0）。",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "discoveredAt": "2026-12-04",
+      "tags": [
+        "AI Agent",
+        "安全",
+        "渗透测试",
+        "多语言"
+      ],
+      "notes": "GitHub Trending 周榜第 16（2026-12-04 抓取）：5,726 stars / 4,295 forks / 本周 +658 stars。",
+      "image": "img__weekly-jiwoochris-artex-global.webp"
     }
   ],
   "skills": [
@@ -9309,6 +9420,210 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-03",
       "status": "active",
       "image": "img__sk-archify.webp"
+    },
+    {
+      "id": "sk-agent-video-toolkit",
+      "name": "agent-video-toolkit",
+      "repo": "digitalsamba/agent-video-toolkit",
+      "category": "多媒体 / 视频制作",
+      "desc": "agent 驱动的全流程视频制作技能集，18 个技能覆盖 ffmpeg 编码、Playwright 录屏、ElevenLabs 配音、Remotion 合成、MoviePy 剪辑、LTX-2/ACE-Step 生成、RunPod GPU 编排与 Ideogram 4 图像，从一句话到成片一条龙。",
+      "install": "git clone 仓库后在 Claude Code 中运行 /setup 配置、/video 出片",
+      "url": "https://github.com/digitalsamba/agent-video-toolkit",
+      "sourceUrl": "https://github.com/digitalsamba/agent-video-toolkit",
+      "installs": 41200,
+      "tier": 50,
+      "tags": [
+        "视频制作",
+        "技能包",
+        "ffmpeg",
+        "Remotion"
+      ],
+      "notes": "skills.sh 索引 41.2K 综合安装，MIT 协议，2026-11-30 有提交。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-agent-video-toolkit.webp"
+    },
+    {
+      "id": "sk-claude-software-skills",
+      "name": "Claude Software Skills",
+      "repo": "miles990/claude-software-skills",
+      "category": "软件工程",
+      "desc": "软件工程技能合集，56 个技能覆盖编码、测试、评审等开发全流程，skills.sh 综合安装 7,253。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/miles990/claude-software-skills",
+      "sourceUrl": "https://github.com/miles990/claude-software-skills",
+      "installs": 7253,
+      "tier": 50,
+      "tags": [
+        "软件工程",
+        "技能合集"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录，仓库经 GitHub REST API 可达性核验。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-claude-software-skills.webp"
+    },
+    {
+      "id": "sk-factory-plugins",
+      "name": "Factory Plugins",
+      "repo": "factory-ai/factory-plugins",
+      "category": "插件市场",
+      "desc": "Factory 官方插件市场，37 个插件、综合安装 5,320，为 AI 编程代理提供官方扩展入口。",
+      "install": "在 Factory 插件市场选择插件安装",
+      "url": "https://github.com/factory-ai/factory-plugins",
+      "sourceUrl": "https://github.com/factory-ai/factory-plugins",
+      "installs": 5320,
+      "tier": 50,
+      "tags": [
+        "插件市场",
+        "官方"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录，官方插件市场。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-factory-plugins.webp"
+    },
+    {
+      "id": "sk-blender-skills",
+      "name": "Blender Product Skills",
+      "repo": "kevinbadi/blender-skills",
+      "category": "3D 设计",
+      "desc": "Blender 3D 与相机工作流技能，16 个技能、综合安装 5,004，让代理直接驱动 3D 创作流程。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/kevinbadi/blender-skills",
+      "sourceUrl": "https://github.com/kevinbadi/blender-skills",
+      "installs": 5004,
+      "tier": 50,
+      "tags": [
+        "Blender",
+        "3D",
+        "设计"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-blender-skills.webp"
+    },
+    {
+      "id": "sk-dotnet-skills",
+      "name": "Managed Code Dotnet Skills",
+      "repo": "managedcode/dotnet-skills",
+      "category": "软件开发",
+      "desc": ".NET 技能目录，96 个技能、综合安装 4,897，覆盖 .NET 开发各环节。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/managedcode/dotnet-skills",
+      "sourceUrl": "https://github.com/managedcode/dotnet-skills",
+      "installs": 4897,
+      "tier": 50,
+      "tags": [
+        ".NET",
+        "技能目录"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-dotnet-skills.webp"
+    },
+    {
+      "id": "sk-corporate-skills",
+      "name": "Corporate Role Skills",
+      "repo": "w95/awesome-claude-corporate-skills",
+      "category": "企业职能",
+      "desc": "企业角色类技能库，96 个技能、综合安装 4,314，面向企业内各类职能角色的代理能力。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/w95/awesome-claude-corporate-skills",
+      "sourceUrl": "https://github.com/w95/awesome-claude-corporate-skills",
+      "installs": 4314,
+      "tier": 50,
+      "tags": [
+        "企业",
+        "角色技能"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-corporate-skills.webp"
+    },
+    {
+      "id": "sk-cybersecurity-skill",
+      "name": "Claude Cybersecurity Skills",
+      "repo": "masriyan/claude-code-cybersecurity-skill",
+      "category": "安全",
+      "desc": "网络安全运营技能，45 个技能、综合安装 4,160，覆盖安全运营与防御场景。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/masriyan/claude-code-cybersecurity-skill",
+      "sourceUrl": "https://github.com/masriyan/claude-code-cybersecurity-skill",
+      "installs": 4160,
+      "tier": 50,
+      "tags": [
+        "安全",
+        "网络安全"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-cybersecurity-skill.webp"
+    },
+    {
+      "id": "sk-research-skills",
+      "name": "Research Workflow Skills",
+      "repo": "luwill/research-skills",
+      "category": "研究",
+      "desc": "学术研究工作流技能，11 个技能、综合安装 3,324，辅助文献调研与研究流程自动化。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/luwill/research-skills",
+      "sourceUrl": "https://github.com/luwill/research-skills",
+      "installs": 3324,
+      "tier": 20,
+      "tags": [
+        "研究",
+        "学术"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-research-skills.webp"
+    },
+    {
+      "id": "sk-devops-skills",
+      "name": "DevOps Skills",
+      "repo": "arjunprabhulal/devops-skills",
+      "category": "DevOps",
+      "desc": "DevOps 运维技能库，88 个技能、综合安装 2,031，覆盖部署、运维与基础设施管理。",
+      "install": "按仓库 SKILL.md 说明在代理中加载",
+      "url": "https://github.com/arjunprabhulal/devops-skills",
+      "sourceUrl": "https://github.com/arjunprabhulal/devops-skills",
+      "installs": 2031,
+      "tier": 20,
+      "tags": [
+        "DevOps",
+        "运维"
+      ],
+      "notes": "skills.sh 2026-12-01 扫描收录。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-devops-skills.webp"
+    },
+    {
+      "id": "sk-karpathy-skills",
+      "name": "andrej-karpathy-skills",
+      "repo": "multica-ai/andrej-karpathy-skills",
+      "category": "编码开发",
+      "desc": "源自 Andrej Karpathy 对 LLM 编码陷阱观察的 CLAUDE.md 护栏规则文件，改善 Claude Code 行为，单文件即装。",
+      "install": "将仓库内 CLAUDE.md 放入项目根目录即可生效",
+      "url": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "sourceUrl": "https://github.com/multica-ai/andrej-karpathy-skills",
+      "installs": 36333,
+      "tier": 50,
+      "tags": [
+        "编码",
+        "护栏规则",
+        "Karpathy"
+      ],
+      "notes": "SkillHub 星标榜 2026-12-02 第 1，Rust/MIT 协议。",
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "img__sk-karpathy-skills.webp"
     }
   ],
   "tutorials": [
@@ -9804,13 +10119,14 @@ window.TOKEN_WORKBENCH_DATA = {
       "format": "开源中文课程",
       "lang": "中文",
       "duration": "体系化长课",
-      "desc": "从零搭建具身智能体：强化学习、VLA、世界模型、控制、感知与仿真，含 MuJoCo、Isaac Sim、ROS2、SO-101 实战（Alpha 版，部分章节待补）。",
+      "desc": "Datawhale 首个成体系具身智能中文教程：浏览器零配置在线仿真（MuJoCo WASM + ONNX 策略，支持 Go2、G1/H1 等 7 款机器人）、理论技能树、从 0 到 1 搭建四足机器人、VLA 复现与低成本真机（SO-101 + LeRobot），配套 AMD 云算力专区，2026-12-02 正式开源。",
       "url": "https://github.com/datawhalechina/dive-into-embodied-ai",
       "sourceUrl": "https://hysenlabs.com/projects/datawhalechina-dive-into-embodied-ai",
       "tags": [
         "中文",
         "VLA",
-        "仿真"
+        "仿真",
+        "在线仿真"
       ],
       "tier": 100,
       "discoveredAt": "2026-11-23",
@@ -11800,6 +12116,29 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-03",
       "status": "active",
       "image": "th__ai-model.webp"
+    },
+    {
+      "id": "tu-js-ai-general",
+      "title": "计算与人工智能通识",
+      "category": "大模型应用与开发",
+      "org": "南华大学（爱课程/中国大学MOOC）",
+      "level": "入门",
+      "format": "在线课程",
+      "lang": "中文",
+      "duration": "25 周",
+      "desc": "国家高等教育智慧教育平台课程，八模块从计算基础、数据表示讲到人工智能、机器学习、大模型与具身智能应用，2026/12/03 更新、开课中，理论与实践结合，适合建立 AI 全景认知。",
+      "url": "https://higher.smartedu.cn/course/6785a096b60b1822c5122b3d",
+      "sourceUrl": "https://higher.smartedu.cn/course/6785a096b60b1822c5122b3d",
+      "tags": [
+        "通识",
+        "大模型",
+        "中文",
+        "MOOC"
+      ],
+      "tier": 20,
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "th__ai-video.webp"
     }
   ],
   "monetization": [
@@ -11845,6 +12184,10 @@ window.TOKEN_WORKBENCH_DATA = {
         {
           "name": "Upwork：AI 视频内容需求洞察",
           "url": "https://upwork.com/research/upwork-monthly-hiring-insights-august-2026"
+        },
+        {
+          "name": "AI Receipts：84 个支付验证的 AI 副业案例库（含 MRR 数据）",
+          "url": "https://theaireceipts.com/ai-side-hustles"
         }
       ],
       "tools": [
@@ -12743,6 +13086,12 @@ window.TOKEN_WORKBENCH_DATA = {
           "url": "https://www.zsxq.com/",
           "kind": "网页入口",
           "note": "免费注册建立付费专栏"
+        },
+        {
+          "name": "Postiz",
+          "url": "https://postiz.com",
+          "kind": "网页入口",
+          "note": "社媒排期工具，免费档可起步，头部 AI 副业案例（$503k MRR）同款赛道"
         }
       ],
       "tags": [
@@ -13164,6 +13513,10 @@ window.TOKEN_WORKBENCH_DATA = {
         {
           "name": "普通人如何用AI赚钱：AI智能体与一人公司路径",
           "url": "https://www.toutiao.com/a7696124475368145458"
+        },
+        {
+          "name": "新华社深度观察：一人公司席卷中国（OPC 创业浪潮与真实样本）",
+          "url": "https://www.sohu.com/a/1109630921_489550"
         }
       ],
       "tools": [
@@ -14568,7 +14921,7 @@ window.TOKEN_WORKBENCH_DATA = {
       "tier": 50,
       "discoveredAt": "2026-12-01",
       "status": "active",
-      "image": "th__ai-tool.webp"
+      "image": "img__m-c-toolbox-sidehustle.webp"
     },
     {
       "id": "m-c-digital-human-prompt",
@@ -14614,7 +14967,7 @@ window.TOKEN_WORKBENCH_DATA = {
       "tier": 50,
       "discoveredAt": "2026-12-01",
       "status": "active",
-      "image": "th__ai-video.webp"
+      "image": "img__m-c-digital-human-prompt.webp"
     },
     {
       "id": "m-c-short-drama-overseas",
@@ -14660,7 +15013,61 @@ window.TOKEN_WORKBENCH_DATA = {
       "tier": 50,
       "discoveredAt": "2026-12-01",
       "status": "active",
-      "image": "th__ai-video.webp"
+      "image": "img__m-c-short-drama-overseas.webp"
+    },
+    {
+      "id": "m-b2-aeo",
+      "group": "二、B端重服务与解决方案",
+      "track": "AEO 生成式搜索优化服务",
+      "tagline": "让品牌被 AI 回答引用",
+      "way": "为品牌做 ChatGPT、AI 概览等生成式搜索的引用优化与内容布局，按月或按效果收取服务费。",
+      "logic": "AI 搜索流量入口化，企业需要被大模型回答引用才能拿到增量曝光；AEO 按效果付费、客单价高，适合有搜索与内容经验的人切入。",
+      "source": "The AI Receipts",
+      "sourceUrl": "https://theaireceipts.com/ai-side-hustles",
+      "level": "进阶",
+      "resources": [
+        {
+          "name": "AEO Engine 案例：$193,710 MRR 的 AI 搜索优化代理",
+          "url": "https://theaireceipts.com/ai-side-hustles"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "AEO",
+        "B端",
+        "搜索优化"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "th__ai-money.webp"
+    },
+    {
+      "id": "m-c1-vertical-tool",
+      "group": "一、C端轻资产变现",
+      "track": "垂直行业 AI 工具套用",
+      "tagline": "一个工种一个工具",
+      "way": "选一个高频重复性工种（如纹身描图、电商修图），用图像/语音模型包一层专用工具，按订阅收费卖给该职业人群。",
+      "logic": "单点功能解决具体职业的重复劳动，按工具价值定价而非按模型定价，工作流粘性强、竞品切换成本高。",
+      "source": "The AI Receipts",
+      "sourceUrl": "https://theaireceipts.com/one-person-ai-businesses",
+      "level": "入门",
+      "resources": [
+        {
+          "name": "Stencil AI 案例：纹身模板应用 $49.2k MRR",
+          "url": "https://theaireceipts.com/one-person-ai-businesses"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "垂直工具",
+        "订阅",
+        "C端"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-04",
+      "status": "active",
+      "image": "th__ai-money.webp"
     }
   ],
   "news": [
@@ -15402,6 +15809,102 @@ window.TOKEN_WORKBENCH_DATA = {
       "url": "https://thetip.ai/p/google-s-2-model-doubles-on-december-1",
       "source": "TheTip.AI",
       "image": "th__ai-model.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "OpenAI 与 SpaceX 达成新协议，GPT-6 Astra 等模型重新接入 Grok Build",
+      "summary": "OpenAI 与 SpaceX 达成新协议，将包括 GPT-6 Astra 在内的模型重新引入 Grok Build；此前 OpenAI 曾于 8 月通知 SpaceX 计划终止合同，本次合作使双方在终止争议后恢复模型接入。",
+      "url": "https://segmentfault.com/a/1190000048441476",
+      "source": "AI 日报（思否）",
+      "image": "th__ai-model.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Anthropic Claude 首次支持 AWS 本地部署，企业可自建数据中心运行",
+      "summary": "AWS 与 Anthropic 宣布企业客户可首次在本地数据中心运行 Claude，通过 AWS AI Factories 与 Bedrock 提供服务，输入输出数据全程留在本地，适用于对数据主权要求严格的机构。",
+      "url": "https://segmentfault.com/a/1190000048441476",
+      "source": "AI 日报（思否）",
+      "image": "th__ai-model.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "GitHub 披露 AI 生成代码漏洞激增：年内检测超 2 亿个",
+      "summary": "GitHub 披露 2026 年 1 至 10 月检测到超过 2 亿个漏洞、同比增长 100%；随着 AI 智能体加速代码生成，GitHub 将静态分析与 AI 驱动的安全检查整合进开发工作流，帮团队守住安全底线。",
+      "url": "https://segmentfault.com/a/1190000048441476",
+      "source": "AI 日报（思否）",
+      "image": "th__ai-tool.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "阿里云 Qoder 发布多智能体协作功能，端到端交付率提升至 65%",
+      "summary": "阿里云在「码上 2027」大会发布 Qoder 新能力，包括 7×24 小时在线的多智能体协作模式 QBot 与全流程研发模式 Forge；官方数据显示 Forge 后端到端自主交付率从 36% 提升至 65%，单任务平均会话轮次从 5.5 降至 2.5。",
+      "url": "https://segmentfault.com/a/1190000048441476",
+      "source": "AI 日报（思否）",
+      "image": "th__ai-model.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "OpenAI 将主动式智能体 Dots 下放至 ChatGPT Plus",
+      "summary": "OpenAI 将拥有独立虚拟计算机的主动式 AI 智能体 Dots 下放至 20 美元/月的 ChatGPT Plus 订阅，并扩展至 EEA、英国与瑞士用户，ChatGPT 移动端同步改版优化 Dots 入口。",
+      "url": "https://segmentfault.com/a/1190000048441476",
+      "source": "AI 日报（思否）",
+      "image": "th__ai-model.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "英国 AISI 最难网络靶场被 GPT-6.2 Astra 首次攻破，中位成本 168 美元",
+      "summary": "英国 AI 安全研究所（AISI）迄今最难的仿真网络靶场 Zero Energy 首次启用即被攻破：GPT-6.2 Astra 12 次运行全部成功，中位用时 15.4 小时、7300 万 token、中位成本仅 168 美元，NSA 随即催促加速后量子加密迁移。",
+      "url": "https://x.logeek.ai/",
+      "source": "AI 技术深潜日报",
+      "image": "img__news-06.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AWS 与 OpenAI 合作推出 Forward Deployed Engineering 服务",
+      "summary": "AWS 与 OpenAI 合作推出 Forward Deployed Engineering 服务，GPT-6.2 Cyber 等新模型将同步上架 Bedrock，符合资格的客户可获最高 2500 万美元 AWS 额度。",
+      "url": "https://aidaily.chiba.tw/",
+      "source": "AIDaily",
+      "image": "img__news-07.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "CISA 警告 AI 代理攻击框架已针对美国政府机关",
+      "summary": "CISA 证实 ARTEX、Cairn、PentAGI 等 LLM 驱动攻击框架已锁定美国政府机关，截至 11 月已观察多起攻击，使用 Agent 的团队需重新检视工具权限边界。",
+      "url": "https://aidaily.chiba.tw/",
+      "source": "AIDaily",
+      "image": "img__news-08.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Astral 发布 Python 型别检查器 ty 1.0，OpenAI 导入后提速 24 倍",
+      "summary": "Rust 编写的 Python 型别检查器 ty 1.0 发布，OpenAI 导入后检查速度提升 24 倍、内存用量减少 73%，可直接取代现有型别检查工具链。",
+      "url": "https://aidaily.chiba.tw/",
+      "source": "AIDaily",
+      "image": "img__news-09.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Z.ai GLM-5.4 上线 Mistral Cloud，支持 1M 上下文",
+      "summary": "Z.ai GLM-5.4 模型上线 Mistral Cloud，支持 1M token 上下文与 Loop Transformer 架构，适合长篇编码与多步骤 Agent 任务开发；GLM-5.4 API 已在智谱开放平台上线且价格不变。",
+      "url": "https://aidaily.chiba.tw/",
+      "source": "AIDaily",
+      "image": "img__news-10.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "港股大模型双雄走强：MiniMax 涨超 21%、智谱涨近 6%",
+      "summary": "12 月 3 日港股大模型板块午后拉升，MiniMax 一度涨超 21%、智谱涨近 6%；消息面上商务部等 8 部门印发《服务贸易发展「十五五」规划》，提出稳妥有序推动大模型等 AI 服务出海。",
+      "url": "https://finance.sina.com.cn/stock/hkstock/2026-12-03/doc-inkavunh9035125.shtml",
+      "source": "新浪港股",
+      "image": "img__news-11.webp"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Gemini 4 Live 语音成本降至约 0.023 美元/分钟",
+      "summary": "模型侧成本持续下探：Gemini 4 Live 将语音成本压到约 0.023 美元/分钟，SubQ 把 400 万 token 上下文卖成平价，行业选 AI 的焦点转向「每任务成本 × 出错代价」的核算。",
+      "url": "https://x.logeek.ai/",
+      "source": "AI 技术深潜日报",
+      "image": "img__news-12.webp"
     }
   ],
   "projects": [
@@ -15609,6 +16112,65 @@ window.TOKEN_WORKBENCH_DATA = {
       "addedAt": "2026-12-03",
       "custom": false,
       "image": "img__pr-pibot.webp"
+    },
+    {
+      "id": "prj-artex-global",
+      "name": "ARTEX-Global",
+      "desc": "LLM 多智能体自主渗透测试框架全球版：英语默认、可切换韩/中/西/日多语言，自托管、模型无关、证据留痕，仅限授权防御与检测用途（AGPL-3.0）。",
+      "url": "https://github.com/jiwoochris/artex-global",
+      "tags": [
+        "渗透测试",
+        "多智能体",
+        "安全",
+        "开源"
+      ],
+      "addedAt": "2026-12-04",
+      "custom": false,
+      "image": "img__prj-artex-global.webp"
+    },
+    {
+      "id": "prj-voicestudio",
+      "name": "VoiceStudio",
+      "desc": "开源、全本地的 ElevenLabs 替代：支持 646 种语言的语音克隆、语音设计、视频配音、听写转写与有声书制作，基于 CUDA 本地运行。",
+      "url": "https://github.com/debpalash/VoiceStudio",
+      "tags": [
+        "语音",
+        "开源",
+        "本地部署",
+        "配音"
+      ],
+      "addedAt": "2026-12-04",
+      "custom": false,
+      "image": "img__prj-voicestudio.webp"
+    },
+    {
+      "id": "prj-strata",
+      "name": "Strata",
+      "desc": "在消费级硬件上一键运行 Qwen3.8-Flash-Next 的开源推理引擎：Windows/Linux 一键安装，本地提供 OpenAI/Anthropic 兼容 API，支持图像输入。",
+      "url": "https://github.com/Niko1221/Strata",
+      "tags": [
+        "推理引擎",
+        "本地大模型",
+        "Qwen"
+      ],
+      "addedAt": "2026-12-04",
+      "custom": false,
+      "image": "img__prj-strata.webp"
+    },
+    {
+      "id": "prj-verre",
+      "name": "Verre",
+      "desc": "基于 Rust + Tauri 2 的 AI 编程命令行代理统一图形客户端：统一管理 21 种 CLI Agent（Claude Code、Codex、Cursor 等），原始日志逐帧可验，轻量跨平台。",
+      "url": "https://www.oschina.net/p/verre",
+      "tags": [
+        "AI 编程",
+        "客户端",
+        "开源",
+        "Rust"
+      ],
+      "addedAt": "2026-12-04",
+      "custom": false,
+      "image": "th__ai-tool.webp"
     }
   ],
   "airdrops": [
@@ -15895,6 +16457,11 @@ window.TOKEN_WORKBENCH_DATA = {
     }
   ],
   "updateLog": [
+    {
+      "date": "2026-12-04",
+      "summary": "新增 33 条（offers +1、resources +2、githubTrending +1、skills +10、tutorials +1、monetization +2、news +12、projects +4），更新 githubTrending 29 条 Star/Fork/gain 与双榜合并名次、tutorials 1 条、monetization 3 条 resources/tools；airdrops 无新增；本轮配图 33 张。",
+      "source": "全网搜索（WebSearch/WebFetch，2026-12-04 00:00 执行）"
+    },
     {
       "date": "2026-12-03",
       "summary": "2026-12-03 夜间全板块更新：新增 23 条（offers +3、skills +4、tutorials +2、projects +3、news +10、airdrops +1）；更新 githubTrending 29 条 Star/Fork/gain；monetization 2 条轨道补充工具（即梦 AI、可灵 AI）；去重删除/跳过 2 条（obsidian-skills、Microsoft AI Agents for Beginners 已存在）；配图 23 张（原图 15、主题图 8、AI 图 0）；重复复检各板块重复组为 0。",
