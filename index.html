@@ -154,6 +154,10 @@ body::before{content:"";position:fixed;right:-120px;bottom:-140px;width:520px;he
 .btn.danger{color:var(--danger);border-color:rgba(248,113,113,.3)}
 
 .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-bottom:22px}
+.upd-tip{display:none;align-items:center;gap:6px;margin:-10px 0 16px;font-size:12.5px;color:var(--muted);line-height:1.5}
+.upd-tip.show{display:flex}
+.upd-tip .upd-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 auto}
+.upd-tip b{color:var(--accent);font-weight:600}
 .stat{background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:15px 17px;position:relative;overflow:hidden}
 .stat::after{content:"";position:absolute;right:-16px;bottom:-22px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.18),transparent 70%);filter:blur(4px)}
 .stat b{display:block;font-size:25px;line-height:1.2;font-weight:700;letter-spacing:-.5px;color:#f0d68a;text-shadow:0 0 18px rgba(212,175,55,.25);font-variant-numeric:tabular-nums}
@@ -1323,6 +1327,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_offers"><b>关于自动注册：</b>短信验证码、实名认证和人机验证必须由本人完成，工作台无法代替。它会自动填充能填的字段、记住每个平台的账号与 Key、并一键生成协助注册指令。过期活动会自动标注红色「已失效/截止」并沉到底部，每日任务会补入新活动替代；已填的注册记录不会被清除。资料只保存在本机浏览器，不会上传。</div>
       </div>
       <div class="stats" id="stats"><i class="tw-skel"></i><i class="tw-skel"></i><i class="tw-skel"></i><i class="tw-skel"></i></div>
+      <div class="upd-tip" id="upd-tip-offers"></div>
       <div class="toolbar">
         <input class="search" id="search" data-i18n-ph="search_offers" placeholder="搜索平台、活动、标签…">
         <select class="sel" id="f-region"><option value="" data-i18n="region_all">全部地区</option><option data-i18n="region_domestic">国内</option><option data-i18n="region_overseas">海外</option><option data-i18n="region_dom_int">国内/国际</option><option data-i18n="region_overseas_dom">海外/国内可用</option></select>
@@ -1368,6 +1373,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_resources"><b>免费资源避坑：</b>「永久免费」通常附带条件——需信用卡验证、区域库存限制、闲置回收或到期自动转付费。开通后第一件事是设置预算告警；免费机器不要放唯一数据。Freenom 免费 .tk 域名已于 2024 年停服，遇到宣称还能领的直接避开。</div>
       </div>
       <div class="stats" id="res-stats"></div>
+      <div class="upd-tip" id="upd-tip-resources"></div>
       <div class="toolbar">
         <input class="search" id="res-search" data-i18n-ph="search_res" placeholder="搜索平台、配置、域名后缀…">
         <select class="sel" id="res-type"><option value="" data-i18n="type_all">全部类型</option><option data-i18n="type_cloud">云服务器</option><option data-i18n="type_host">云主机</option><option data-i18n="type_serverless">Serverless</option><option data-i18n="type_hosting">托管平台</option><option data-i18n="type_domain">域名</option></select>
@@ -1384,6 +1390,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_github"><b>每日榜单快照：</b>数据抓取自 GitHub Trending 今日榜与本周榜，每天 09:00 自动更新。「今日 +N / 本周 +N」是榜单周期内的新增 Star，不是总 Star。点在卡片上可直接跳到仓库，或用「AI 读懂项目」生成一份中文速览指令。</div>
       </div>
       <div class="stats" id="gh-stats"></div>
+      <div class="upd-tip" id="upd-tip-github"></div>
       <div class="toolbar">
         <input class="search" id="gh-search" data-i18n-ph="search_gh" placeholder="搜索项目名、描述、标签…">
         <select class="sel" id="gh-period"><option value="" data-i18n="period_all">全部周期</option><option value="today" data-i18n="period_today">今日榜</option><option value="week" data-i18n="period_week">本周榜</option></select>
@@ -1399,6 +1406,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_skills"><b>安装前先看一眼：</b>Skill 是可以执行脚本的能力包，安装前务必打开仓库读 SKILL.md 和依赖；优先选官方仓库和 skills.sh 上真实安装量高的项目。每条都给了安装命令，点一下即可复制。每日任务会按口碑、维护状态和安装量筛选：优质的新技能自动加入，蹭名克隆、长期不维护或明显低质的会被移除并写进更新日志。</div>
       </div>
       <div class="stats" id="sk-stats"></div>
+      <div class="upd-tip" id="upd-tip-skills"></div>
       <div class="cat-bar" id="sk-cats"></div>
       <div class="toolbar">
         <input class="search" id="sk-search" data-i18n-ph="search_sk" placeholder="搜索技能名、仓库、功能、标签…">
@@ -1414,6 +1422,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_tutorials"><b>按六大领域整理的 AI 学习地图：</b>优先收录官方课程、高校慕课、开源项目和可直接上手的中文实战资料，每条都标了机构、难度、形式与语言。部分课程「免费旁听」但证书要付费，代码练习可能调用按量计费的 API——开始前先设好额度上限。每日任务会继续从全球网络按这六类补充新教程。</div>
       </div>
       <div class="stats" id="tu-stats"></div>
+      <div class="upd-tip" id="upd-tip-tutorials"></div>
       <div class="cat-bar" id="tu-cats"></div>
       <div class="toolbar">
         <input class="search" id="tu-search" data-i18n-ph="search_tu" placeholder="搜索教程、机构、标签…">
@@ -1432,6 +1441,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_monetization"><b>AI 变现方式与赛道分类全景图：</b>按「C端轻资产 / B端重服务 / 收费模式 / 破局建议」四大板块梳理 15 条赛道，每条附变现方式、核心逻辑、全球可落地的工具资源与实战教程，并单独列出<b>所用免费工具 / 软件的官方下载链接</b>（仅收录官网下载页、官方入口或开源仓库；免费版范围以官网说明为准）。赛道框架来自你提供的原文，配套资源来自全球公开优质资料，每日自动更新补充。变现收入因人而异，请理性判断、合规经营。</div>
       </div>
       <div class="stats" id="mo-stats"></div>
+      <div class="upd-tip" id="upd-tip-monetization"></div>
       <div class="cat-bar" id="mo-cats"></div>
       <div class="toolbar">
         <input class="search" id="mo-search" data-i18n-ph="search_mo" placeholder="搜索赛道、变现方式、标签…">
@@ -1447,6 +1457,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_news"><b>AI 新闻资讯：</b>每日全网搜索当天相关的 AI 资讯与新闻动态，自动去重后追加到本板块，按时间倒序排列。只要有新的 AI 资讯或新闻，都会自动更新到这里。</div>
       </div>
       <div class="stats" id="news-stats"></div>
+      <div class="upd-tip" id="upd-tip-news"></div>
       <div class="toolbar">
         <input class="search" id="news-search" data-i18n-ph="search_news" placeholder="搜索新闻标题、摘要…">
         <select class="sel" id="news-range"><option value="" data-i18n="news_range_all">全部时间</option><option value="1" data-i18n="news_range_today">今天</option><option value="7" data-i18n="news_range_7d">近 7 天</option></select>
@@ -1460,6 +1471,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_projects"><b>项目展示：</b>汇集已上线的 AI 项目作品，一键直达。点击「添加项目」可随时把新的项目收录进来，添加的项目会自动同步到云端，多端可见。</div>
       </div>
       <div class="stats" id="projects-stats"></div>
+      <div class="upd-tip" id="upd-tip-projects"></div>
       <div class="toolbar">
         <input class="search" id="projects-search" data-i18n-ph="search_projects" placeholder="搜索项目名称、标签…">
         <button type="button" class="btn primary" data-act="add-project" data-i18n="btn_add_project">添加项目</button>
@@ -1473,6 +1485,7 @@ body.tw-modal-open{overflow:hidden}
         <div data-i18n-html="notice_airdrop"><b>零撸空投项目：</b>只收录零本金可参与、规则透明可验证的空投项目，附领取教程与安全提示。每日 00:00 自动搜索全网新增空投，去重后追加，自检通过才同步。<b>添加项目仅限管理员</b>（连点左上角品牌名 5 次开启管理模式）；普通访客仅可浏览。空投有风险，参与前请务必阅读官方规则，谨防假冒页面。</div>
       </div>
       <div class="stats" id="airdrop-stats"></div>
+      <div class="upd-tip" id="upd-tip-airdrop"></div>
       <div class="toolbar">
         <input class="search" id="airdrop-search" data-i18n-ph="search_airdrop" placeholder="搜索项目名称、链、标签…">
         <button type="button" class="btn primary" data-act="add-airdrop" data-admin-only="1" style="display:none" data-i18n="btn_add_airdrop">＋ 添加空投项目</button>
@@ -1806,6 +1819,17 @@ body.tw-modal-open{overflow:hidden}
 window.TOKEN_WORKBENCH_DATA = {
   "lastUpdated": "2026-12-06T00:24:18+08:00",
   "nextCheck": "每日 09:00 自动搜索更新",
+  "updateStats": {
+    "offers": { "count": 9, "date": "2026-12-06" },
+    "resources": { "count": 3, "date": "2026-12-06" },
+    "githubTrending": { "count": 7, "date": "2026-12-06" },
+    "skills": { "count": 3, "date": "2026-12-06" },
+    "tutorials": { "count": 2, "date": "2026-12-06" },
+    "monetization": { "count": 2, "date": "2026-12-06" },
+    "news": { "count": 11, "date": "2026-12-06" },
+    "projects": { "count": 2, "date": "2026-12-06" },
+    "airdrops": { "count": 1, "date": "2026-12-06" }
+  },
   "offers": [
     {
       "id": "scnet",
@@ -18511,7 +18535,7 @@ brand_name:'神机 · SHENJI',brand_en:'SHENJI · GOD AI',brand_slo:'以神之�
 slogan:'以神之眼，观万物之机',
 nav_offers:'全网免费Token资源',nav_xiaodou:'小豆码池',nav_resources:'服务器 / 域名',nav_github:'GitHub 排行榜',nav_skills:'Skill 大集合',
 nav_tutorials:'AI 教程大全',nav_monetization:'AI 变现全景图',nav_profile:'注册资料',nav_records:'注册记录',nav_patrol:'巡检中心',nav_log:'更新日志',
-side_update:'每日 09:00 自动更新',side_saved:'数据本地保存 · 不上传云端',side_lastupdate:'最近更新',
+side_update:'每日 09:00 自动更新',side_saved:'数据本地保存 · 不上传云端',side_lastupdate:'最近更新',upd_tip_tpl:'本次更新 {n} 条 · {date}',
 side_contact:'联系方式 · 点击复制',side_wechat:'微信',side_qq:'QQ',side_copy:'复制',
 btn_login:'☁ 登录同步',admin_on:'管理模式已开启',admin_off:'管理模式已关闭',emoji_title:'表情',emoji_hint:'点击表情插入到昵称末尾，可继续输入文字',pf_nickname_hint:'支持添加表情，最多 32 个字符',pf_nickname_max:'昵称最多 32 个字符（含表情）',emoji_close:'关闭',emoji_cat_common:'常用',emoji_cat_symbols:'符号',btn_logout:'退出登录',btn_contact:'✆ 联系我',btn_export:'⬇ 导出备份',btn_share:'分享',share_btn_tip:'分享工作台给朋友',share_title:'分享 · 扫码打开工作台',share_desc:'扫码或点击下方按钮复制链接，把神机工作台分享给朋友，手机扫码即可直接打开。',share_copy:'复制链接',share_download:'下载二维码',
 btn_import:'⬆ 导入备份',btn_add_offer:'＋ 添加活动',btn_add_resource:'＋ 添加资源',
@@ -18650,7 +18674,7 @@ brand_name:'SHENJI · GOD AI',brand_en:'SHENJI · GOD AI',brand_slo:'The Eye of 
 slogan:'The Eye of God, Seeing All Mechanisms',
 nav_offers:'All Free Token Resources',nav_xiaodou:'Bean Code Pool',nav_resources:'Servers / Domains',nav_github:'GitHub Trending',nav_skills:'Skill Collection',
 nav_tutorials:'AI Tutorials',nav_monetization:'AI Monetization',nav_profile:'Profile',nav_records:'Records',nav_patrol:'Patrol Center',nav_log:'Update Log',
-side_update:'Auto-updated daily at 09:00',side_saved:'Data saved locally · Not uploaded',side_lastupdate:'Last updated',
+side_update:'Auto-updated daily at 09:00',side_saved:'Data saved locally · Not uploaded',side_lastupdate:'Last updated',upd_tip_tpl:'Updated {n} items · {date}',
 side_contact:'Contact · Click to copy',side_wechat:'WeChat',side_qq:'QQ',side_copy:'Copy',
 btn_login:'☁ Login Sync',admin_on:'Admin mode on',admin_off:'Admin mode off',emoji_title:'Emoji',emoji_hint:'Click an emoji to append it to the nickname; you can keep typing text after',pf_nickname_hint:'Emoji supported, up to 32 characters',pf_nickname_max:'Nickname allows up to 32 characters (including emoji)',emoji_close:'Close',emoji_cat_common:'Common',emoji_cat_symbols:'Symbols',btn_logout:'Sign Out',btn_contact:'✆ Contact',btn_export:'⬇ Export Backup',btn_share:'Share',share_btn_tip:'Share this workbench with friends',share_title:'Share · Scan to open',share_desc:'Scan the QR code or copy the link below to share the SHENJI workbench — friends can open it on mobile instantly.',share_copy:'Copy link',share_download:'Download QR',
 btn_import:'⬆ Import Backup',btn_add_offer:'＋ Add Offer',btn_add_resource:'＋ Add Resource',
@@ -18789,7 +18813,7 @@ brand_name:'SHENJI · GOD AI',brand_en:'SHENJI · GOD AI',brand_slo:'ดวง�
 slogan:'ดวงตาแห่งทวยเทพ หยั่งรู้ทุกสรรพสิ่ง',
 nav_offers:'ทรัพยากร Token ฟรีทั้งหมด',nav_xiaodou:'พูลโค้ดถั่ว',nav_resources:'เซิร์ฟเวอร์ / โดเมน',nav_github:'GitHub Trending',nav_skills:'ชุด Skill',
 nav_tutorials:'สอน AI',nav_monetization:'สร้างรายได้ AI',nav_profile:'โปรไฟล์',nav_records:'บันทึก',nav_patrol:'ศูนย์ตรวจสอบ',nav_log:'ประวัติอัปเดต',
-side_update:'อัปเดตอัตโนมัติทุกวัน 09:00',side_saved:'ข้อมูลบันทึกในเครื่อง · ไม่อัปโหลด',side_lastupdate:'อัปเดตล่าสุด',
+side_update:'อัปเดตอัตโนมัติทุกวัน 09:00',side_saved:'ข้อมูลบันทึกในเครื่อง · ไม่อัปโหลด',side_lastupdate:'อัปเดตล่าสุด',upd_tip_tpl:'อัปเดต {n} รายการ · {date}',
 side_contact:'ติดต่อ · คลิกเพื่อคัดลอก',side_wechat:'WeChat',side_qq:'QQ',side_copy:'คัดลอก',
 btn_login:'☁ เข้าสู่ระบบ',admin_on:'เปิดโหมดผู้ดูแล',admin_off:'ปิดโหมดผู้ดูแล',emoji_title:'อีโมจิ',emoji_hint:'คลิกอีโมจิเพื่อแทรกต่อท้ายชื่อผู้ใช้ สามารถพิมพ์ข้อความต่อได้',pf_nickname_hint:'รองรับอีโมจิ สูงสุด 32 ตัวอักษร',pf_nickname_max:'ชื่อผู้ใช้สูงสุด 32 ตัวอักษร (รวมอีโมจิ)',emoji_close:'ปิด',emoji_cat_common:'ใช้บ่อย',emoji_cat_symbols:'สัญลักษณ์',btn_logout:'ออกจากระบบ',btn_contact:'✆ ติดต่อ',btn_export:'⬇ ส่งออกสำรอง',btn_share:'แชร์',share_btn_tip:'แชร์เวิร์กเบนช์ให้เพื่อน',share_title:'แชร์ · สแกนเพื่อเปิด',share_desc:'สแกน QR หรือคัดลอกลิงก์ด้านล่างเพื่อแชร์ SHENJI Workbench ให้เพื่อน เปิดบนมือถือได้ทันที',share_copy:'คัดลอกลิงก์',share_download:'ดาวน์โหลด QR',
 btn_import:'⬆ นำเข้าสำรอง',btn_add_offer:'＋ เพิ่มกิจกรรม',btn_add_resource:'＋ เพิ่มทรัพยากร',
@@ -18928,7 +18952,7 @@ brand_name:'SHENJI · GOD AI',brand_en:'SHENJI · GOD AI',brand_slo:'神の眼�
 slogan:'神の眼にて、万物の機を観る',
 nav_offers:'すべての無料トークンリソース',nav_xiaodou:'小豆コードプール',nav_resources:'サーバー / ドメイン',nav_github:'GitHub ランキング',nav_skills:'Skill 集大成',
 nav_tutorials:'AI チュートリアル',nav_monetization:'AI 収益化',nav_profile:'プロフィール',nav_records:'記録',nav_patrol:'パトロールセンター',nav_log:'更新履歴',
-side_update:'毎日 09:00 自動更新',side_saved:'データはローカル保存 · アップロードしない',side_lastupdate:'最終更新',
+side_update:'毎日 09:00 自動更新',side_saved:'データはローカル保存 · アップロードしない',side_lastupdate:'最終更新',upd_tip_tpl:'更新 {n} 件 · {date}',
 side_contact:'連絡先 · クリックでコピー',side_wechat:'WeChat',side_qq:'QQ',side_copy:'コピー',
 btn_login:'☁ ログイン同期',admin_on:'管理モードをオン',admin_off:'管理モードをオフ',emoji_title:'絵文字',emoji_hint:'絵文字をクリックするとニックネームの末尾に挿入します。その後も文字入力できます',pf_nickname_hint:'絵文字対応・最大32文字まで',pf_nickname_max:'ニックネームは最大32文字まで（絵文字を含む）',emoji_close:'閉じる',emoji_cat_common:'よく使う',emoji_cat_symbols:'記号',btn_logout:'ログアウト',btn_contact:'✆ 連絡',btn_export:'⬇ バックアップ出力',btn_share:'共有',share_btn_tip:'ワークベンチを友達と共有',share_title:'共有 · スキャンして開く',share_desc:'QR をスキャンするか下のリンクをコピーして、SHENJI ワークベンチを友達に共有しましょう。スマホでスキャンするだけで開けます。',share_copy:'リンクをコピー',share_download:'QRをダウンロード',
 btn_import:'⬆ バックアップ取込',btn_add_offer:'＋ 追加',btn_add_resource:'＋ リソース追加',
@@ -19067,7 +19091,7 @@ brand_name:'SHENJI · GOD AI',brand_en:'SHENJI · GOD AI',brand_slo:'신의 눈�
 slogan:'신의 눈으로 만물의 이치를 관하다',
 nav_offers:'전체 무료 토큰 리소스',nav_xiaodou:'소두 코드 풀',nav_resources:'서버 / 도메인',nav_github:'GitHub 랭킹',nav_skills:'Skill 모음',
 nav_tutorials:'AI 튜토리얼',nav_monetization:'AI 수익화',nav_profile:'프로필',nav_records:'기록',nav_patrol:'순찰 센터',nav_log:'업데이트 내역',
-side_update:'매일 09:00 자동 업데이트',side_saved:'데이터 로컬 저장 · 업로드 안 함',side_lastupdate:'최근 업데이트',
+side_update:'매일 09:00 자동 업데이트',side_saved:'데이터 로컬 저장 · 업로드 안 함',side_lastupdate:'최근 업데이트',upd_tip_tpl:'{n}개 항목 업데이트 · {date}',
 side_contact:'연락처 · 클릭하여 복사',side_wechat:'WeChat',side_qq:'QQ',side_copy:'복사',
 btn_login:'☁ 로그인 동기화',admin_on:'관리자 모드 켜짐',admin_off:'관리자 모드 꺼짐',emoji_title:'이모지',emoji_hint:'이모지를 클릭하면 닉네임 끝에 추가되며, 뒤에 계속 텍스트를 입력할 수 있습니다',pf_nickname_hint:'이모지 지원, 최대 32자',pf_nickname_max:'닉네임은 이모지 포함 최대 32자까지',emoji_close:'닫기',emoji_cat_common:'자주 쓰는',emoji_cat_symbols:'기호',btn_logout:'로그아웃',btn_contact:'✆ 연락',btn_export:'⬇ 백업 내보내기',btn_share:'공유',share_btn_tip:'워크벤치를 친구에게 공유',share_title:'공유 · 스캔하여 열기',share_desc:'QR을 스캔하거나 아래 링크를 복사해 신기 워크벤치를 친구에게 공유하세요. 휴대폰으로 스캔하면 바로 열립니다.',share_copy:'링크 복사',share_download:'QR 다운로드',
 btn_import:'⬆ 백업 가져오기',btn_add_offer:'＋ 추가',btn_add_resource:'＋ 리소스 추가',
@@ -19206,7 +19230,7 @@ brand_name:'SHENJI · GOD AI',brand_en:'SHENJI · GOD AI',brand_slo:'Mit dem Aug
 slogan:'Mit dem Auge des Gottes die Mechanismen aller Dinge betrachten',
 nav_offers:'Alle kostenlosen Token-Ressourcen',nav_xiaodou:'Bohnen-Code-Pool',nav_resources:'Server / Domain',nav_github:'GitHub-Ranking',nav_skills:'Skill-Sammlung',
 nav_tutorials:'AI-Tutorials',nav_monetization:'AI-Monetarisierung',nav_profile:'Profil',nav_records:'Einträge',nav_patrol:'Überwachungscenter',nav_log:'Update-Log',
-side_update:'Täglich 09:00 automatisch aktualisiert',side_saved:'Daten lokal gespeichert · Nicht hochgeladen',side_lastupdate:'Zuletzt aktualisiert',
+side_update:'Täglich 09:00 automatisch aktualisiert',side_saved:'Daten lokal gespeichert · Nicht hochgeladen',side_lastupdate:'Zuletzt aktualisiert',upd_tip_tpl:'{n} Einträge aktualisiert · {date}',
 side_contact:'Kontakt · Zum Kopieren klicken',side_wechat:'WeChat',side_qq:'QQ',side_copy:'Kopieren',
 btn_login:'☁ Login-Synchronisierung',admin_on:'Admin-Modus aktiviert',admin_off:'Admin-Modus deaktiviert',emoji_title:'Emoji',emoji_hint:'Klicken Sie auf ein Emoji, um es am Ende des Namens einzufügen; danach können Sie weiter Text eingeben',pf_nickname_hint:'Emoji unterstützt, bis zu 32 Zeichen',pf_nickname_max:'Name erlaubt bis zu 32 Zeichen (inkl. Emoji)',emoji_close:'Schließen',emoji_cat_common:'Häufig',emoji_cat_symbols:'Symbole',btn_logout:'Abmelden',btn_contact:'✆ Kontakt',btn_export:'⬇ Backup exportieren',btn_share:'Teilen',share_btn_tip:'Workbench mit Freunden teilen',share_title:'Teilen · Zum Öffnen scannen',share_desc:'QR-Code scannen oder Link unten kopieren, um die SHENJI Workbench zu teilen — Freunde öffnen sie per Handy-Scan sofort.',share_copy:'Link kopieren',share_download:'QR herunterladen',
 btn_import:'⬆ Backup importieren',btn_add_offer:'＋ Angebot hinzufügen',btn_add_resource:'＋ Ressource hinzufügen',
@@ -19345,7 +19369,7 @@ brand_name:'SHENJI · GOD AI',brand_en:'SHENJI · GOD AI',brand_slo:'Con lo sgua
 slogan:'Con lo sguardo del dio, contemplare le meccaniche di tutto',
 nav_offers:'Tutte le risorse Token gratuite',nav_xiaodou:'Pool codici Fagiolo',nav_resources:'Server / Domini',nav_github:'Classifica GitHub',nav_skills:'Collezione Skill',
 nav_tutorials:'Tutorial AI',nav_monetization:'Monetizzazione AI',nav_profile:'Profilo',nav_records:'Registri',nav_patrol:'Centro di monitoraggio',nav_log:'Cronologia aggiornamenti',
-side_update:'Aggiornamento automatico ogni giorno alle 09:00',side_saved:'Dati salvati localmente · Non caricati',side_lastupdate:'Ultimo aggiornamento',
+side_update:'Aggiornamento automatico ogni giorno alle 09:00',side_saved:'Dati salvati localmente · Non caricati',side_lastupdate:'Ultimo aggiornamento',upd_tip_tpl:'{n} elementi aggiornati · {date}',
 side_contact:'Contatti · Clicca per copiare',side_wechat:'WeChat',side_qq:'QQ',side_copy:'Copia',
 btn_login:'☁ Login Sincrono',admin_on:'Modalità admin attivata',admin_off:'Modalità admin disattivata',emoji_title:'Emoji',emoji_hint:'Clicca un emoji per inserirlo alla fine del nome; puoi continuare a digitare',pf_nickname_hint:'Emoji supportati, fino a 32 caratteri',pf_nickname_max:'Il nome consente fino a 32 caratteri (emoticon inclusi)',emoji_close:'Chiudi',emoji_cat_common:'Comune',emoji_cat_symbols:'Simboli',btn_logout:'Esci',btn_contact:'✆ Contatti',btn_export:'⬇ Esporta backup',btn_share:'Condividi',share_btn_tip:'Condividi la workbench con gli amici',share_title:'Condividi · Scansiona per aprire',share_desc:'Scansiona il QR o copia il link qui sotto per condividere la SHENJI Workbench — gli amici la aprono subito dallo smartphone.',share_copy:'Copia link',share_download:'Scarica QR',
 btn_import:'⬆ Importa backup',btn_add_offer:'＋ Aggiungi offerta',btn_add_resource:'＋ Aggiungi risorsa',
@@ -21023,6 +21047,21 @@ function renderRecords(){
       '<td><button class="btn sm" data-act="record" data-id="'+esc(id)+'">'+esc(t('edit'))+'</button> <button class="btn sm danger" data-act="del-record" data-id="'+esc(id)+'">'+esc(t('del'))+'</button></td></tr>';
   }).join('');
 }
+/* ---------- 板块更新提示 ---------- */
+function renderUpdTips(){
+  var map={offers:'offers',resources:'resources',githubTrending:'github',skills:'skills',tutorials:'tutorials',monetization:'monetization',news:'news',projects:'projects',airdrops:'airdrop'};
+  var stats=DATA.updateStats||{};
+  Object.keys(map).forEach(function(key){
+    var el=document.getElementById('upd-tip-'+map[key]);
+    if(!el)return;
+    var s=stats[key];
+    if(s&&Number(s.count)>0){
+      var tpl=t('upd_tip_tpl')||'本次更新 {n} 条 · {date}';
+      el.innerHTML='<span class="upd-dot"></span>'+esc(tpl.replace('{n}',esc(s.count)).replace('{date}',esc(s.date||'')));
+      el.classList.add('show');
+    }else{el.innerHTML='';el.classList.remove('show');}
+  });
+}
 function renderLog(){
   var logs=DATA.updateLog||[];
   document.getElementById('timeline').innerHTML=logs.slice().sort(function(a,b){return String(b.date).localeCompare(String(a.date));}).map(function(l){
@@ -21420,6 +21459,7 @@ if(window.MutationObserver){
 function render(){
   if(!window.TOKEN_WORKBENCH_DATA)loadWorkbenchData();
   renderStats();
+  renderUpdTips();
   if(currentView==='offers')renderCards();
   if(currentView==='xiaodou'){xdInit();renderXiaodou();}
   if(currentView==='resources')renderResources();
