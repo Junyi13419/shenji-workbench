@@ -4420,6 +4420,85 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "Xing4.1-Preview 为中国电信开源的 285B MoE 模型（Apache 2.0），原生 100 万上下文，API 兼容 OpenAI 协议（Base URL https://api-maas.teleai.com.cn/v1）；额度仅限该模型使用。",
       "statusTag": "active",
       "discoveredAt": "2026-12-08"
+    },
+    {
+      "id": "offer-kimi-voucher",
+      "provider": "月之暗面",
+      "title": "Kimi 开放平台：新用户实名送 15 元代金券，有效期 3 个月",
+      "url": "https://platform.moonshot.cn",
+      "discoveredAt": "2026-12-09",
+      "quota": "新用户实名送 15 元代金券",
+      "quotaTier": 30,
+      "cadence": "一次性（有效期 3 个月）",
+      "claimMethod": "注册 Kimi 开放平台账号并完成实名认证后自动发放",
+      "deadline": null,
+      "deadlineText": "代金券有效期 3 个月",
+      "requirements": [
+        "注册账号",
+        "实名认证"
+      ],
+      "region": "国内",
+      "source": "网络更新",
+      "sourceUrl": "https://platform.moonshot.cn",
+      "tags": [
+        "15元代金券",
+        "实名领取",
+        "长文本"
+      ],
+      "notes": "月之暗面 Kimi 开放平台新户实名赠 15 元代金券，可抵扣 API 调用费用，适合中文长文本与 Agent 应用验证。",
+      "statusTag": "active"
+    },
+    {
+      "id": "offer-lg-exaone",
+      "provider": "LG AI Research",
+      "title": "LG EXAONE API Platform：K-EXAONE 2.5 API 免费开放",
+      "url": "https://exaone.com",
+      "discoveredAt": "2026-12-09",
+      "quota": "K-EXAONE 2.5 API 免费开放，每日 86,400 次",
+      "quotaTier": 50,
+      "cadence": "每日重置",
+      "claimMethod": "注册 EXAONE API Platform 账号即可调用",
+      "deadline": null,
+      "deadlineText": "API 免费开放（每日 86,400 次、每分钟 60 次上限）",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://exaone.com",
+      "tags": [
+        "免费API",
+        "512K上下文",
+        "工具调用"
+      ],
+      "notes": "LG AI 研究院 EXAONE API Platform 免费开放 K-EXAONE 2.5 与 EXAONE Tabular，支持文本、工具调用与结构化输出。",
+      "statusTag": "active"
+    },
+    {
+      "id": "offer-tinsel-alpha",
+      "provider": "OpenRouter / OpenCode",
+      "title": "Tinsel Alpha 限时免费：100 万 Tokens 上下文编程模型",
+      "url": "https://openrouter.ai",
+      "discoveredAt": "2026-12-09",
+      "quota": "Tinsel Alpha 限时免费调用（100 万 Tokens 上下文）",
+      "quotaTier": 50,
+      "cadence": "限时（未来几天免费）",
+      "claimMethod": "在 OpenRouter 或 OpenCode 选择 Tinsel Alpha 模型直接调用",
+      "deadline": null,
+      "deadlineText": "限时免费，窗口期以平台页面为准",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://openrouter.ai",
+      "tags": [
+        "限时免费",
+        "1M上下文",
+        "编程模型"
+      ],
+      "notes": "Tinsel Alpha 在 OpenRouter 与 OpenCode 限时免费：100 万上下文、52 万最大输出，声明用户数据不用于训练。",
+      "statusTag": "active"
     }
   ],
   "resources": [
@@ -6525,6 +6604,110 @@ window.TOKEN_WORKBENCH_DATA = {
         "DDoS防护"
       ],
       "notes": "可跑 Node.js、Python、Java、Go 程序，适合挂 Discord 机器人和小应用。"
+    },
+    {
+      "id": "res-modal-gpu",
+      "provider": "Modal",
+      "title": "Modal：每月 $30 免费 GPU/CPU 额度，可跑 A100/H100",
+      "url": "https://modal.com",
+      "discoveredAt": "2026-12-09",
+      "type": "GPU 云",
+      "quota": "每月 $30 免费 GPU/CPU 额度",
+      "quotaTier": 50,
+      "cadence": "每月重置",
+      "claimMethod": "注册 Modal 账号即可使用免费额度",
+      "deadline": null,
+      "deadlineText": "免费档长期有效，超出按量计费",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://modal.com",
+      "tags": [
+        "GPU额度",
+        "A100/H100",
+        "按量计费"
+      ],
+      "notes": "Modal 每月 $30 免费额度可用于按需 GPU（A100/H100）与 CPU 容器，适合跑推理、训练与批处理任务。"
+    },
+    {
+      "id": "res-kaggle-gpu",
+      "provider": "Kaggle",
+      "title": "Kaggle 免费 GPU/TPU 笔记本：每周约 30 小时 GPU + 20 小时 TPU",
+      "url": "https://www.kaggle.com/code",
+      "discoveredAt": "2026-12-09",
+      "type": "GPU 笔记本",
+      "quota": "每周约 30 小时 GPU + 20 小时 TPU",
+      "quotaTier": 50,
+      "cadence": "每周重置",
+      "claimMethod": "注册 Kaggle 账号，在 Notebooks 中免费使用",
+      "deadline": null,
+      "deadlineText": "免费算力长期有效（每周额度重置）",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://www.kaggle.com/code",
+      "tags": [
+        "免费GPU",
+        "TPU",
+        "免绑卡"
+      ],
+      "notes": "Kaggle Notebooks 免费提供 P100/T4 GPU 与 TPU 算力，免信用卡登录即用，适合跑模型训练与学习实验。"
+    },
+    {
+      "id": "res-ibm-cloud-lite",
+      "provider": "IBM Cloud",
+      "title": "IBM Cloud：40+ 项 Lite 计划永久免费，免信用卡",
+      "url": "https://cloud.ibm.com",
+      "discoveredAt": "2026-12-09",
+      "type": "云平台",
+      "quota": "40+ 项 Lite 计划永久免费",
+      "quotaTier": 50,
+      "cadence": "永久免费",
+      "claimMethod": "注册 IBM Cloud 账号，开通 Lite 计划服务",
+      "deadline": null,
+      "deadlineText": "Lite 计划永久免费、无到期、不产生账单",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://cloud.ibm.com",
+      "tags": [
+        "永久免费",
+        "免绑卡",
+        "对象存储"
+      ],
+      "notes": "IBM Cloud 40+ 项 Lite 计划永久免费：含 Cloud Foundry 运行时、对象存储、DB2/Kafka/Redis 等，无需信用卡。"
+    },
+    {
+      "id": "res-anyscale",
+      "provider": "Anyscale",
+      "title": "Anyscale：注册送 $100 CPU/GPU 额度（Ray 平台）",
+      "url": "https://www.anyscale.com",
+      "discoveredAt": "2026-12-09",
+      "type": "GPU/CPU 云",
+      "quota": "注册送 $100 CPU/GPU 额度",
+      "quotaTier": 50,
+      "cadence": "一次性赠金",
+      "claimMethod": "注册 Anyscale 账号，额度用于 Ray 平台计算",
+      "deadline": null,
+      "deadlineText": "$100 注册赠金，超出按量计费",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://www.anyscale.com",
+      "tags": [
+        "100美元",
+        "Ray",
+        "免绑卡"
+      ],
+      "notes": "Anyscale 注册即送 $100 免费额度，可用于 Ray 平台 CPU/GPU 分布式计算，免信用卡。"
     }
   ],
   "githubTrending": [
@@ -8588,6 +8771,90 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "GitHub API（2026-12-08）：25,617 stars / 2,303 forks / TypeScript / Apache-2.0。",
       "image": "img__gt-video-shotcraft.webp",
       "description": "面向 Claude Code 与 Codex 的 AI 视频技能：用 Remotion 生成可编辑的电影级产品宣传片，内置 124 张镜头配方卡、150 个动效预览、节拍同步、音效设计与剪映导出。"
+    },
+    {
+      "id": "gt-freehand",
+      "fullName": "microsoft/FreeHand",
+      "title": "microsoft/FreeHand：把决策权交给模型的极简 Agent 框架",
+      "url": "https://github.com/microsoft/FreeHand",
+      "discoveredAt": "2026-12-09",
+      "rank": 1,
+      "period": "today",
+      "language": "Python",
+      "stars": 7564,
+      "forks": 522,
+      "gain": 0,
+      "tags": [
+        "Agent框架",
+        "极简",
+        "Python"
+      ],
+      "notes": "GitHub API（2026-12-09）：7,564 stars / 522 forks / Python / MIT。",
+      "image": "img__gt-freehand.webp",
+      "description": "微软出品的 Agent 框架：只给一个 bash 工具、约 200 词的提示词，上下文由模型自行管理，另配上下文、成本与耗时计量；预设工作流对弱模型友好，用前沿模型时更便宜更快，比主流 harness 更省。"
+    },
+    {
+      "id": "gt-photocraft",
+      "fullName": "storytold/photocraft",
+      "title": "storytold/photocraft：纯 Rust 从零编写的开源照片编辑器",
+      "url": "https://github.com/storytold/photocraft",
+      "discoveredAt": "2026-12-09",
+      "rank": 2,
+      "period": "today",
+      "language": "Rust",
+      "stars": 83685,
+      "forks": 14620,
+      "gain": 0,
+      "tags": [
+        "照片编辑",
+        "Rust",
+        "开源"
+      ],
+      "notes": "GitHub API（2026-12-09）：83,685 stars / 14,620 forks / Rust / Apache-2.0。",
+      "image": "img__gt-photocraft.webp",
+      "description": "用纯 Rust 从零编写的开源照片编辑器 PhotoCraft，主打轻量、快速与可扩展的图像处理能力，提供桌面端与命令行使用，是图像编辑领域少见的 Rust 全栈实现。"
+    },
+    {
+      "id": "gt-mcpfs",
+      "fullName": "openai/mcpfs",
+      "title": "openai/mcpfs：把 MCP 服务器挂载为只读文件系统",
+      "url": "https://github.com/openai/mcpfs",
+      "discoveredAt": "2026-12-09",
+      "rank": 3,
+      "period": "today",
+      "language": "Rust",
+      "stars": 3134,
+      "forks": 176,
+      "gain": 0,
+      "tags": [
+        "MCP",
+        "文件系统",
+        "Rust"
+      ],
+      "notes": "GitHub API（2026-12-09）：3,134 stars / 176 forks / Rust / Apache-2.0。",
+      "image": "img__gt-mcpfs.webp",
+      "description": "OpenAI 官方项目：把一个或多个 MCP server 暴露成只读文件系统，用 Linux FUSE 本地挂载或 vhost-user virtio-fs 提供给虚拟机，资源与技能文件可用 cat、grep 等普通 Unix 工具打开，单个工具当作带命名参数的 shell 命令执行。"
+    },
+    {
+      "id": "gt-game-anything",
+      "fullName": "HKUDS/Game-Anything",
+      "title": "HKUDS/Game-Anything：把想学的知识变成能玩的游戏",
+      "url": "https://github.com/HKUDS/Game-Anything",
+      "discoveredAt": "2026-12-09",
+      "rank": 4,
+      "period": "today",
+      "language": "JavaScript",
+      "stars": 3397,
+      "forks": 353,
+      "gain": 0,
+      "tags": [
+        "游戏生成",
+        "Agent",
+        "JavaScript"
+      ],
+      "notes": "GitHub API（2026-12-09）：3,397 stars / 353 forks / JavaScript / MIT。",
+      "image": "img__gt-game-anything.webp",
+      "description": "港大团队开源的 Game-Anything：把想学的知识写进游戏胜负规则，在浏览器里边玩边学，同一套规则还能拿来训练 AI 智能体，支持浏览器内直接运行，上线后快速升温。"
     }
   ],
   "skills": [
@@ -11586,6 +11853,94 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "GitHub API（2026-12-08）：1,438 stars / 128 forks / JavaScript / MIT。",
       "status": "active",
       "image": "img__sk-pixelcore.webp"
+    },
+    {
+      "id": "sk-100x-engineer",
+      "name": "100x Engineer Skill",
+      "repo": "DeadInternetStudios/100x-engineer-skill",
+      "title": "100x Engineer Skill：前 Cursor 工程师的验证型工程技能",
+      "desc": "由前 Cursor 工程师打造的 Agent 技能：把提示词转化为形式化验证、生产可用的代码，用验证而非感觉来保证交付质量，适合希望 Agent 输出经得起检查的开发者。",
+      "url": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "discoveredAt": "2026-12-09",
+      "category": "工程验证",
+      "install": "克隆仓库后按 README 将技能安装到编码代理使用",
+      "sourceUrl": "https://github.com/DeadInternetStudios/100x-engineer-skill",
+      "installs": "5.5K stars",
+      "tier": 50,
+      "tags": [
+        "形式化验证",
+        "工程技能",
+        "Claude Code"
+      ],
+      "notes": "GitHub API（2026-12-09）：5,516 stars / 474 forks / JavaScript / MIT。",
+      "status": "active",
+      "image": "img__sk-100x-engineer.webp"
+    },
+    {
+      "id": "sk-opengame",
+      "name": "OpenGame",
+      "repo": "nexu-io/opengame",
+      "title": "OpenGame：超级游戏 Agent，用 AI 做你的第一款游戏",
+      "desc": "面向 Unity 与 Unreal 的超级游戏 Agent：支持 Claude Code、Codex、DeepSeek 等 20+ 编码代理，内置 100+ 可复刻的爆款游戏模板，助力快速发布 3D 与小游戏并瞄准首个 10 万美元收入。",
+      "url": "https://github.com/nexu-io/opengame",
+      "discoveredAt": "2026-12-09",
+      "category": "游戏开发",
+      "install": "克隆仓库后按 README 接入编码代理使用",
+      "sourceUrl": "https://github.com/nexu-io/opengame",
+      "installs": "6.2K stars",
+      "tier": 50,
+      "tags": [
+        "游戏Agent",
+        "Unity",
+        "Unreal"
+      ],
+      "notes": "GitHub API（2026-12-09）：6,227 stars / 950 forks / TypeScript / Apache-2.0。",
+      "status": "active",
+      "image": "img__sk-opengame.webp"
+    },
+    {
+      "id": "sk-walle",
+      "name": "Walle",
+      "repo": "sidharthrajaram/walle",
+      "title": "Walle：自动清理编码代理留下的工作现场",
+      "desc": "专为 Claude Code、Codex 等编码代理服务的本地清理工具：自动整理代理运行后产生的临时文件与工作残留，附带菜单栏扩展，纯本地运行不上传数据，让工作区保持干净。",
+      "url": "https://github.com/sidharthrajaram/walle",
+      "discoveredAt": "2026-12-09",
+      "category": "工作区清理",
+      "install": "克隆仓库后按 README 安装本地工具与菜单栏扩展",
+      "sourceUrl": "https://github.com/sidharthrajaram/walle",
+      "installs": "570 stars",
+      "tier": 30,
+      "tags": [
+        "清理工具",
+        "本地运行",
+        "macOS"
+      ],
+      "notes": "GitHub API（2026-12-09）：570 stars / 54 forks / Swift / MIT。",
+      "status": "active",
+      "image": "img__sk-walle.webp"
+    },
+    {
+      "id": "sk-rust-anything",
+      "name": "Rust Anything",
+      "repo": "erkamyaman/rust-anything",
+      "title": "Rust Anything：把应用逐段重写为 Rust",
+      "desc": "把现有应用逐段重写为 Rust 的 Agent 技能：每一步都对照原实现校验，支持 TypeScript、JavaScript、Python、Go、Ruby、Java、C、PHP、C#、Kotlin、PowerShell 与 Swift，适合渐进式 Rust 迁移。",
+      "url": "https://github.com/erkamyaman/rust-anything",
+      "discoveredAt": "2026-12-09",
+      "category": "语言迁移",
+      "install": "克隆仓库后按 README 加载技能，逐段重写并对照原实现校验",
+      "sourceUrl": "https://github.com/erkamyaman/rust-anything",
+      "installs": "15K stars",
+      "tier": 50,
+      "tags": [
+        "Rust迁移",
+        "逐段校验",
+        "多语言"
+      ],
+      "notes": "GitHub API（2026-12-09）：15,173 stars / 1,293 forks / Rust / MIT。",
+      "status": "active",
+      "image": "img__sk-rust-anything.webp"
     }
   ],
   "tutorials": [
@@ -14326,6 +14681,72 @@ window.TOKEN_WORKBENCH_DATA = {
       "tier": 80,
       "status": "active",
       "image": "th__ai-model.webp"
+    },
+    {
+      "id": "tu-dlai-agent-harness",
+      "title": "吴恩达免费短课：Agent Harness Engineering（用 Harness 包住 LLM）",
+      "desc": "DeepLearning.AI 上线免费初级短课，由吴恩达与 OpenWorker Harness SDK 作者 Rohit Prasad 联合授课，时长 1 小时 3 分钟：把 Agent Harness 定义为包在 LLM 外层的代码，以整理 Downloads 文件夹为案例，覆盖护栏、记忆与上下文压缩，全程不必手写代码。",
+      "url": "https://www.deeplearning.ai/courses/agent-harness-engineering/",
+      "discoveredAt": "2026-12-09",
+      "category": "Agent 工程",
+      "org": "DeepLearning.AI",
+      "level": "入门",
+      "format": "在线短课",
+      "lang": "中英",
+      "duration": "1 小时 3 分钟",
+      "sourceUrl": "https://www.deeplearning.ai/courses/agent-harness-engineering/",
+      "tags": [
+        "吴恩达",
+        "Harness",
+        "免费课"
+      ],
+      "tier": 100,
+      "status": "active",
+      "image": "img__tu-dlai-agent-harness.webp"
+    },
+    {
+      "id": "tu-stanford-cs329z",
+      "title": "斯坦福 CS329Z《Engineering AI Agents》免费公开课",
+      "desc": "斯坦福大学研究生课程 CS329Z 核心讲座在 Stanford Online YouTube 免费公开：从第一性原理拆解 AI 代理的规划、记忆与上下文管理、工具调用（Function Calling 与 MCP 协议）以及系统化评测（BFCL），不绑定单一商业框架，适合想系统掌握 Agent 工程化的开发者。",
+      "url": "https://online.stanford.edu/courses/cs329z-engineering-ai-agents",
+      "discoveredAt": "2026-12-09",
+      "category": "Agent 工程",
+      "org": "Stanford",
+      "level": "进阶",
+      "format": "公开课",
+      "lang": "英文",
+      "duration": "按讲次",
+      "sourceUrl": "https://online.stanford.edu/courses/cs329z-engineering-ai-agents",
+      "tags": [
+        "斯坦福",
+        "Function Calling",
+        "MCP"
+      ],
+      "tier": 100,
+      "status": "active",
+      "image": "th__ai-video.webp"
+    },
+    {
+      "id": "tu-gen-academy",
+      "title": "The Gen Academy：免费专家直播课，六周掌握 Agentic AI",
+      "desc": "The Gen Academy 提供免费专家直播课程：每周围绕一个 AI 栈环节动手做项目，从首个原型、RAG/记忆/上下文，到 Agent 系统设计、评估、微调与安全，由一线从业者（Pinecone、Mistral、Langfuse 等）授课，Zoom 直播可免费参与。",
+      "url": "https://thegenacademy.com",
+      "discoveredAt": "2026-12-09",
+      "category": "Agent 实战",
+      "org": "The Gen Academy",
+      "level": "入门→进阶",
+      "format": "直播课",
+      "lang": "英文",
+      "duration": "六周",
+      "sourceUrl": "https://thegenacademy.com",
+      "tags": [
+        "直播课",
+        "Agentic AI",
+        "免费"
+      ],
+      "tier": 80,
+      "status": "active",
+      "image": "img__tu-gen-academy.webp"
     }
   ],
   "monetization": [
@@ -17609,6 +18030,93 @@ window.TOKEN_WORKBENCH_DATA = {
       "status": "active",
       "image": "img__m-dec-rlhf.webp",
       "sourceUrl": "http://a.71muke.com/announcement/2026085323"
+    },
+    {
+      "id": "m-dec-tietu",
+      "title": "微信贴图号 AI 批量出图：12 月新开流量主分成",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73",
+      "discoveredAt": "2026-12-09",
+      "group": "五、2026年12月新增方向",
+      "track": "微信贴图号 AI 批量出图",
+      "tagline": "12 月新开流量主分成",
+      "way": "12 月初微信给贴图号（公众号轻图文）开了流量主广告分成：用 AI 按统一模板批量生成九宫格图加短文案，固定早中晚三个时段发布，靠标题封面抓点击；有创作者实测 35 万阅读三百多块广告费，适合同时养几个号、挑能带货的垂直品类，赚矩阵与选品的钱。",
+      "logic": "平台新分成入口 + AI 批量出图提效，核心在垂直选品与矩阵运营，而非单号刷阅读。",
+      "source": "网络更新",
+      "level": "入门→进阶",
+      "resources": [
+        {
+          "name": "12月AI新红利：4个普通人当天能上手的变现玩法",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "贴图号",
+        "批量出图",
+        "流量主"
+      ],
+      "tier": 50,
+      "status": "active",
+      "image": "img__m-dec-tietu.webp",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73"
+    },
+    {
+      "id": "m-dec-data-excel",
+      "title": "AI 数据整理接单：把聊天记录截图变成规整表格",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73#data-excel",
+      "discoveredAt": "2026-12-09",
+      "group": "五、2026年12月新增方向",
+      "track": "AI 数据整理接单",
+      "tagline": "截图转表格的稳定复购生意",
+      "way": "客户把聊天记录截图、PDF、图片丢过来，用 AI 提取成规整 Excel 表格：在闲鱼挂「聊天记录/截图转 Excel」15 元一次起步，复杂表格加 5 到 10 元；交付守住当天单当天交、金额日期人工复核、复杂单提前报价，可向上做月度汇总分析把单价提到 80-150 元。",
+      "logic": "需求极稳、复购高，护城河是快准稳的交付口碑，而非 AI 本身。",
+      "source": "网络更新",
+      "level": "入门→进阶",
+      "resources": [
+        {
+          "name": "AI 数据整理接单玩法说明（2026 副业攻略）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "数据整理",
+        "闲鱼接单",
+        "高复购"
+      ],
+      "tier": 50,
+      "status": "active",
+      "image": "img__m-dec-data-excel.webp",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73#data-excel"
+    },
+    {
+      "id": "m-dec-microsaas",
+      "title": "周末 Micro-SaaS：用 AI 做细分小工具收订阅",
+      "url": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73#microsaas",
+      "discoveredAt": "2026-12-09",
+      "group": "五、2026年12月新增方向",
+      "track": "周末 Micro-SaaS",
+      "tagline": "细分小工具按月收订阅",
+      "way": "周六验证想法、周日用 AI 编程工具把细分小工具做上线、按月收订阅：专挑又土又痛的场景（水管维修预约、本地律所文书、小商家报价单），一周内做出可演示原型给 3-5 人试用，定价先放低跑通再涨，不适合纯小白。",
+      "logic": "选得够窄、能结构化、交付够稳，先赚到前 10 个付费用户再放大。",
+      "source": "网络更新",
+      "level": "进阶",
+      "resources": [
+        {
+          "name": "周末 Micro-SaaS 玩法说明（2026 副业攻略）",
+          "url": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "Micro-SaaS",
+        "订阅制",
+        "AI编程"
+      ],
+      "tier": 50,
+      "status": "active",
+      "image": "img__m-dec-microsaas.webp",
+      "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73#microsaas"
     }
   ],
   "news": [
@@ -18694,6 +19202,30 @@ window.TOKEN_WORKBENCH_DATA = {
       "date": "2026-12-08",
       "summary": "小米 AI 眼镜 Pro 定档 12 月 10 日晚 7 点发布，搭载 1/2.75 英寸大底传感器，支持 4K 全场景录制与运动防抖，加入精准眼动追踪，定位「主动式随身 AI 设备」，主打第一人称 Vlog 与所见即所得的 AI 问答。",
       "image": "img__n-1208-xiaomi-glass.webp"
+    },
+    {
+      "title": "12 月 9 日 Grok 4.8 领衔，五家实验室年底扎堆发新模型",
+      "url": "https://m.163.com/dy/article/LDCLHNSL05561FZX.html",
+      "source": "网易新闻",
+      "date": "2026-12-09",
+      "summary": "多家 AI 实验室被预测将在 2026 年 12 月集中发布新模型：SpaceXAI 的 Grok 4.8 被点名 12 月 9 日登场，Anthropic 的 Sonnet 5.6 与 Opus 5.6 被传「下周」亮相，Google 的 Gemini 4 Krypton 可能紧随其后，Zai 的 GLM 5.5 排在本月；12 月将成为 AI 模型发布的又一个密集月份。",
+      "image": "th__ai-model.webp"
+    },
+    {
+      "title": "Google Labs 推出 Pillowfort：文字和手绘制作 2D/3D 游戏",
+      "url": "https://ai.codigital.co.jp/zh-tw/news",
+      "source": "CoAI 新闻",
+      "date": "2026-12-09",
+      "summary": "Google Labs 推出由 Gemini 4 驱动的实验性画布 Pillowfort：从点子或草图即可制作能玩的 2D、3D 游戏，并能修改与分享，无需编程知识；率先在包含日本在内的 7 个国家面向 18 岁以上用户免费预览。",
+      "image": "img__n-1209-pillowfort.webp"
+    },
+    {
+      "title": "Meta 推出 Muse Charm：AI 智能体专用硬件，售价 299 美元",
+      "url": "https://ai.codigital.co.jp/zh-tw/news#muse-charm",
+      "source": "CoAI 新闻",
+      "date": "2026-12-09",
+      "summary": "Meta 在美国 Meta Lab 门店推出与 AI 代理「Muse」对话的专用装置 Muse Charm，售价 299 美元、附 Verizon 5G 网络 12 个月，面向美国 18 岁以上用户，本周起亦通过 Muse 渠道销售，日本上市时间尚未公布。",
+      "image": "th__ai-model.webp"
     }
   ],
   "projects": [
@@ -19097,6 +19629,56 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "GitHub API（2026-12-08）：12,642 stars / 1,015 forks / Rust / GPL-3.0（原 forma，现更名 sculta）。",
       "addedAt": "2026-12-08",
       "image": "img__pr-forma.webp"
+    },
+    {
+      "id": "pr-llm-asm",
+      "name": "llm.asm",
+      "title": "alesha-pro/llm.asm：100% 纯汇编的极限 AI 工程合集",
+      "desc": "用 100% 纯 x86-64 汇编写成的极限工程合集：12KB 的 Qwen3-0.6B 推理引擎、22KB 的裸机可启动系统、32KB 的从零训练 Mini-GPT 训练器，零 C、零 libc、零依赖，附实时盲文损失曲线界面，把大模型直接焊进裸机启动盘。",
+      "url": "https://github.com/alesha-pro/llm.asm",
+      "tags": [
+        "汇编",
+        "Qwen3",
+        "裸机",
+        "Assembly"
+      ],
+      "custom": false,
+      "notes": "GitHub API（2026-12-09）：6,696 stars / 986 forks / Assembly / MIT。",
+      "addedAt": "2026-12-09",
+      "image": "img__pr-llm-asm.webp"
+    },
+    {
+      "id": "pr-craft-anything",
+      "name": "Craft Anything",
+      "title": "storytold/craft-anything：看懂任何软件并复刻出自己的版本",
+      "desc": "Craft Anything：先理解任何软件如何工作，再复刻出属于你自己的版本；用 Rust 实现、提供命令行与编程接口，适合快速拆解、改造与重建现有软件，上线后快速冲上趋势榜。",
+      "url": "https://github.com/storytold/craft-anything",
+      "tags": [
+        "软件复刻",
+        "Rust",
+        "CLI"
+      ],
+      "custom": false,
+      "notes": "GitHub API（2026-12-09）：50,407 stars / 9,954 forks / Rust / Apache-2.0。",
+      "addedAt": "2026-12-09",
+      "image": "img__pr-craft-anything.webp"
+    },
+    {
+      "id": "pr-xerj",
+      "name": "Xerj",
+      "title": "xerj-org/xerj：单二进制 AI 搜索引擎 + MCP 服务器",
+      "desc": "面向机器人与智能体的 AI 搜索引擎及 MCP 服务器：一个 Rust 二进制即可索引代码、文档、日志、JSONL/CSV 与 PDF，支持 BM25 全文、向量与混合检索，无需 grep 的代码搜索、智能体记忆与 RAG，并提供兼容 Elasticsearch 的 API 与记忆语料库服务。",
+      "url": "https://github.com/xerj-org/xerj",
+      "tags": [
+        "AI搜索",
+        "MCP",
+        "Rust",
+        "RAG"
+      ],
+      "custom": false,
+      "notes": "GitHub API（2026-12-09）：26,112 stars / 1,396 forks / Rust / Apache-2.0。",
+      "addedAt": "2026-12-09",
+      "image": "img__pr-xerj.webp"
     }
   ],
   "airdrops": [
@@ -19647,6 +20229,58 @@ window.TOKEN_WORKBENCH_DATA = {
       "safety": "只认 airdrops.io 官方页面，不点群内/私信链接，不输助记词；凡要求先转账「激活」或付费的页面一律是假站。",
       "custom": false,
       "addedAt": "2026-12-08"
+    },
+    {
+      "id": "ad-antseed-ants",
+      "name": "Antseed · ANTS 空投",
+      "title": "Antseed · ANTS：付费 AI 用户每周四领取空投奖励",
+      "desc": "Antseed 面向付费 AI 用户发放 ANTS 空投：以实际付费使用 AI 服务为资格，每周四发放一次、可循环领取，参与门槛为真实付费使用，无需额外操作，按官方页面规则核对资格即可。",
+      "url": "https://cryptocompass.com/articles/best-crypto-airdrops-december-2026-5-projects-deadlines",
+      "chain": "Antseed",
+      "reward": "ANTS 空投奖励（付费 AI 用户每周四发放）",
+      "claimMethod": "使用付费 AI 服务获得资格，每周四在官方页面领取",
+      "deadline": "每周四发放，长期有效（以官方页面为准）",
+      "status": "claiming",
+      "tags": [
+        "空投",
+        "付费用户",
+        "每周发放"
+      ],
+      "steps": [
+        "打开 Antseed 官方空投页面",
+        "确认付费 AI 使用资格",
+        "每周四在发放时段领取 ANTS 奖励",
+        "领取后核对到账记录"
+      ],
+      "safety": "只认官方页面，不点群内/私信链接，不输助记词；凡要求先转账「激活」或付费的页面一律是假站。",
+      "custom": false,
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "ad-flop",
+      "name": "FLOP · 测试网空投",
+      "title": "FLOP：公共测试网已开放，关注后续激活块",
+      "desc": "FLOP 公共测试网于 2026 年 11 月 24 日开放，但开放阶段不计分：测试代币无实际价值，加入并不自动获得奖励资格，凭证赚取需等待未来的激活块，激活前的操作不做回补；目前无主网代币与领取通道，需关注官方验证页与状态页，谨防售卖早期 FLOP 的假站。",
+      "url": "https://cryptocompass.com/articles/best-crypto-airdrops-december-2026-5-projects-deadlines#flop",
+      "chain": "FLOP",
+      "reward": "测试网凭证（暂无价值，等待激活块）",
+      "claimMethod": "关注官方验证页与状态页，激活块公布后按规则参与",
+      "deadline": "测试网阶段无明确截止（激活时间未公布）",
+      "status": "upcoming",
+      "tags": [
+        "空投",
+        "测试网",
+        "关注中"
+      ],
+      "steps": [
+        "打开 FLOP 官方验证页确认真实域名",
+        "关注测试网状态页的激活块公告",
+        "激活块公布前的操作不做回补，暂不产生价值",
+        "谨防售卖早期 FLOP 的假站"
+      ],
+      "safety": "只认官方验证页，不点群内/私信链接，不输助记词；测试代币无实际价值，凡要求先转账「激活」或付费的页面一律是假站。",
+      "custom": false,
+      "addedAt": "2026-12-09"
     }
   ],
   "updateLog": [
