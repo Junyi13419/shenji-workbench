@@ -4417,7 +4417,7 @@ window.TOKEN_WORKBENCH_DATA = {
         "限时活动",
         "代码模型"
       ],
-      "notes": "Xing4.1-Preview 为中国电信开源的 285B MoE 模型（Apache 2.0），原生 100 万上下文，API 兼容 OpenAI 协议（Base URL https://api-maas.teleai.com.cn/v1）；额度仅限该模型使用。",
+      "notes": "Xing4.1-Preview 为中国电信开源的 285B MoE 代码模型（Apache 2.0），原生 100 万上下文，额度仅限该模型使用。领取与核销步骤：1）电脑打开 teleai.com.cn，注册或登录天翼AI开放平台账号并完成实名认证（仅主账号可领，子账号不能领）；2）进入领券页 console.teleai.com.cn/model-service-web/coupon，点击「立即免费领取」，领取 Xing4.1-Preview 10 亿 Tokens 资源包券（每账号限领一次）；3）领券后 10 天内，在 PC 端登录控制台，进入「星辰 MaaS 模型服务平台 → 开通管理」；4）选择标价 999 元的 Xing4.1-Preview 10 亿 Tokens 资源包，用券核销，实付 0 元下单，额度随即到账；5）在星辰 MaaS 控制台创建 API Key，模型选 Xing4.1-Preview 即可调用（Base URL https://api-maas.teleai.com.cn/v1，兼容 OpenAI 协议，可接入 Claude Code、OpenCode 等工具）。注意：券领取后 10 天内必须完成核销，逾期作废，建议领完当天走完核销流程。",
       "statusTag": "active",
       "discoveredAt": "2026-12-08"
     },
@@ -4498,6 +4498,93 @@ window.TOKEN_WORKBENCH_DATA = {
         "编程模型"
       ],
       "notes": "Tinsel Alpha 在 OpenRouter 与 OpenCode 限时免费：100 万上下文、52 万最大输出，声明用户数据不用于训练。",
+      "statusTag": "active"
+    },
+    {
+      "id": "offer-nebius-builder",
+      "provider": "Nebius",
+      "title": "Nebius AI Builder Program：免费加入送 $25 Token Factory 推理额度",
+      "url": "https://nebius.com/builders",
+      "discoveredAt": "2026-12-09",
+      "quota": "$25 Token Factory 推理额度（另含 $25 AI Cloud、$25 Tavily、$50 Toloka）",
+      "quotaTier": 10,
+      "cadence": "一次性（90 天有效）",
+      "claimMethod": "在 nebius.com/builders 填写报名表（需 GitHub 主页与开发方向），邮箱验证通过后领取额度",
+      "deadline": null,
+      "deadlineText": "额度发放后 90 天内有效",
+      "requirements": [
+        "注册账号",
+        "邮箱验证",
+        "填写报名表"
+      ],
+      "region": "全球（含中国，需通过合规筛查）",
+      "source": "网络更新",
+      "sourceUrl": "https://nebius.com/builders-terms-and-conditions",
+      "tags": [
+        "免费额度",
+        "Token Factory",
+        "开源模型",
+        "免绑卡",
+        "海外"
+      ],
+      "notes": "Nebius AI Builder Program 免费加入，送 $25 Token Factory 开源模型推理额度，另含 $25 AI Cloud 算力、$25 Tavily 搜索、$50 Toloka 评测额度。所有赠送额度自发放日起 90 天有效、不可转让，仅限学习、测试与原型实验，不能用于生产业务。报名表必填 GitHub 主页链接与所属组织，临时邮箱会被屏蔽，每已验证邮箱限注册一个账号。",
+      "statusTag": "active"
+    },
+    {
+      "id": "offer-vercel-ai-gateway",
+      "provider": "Vercel",
+      "title": "Vercel AI Gateway：每团队账号每月 $5 免费额度，一个 Key 调 400+ 模型",
+      "url": "https://vercel.com/docs/ai-gateway/pricing",
+      "discoveredAt": "2026-12-09",
+      "quota": "每月 $5 AI Gateway 免费额度",
+      "quotaTier": 10,
+      "cadence": "每月",
+      "claimMethod": "注册 Vercel 团队账号，在 AI Gateway 面板创建 API Key 即用（需绑定支付方式激活免费额度）",
+      "deadline": null,
+      "deadlineText": null,
+      "requirements": [
+        "注册账号",
+        "绑定支付方式"
+      ],
+      "region": "全球",
+      "source": "网络更新",
+      "sourceUrl": "https://vercel.com/docs/ai-gateway/pricing",
+      "tags": [
+        "免费额度",
+        "API网关",
+        "多模型",
+        "OpenAI兼容",
+        "海外"
+      ],
+      "notes": "Vercel AI Gateway 提供单一 API Key 调用 400+ 模型（GPT、Claude、Gemini、DeepSeek、Kimi 等），每个 Vercel 团队账号每月 $5 免费额度，从首次请求起算，仅限 Free Tier eligible 模型、速率限制低于付费档，超出返回 429。免费档不含 BYOK；绑定支付方式购买额度后即转付费档，月度免费额度不再适用。",
+      "statusTag": "active"
+    },
+    {
+      "id": "offer-perplexity-api",
+      "provider": "Perplexity",
+      "title": "Perplexity API：部分新账号一次性 $10 注册点数",
+      "url": "https://docs.perplexity.ai",
+      "discoveredAt": "2026-12-09",
+      "quota": "一次性 $10 注册点数",
+      "quotaTier": 10,
+      "cadence": "一次性（60 天有效）",
+      "claimMethod": "注册 Perplexity 账号，在 API 控制台添加付款方式后创建 Key，用量优先扣注册点数",
+      "deadline": null,
+      "deadlineText": "注册点数发放后 60 天过期",
+      "requirements": [
+        "注册账号",
+        "添加付款方式"
+      ],
+      "region": "全球（官方支持地区不含中国内地）",
+      "source": "网络更新",
+      "sourceUrl": "https://www.perplexity.ai/help-center/en/articles/10354847-api-payment-and-billing",
+      "tags": [
+        "免费额度",
+        "搜索API",
+        "sonar",
+        "海外"
+      ],
+      "notes": "Perplexity API 对部分新账号发放一次性 $10 注册点数，发放 60 天后未用完即清零；API 用量先扣注册点数，再扣自购点数，自购点数不过期。API 与 Perplexity Pro 订阅相互独立，无需订阅即可使用 API。官方支持地区不含中国内地，Free 计划点数为 0，需先添加付款方式才能生成 API Key。",
       "statusTag": "active"
     }
   ],
