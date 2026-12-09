@@ -4586,6 +4586,59 @@ window.TOKEN_WORKBENCH_DATA = {
       ],
       "notes": "Perplexity API 对部分新账号发放一次性 $10 注册点数，发放 60 天后未用完即清零；API 用量先扣注册点数，再扣自购点数，自购点数不过期。API 与 Perplexity Pro 订阅相互独立，无需订阅即可使用 API。官方支持地区不含中国内地，Free 计划点数为 0，需先添加付款方式才能生成 API Key。",
       "statusTag": "active"
+    },
+    {
+      "id": "offer-dahl-inference",
+      "provider": "Dahl Inference",
+      "title": "Dahl Inference：注册送 1 亿 Token 额度池，免绑卡",
+      "url": "https://inference.dahl.global",
+      "discoveredAt": "2026-12-09",
+      "quota": "注册送 1 亿 Token 额度池",
+      "quotaTier": 80,
+      "cadence": "一次性（7 天保活）",
+      "claimMethod": "用户名注册后在账号额度池中分配额度到 API Key 即可调用",
+      "deadline": null,
+      "deadlineText": "7 天不发请求额度作废，注册指纹即登录凭证需妥善保存",
+      "requirements": [
+        "注册账号"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://inference.dahl.global",
+      "tags": [
+        "1亿Token",
+        "免绑卡",
+        "OpenAI兼容"
+      ],
+      "notes": "Dahl Inference 走去中心化算力，注册即有 1 亿 Token 额度池，OpenAI 兼容接口可直连 Cherry Studio、OpenCode，模型随算力轮换，额度需分配到 Key 才能调用。",
+      "statusTag": "active"
+    },
+    {
+      "id": "offer-telnyx-accelerator",
+      "provider": "Telnyx",
+      "title": "Telnyx AI Accelerator：通过审核最高领 $20,000 免费额度",
+      "url": "https://telnyx.com",
+      "discoveredAt": "2026-12-09",
+      "quota": "最高 US$20,000 免费额度（审核制）",
+      "quotaTier": 70,
+      "cadence": "一次性申请赠金",
+      "claimMethod": "提交项目用途与预计调用规模申请，审核通过后额度进入账户",
+      "deadline": null,
+      "deadlineText": "计划额度用于抵扣 AI 服务开销，以审核与账户页面为准",
+      "requirements": [
+        "提交申请",
+        "项目审核"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://telnyx.com",
+      "tags": [
+        "2万美元",
+        "AI语音",
+        "申请制"
+      ],
+      "notes": "Telnyx AI Accelerator 面向通过审核的团队提供最高 2 万美元免费额度，适合语音 AI、客服机器人等吃调用量的原型验证。",
+      "statusTag": "active"
     }
   ],
   "resources": [
@@ -6795,6 +6848,33 @@ window.TOKEN_WORKBENCH_DATA = {
         "免绑卡"
       ],
       "notes": "Anyscale 注册即送 $100 免费额度，可用于 Ray 平台 CPU/GPU 分布式计算，免信用卡。"
+    },
+    {
+      "id": "res-lightning-ai",
+      "provider": "Lightning AI",
+      "title": "Lightning AI：最高 30 积分免费算力（约 50-80 GPU 小时）+ 免费 CPU Studio",
+      "url": "https://lightning.ai",
+      "discoveredAt": "2026-12-09",
+      "type": "GPU 云",
+      "quota": "最高 30 积分（约 50-80 GPU 小时）+ 免费 CPU Studio",
+      "quotaTier": 60,
+      "cadence": "注册赠 5 积分，绑卡后补 25 积分（12 个月有效）",
+      "claimMethod": "注册 Lightning AI 账号，验证手机号后即可使用免费 Studio 与积分",
+      "deadline": null,
+      "deadlineText": "免费积分 12 个月有效，CPU Studio 每 4 小时重启",
+      "requirements": [
+        "注册账号",
+        "手机号验证"
+      ],
+      "region": "海外",
+      "source": "网络更新",
+      "sourceUrl": "https://lightning.ai",
+      "tags": [
+        "GPU小时",
+        "免费Studio",
+        "免绑卡"
+      ],
+      "notes": "Lightning AI 免费档无需绑卡：最高 30 积分约 50-80 GPU 小时，另提供 1 个免费 CPU Studio 与 50GB 持久存储，适合学生与模型训练实验。"
     }
   ],
   "githubTrending": [
@@ -8942,6 +9022,69 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "GitHub API（2026-12-09）：3,397 stars / 353 forks / JavaScript / MIT。",
       "image": "img__gt-game-anything.webp",
       "description": "港大团队开源的 Game-Anything：把想学的知识写进游戏胜负规则，在浏览器里边玩边学，同一套规则还能拿来训练 AI 智能体，支持浏览器内直接运行，上线后快速升温。"
+    },
+    {
+      "id": "gt-opencli",
+      "fullName": "jackwener/OpenCLI",
+      "title": "jackwener/OpenCLI：把任意网站变成 CLI，让 AI Agent 用登录态浏览器",
+      "url": "https://github.com/jackwener/OpenCLI",
+      "discoveredAt": "2026-12-09",
+      "rank": 1,
+      "period": "today",
+      "language": "JavaScript",
+      "stars": 32995,
+      "forks": 3309,
+      "gain": 0,
+      "tags": [
+        "网站转CLI",
+        "浏览器自动化",
+        "Agent"
+      ],
+      "notes": "GitHub API（2026-12-09）：32,995 stars / 3,309 forks / JavaScript / Apache-2.0。",
+      "image": "img__gt-opencli.webp",
+      "description": "OpenCLI 让 AI Agent 把任意网站变成命令行工具，并直接使用用户已登录的 Chrome 浏览器完成操作，覆盖日常浏览、自动化与登录态场景，JavaScript 实现，Apache-2.0 开源，适合需要代理操作已登录网页的开发者。"
+    },
+    {
+      "id": "gt-magnitude",
+      "fullName": "magnitudedev/magnitude",
+      "title": "magnitudedev/magnitude：把模型摊到 GPU/内存/SSD 的本地推理引擎",
+      "url": "https://github.com/magnitudedev/magnitude",
+      "discoveredAt": "2026-12-09",
+      "rank": 2,
+      "period": "today",
+      "language": "Rust",
+      "stars": 14108,
+      "forks": 1187,
+      "gain": 0,
+      "tags": [
+        "本地推理",
+        "模型部署",
+        "Rust"
+      ],
+      "notes": "GitHub API（2026-12-09）：14,108 stars / 1,187 forks / Rust / Apache-2.0。",
+      "image": "img__gt-magnitude.webp",
+      "description": "Magnitude 是开源推理引擎，把模型分布到 GPU、内存与固态硬盘上，让大模型在普通 Mac、PC（Apple Silicon、NVIDIA、AMD、Intel 或纯 CPU）上也能跑起来，适合想在本地设备上跑大模型的开发者。"
+    },
+    {
+      "id": "gt-concat",
+      "fullName": "jub0t/Concat",
+      "title": "jub0t/Concat：开源免费的本地优先视频剪辑工具（CapCut 替代）",
+      "url": "https://github.com/jub0t/Concat",
+      "discoveredAt": "2026-12-09",
+      "rank": 3,
+      "period": "today",
+      "language": "Rust",
+      "stars": 25470,
+      "forks": 3166,
+      "gain": 0,
+      "tags": [
+        "视频剪辑",
+        "开源",
+        "本地优先"
+      ],
+      "notes": "GitHub API（2026-12-09）：25,470 stars / 3,166 forks / Rust / AGPL-3.0。",
+      "image": "img__gt-concat.webp",
+      "description": "Concat 是免费、开源、local-first 的跨平台视频剪辑应用，定位为 CapCut 的替代方案，基于 ffmpeg，支持非线性编辑与 MCP 集成，适合想本地剪辑、不想依赖云端工具的创作者。"
     }
   ],
   "skills": [
@@ -12028,6 +12171,72 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "GitHub API（2026-12-09）：15,173 stars / 1,293 forks / Rust / MIT。",
       "status": "active",
       "image": "img__sk-rust-anything.webp"
+    },
+    {
+      "id": "sk-cc-skills-golang",
+      "name": "cc-skills-golang",
+      "repo": "samber/cc-skills-golang",
+      "title": "cc-skills-golang：46 个按需加载的 Go 编程技能包",
+      "desc": "面向 Claude Code、Codex、Gemini、Copilot、Cursor 等代理的 Go 技能包：覆盖语言、测试、安全、可观测性等主题，按需加载不挤占模型上下文；由作者 Go 项目提交记录经 Claude Code 引导生成、人工编辑测试，MIT 开源，2026 年 12 月发布。",
+      "url": "https://github.com/samber/cc-skills-golang",
+      "discoveredAt": "2026-12-09",
+      "category": "编程语言",
+      "install": "通过 skills.sh 安装命令 npx skills add samber/cc-skills-golang，或克隆仓库按需加载",
+      "sourceUrl": "https://github.com/samber/cc-skills-golang",
+      "installs": "4.1K stars",
+      "tier": 50,
+      "tags": [
+        "Go",
+        "技能包",
+        "按需加载"
+      ],
+      "notes": "GitHub API（2026-12-09）：4,115 stars / 277 forks / Go / MIT。",
+      "status": "active",
+      "image": "img__sk-cc-skills-golang.webp"
+    },
+    {
+      "id": "sk-claude-skills",
+      "name": "claude-skills",
+      "repo": "Jeffallan/claude-skills",
+      "title": "claude-skills v0.5.4：72 个全栈开发技能，新增 Playwright 录制转测试",
+      "desc": "72 个面向全栈开发者的专用技能，覆盖 Laravel 12、Symfony 7.4、Go 1.26、Next.js 15、Angular 21 等技术栈；v0.5.4（2026-12-04）新增 playwright-recording-processor 技能，把 Playwright 原始录制转成测试，并修复多个示例，适合把编码代理变成专科工程师。",
+      "url": "https://github.com/Jeffallan/claude-skills",
+      "discoveredAt": "2026-12-09",
+      "category": "全栈开发",
+      "install": "克隆仓库后按 README 将技能安装到编码代理使用",
+      "sourceUrl": "https://github.com/Jeffallan/claude-skills",
+      "installs": "12.6K stars",
+      "tier": 60,
+      "tags": [
+        "全栈技能",
+        "Playwright",
+        "多技术栈"
+      ],
+      "notes": "GitHub API（2026-12-09）：12,637 stars / 1,260 forks / Python / MIT。",
+      "status": "active",
+      "image": "img__sk-claude-skills.webp"
+    },
+    {
+      "id": "sk-opencode-power-pack",
+      "name": "opencode-power-pack",
+      "repo": "waybarrios/opencode-power-pack",
+      "title": "opencode-power-pack：55 个技能的多 Harness 技能包",
+      "desc": "打包 55 个 SKILL.md 工作流，同时面向 Claude Code、Codex、OpenCode 1/2 与 Pi 四种代理发行，涵盖代码审查、安全审计、功能开发、前端设计与 Hugging Face 工具链，带可选的沙箱运行器与上游溯源清单，适合需要一套技能多平台复用的团队。",
+      "url": "https://github.com/waybarrios/opencode-power-pack",
+      "discoveredAt": "2026-12-09",
+      "category": "多 Harness 编排",
+      "install": "按 README 用 npm 或插件市场安装，可只装指定技能或启用沙箱运行器",
+      "sourceUrl": "https://github.com/waybarrios/opencode-power-pack",
+      "installs": "562 stars",
+      "tier": 40,
+      "tags": [
+        "多Harness",
+        "技能包",
+        "代码审查"
+      ],
+      "notes": "GitHub API（2026-12-09）：562 stars / 48 forks / Python / MIT。",
+      "status": "active",
+      "image": "img__sk-opencode-power-pack.webp"
     }
   ],
   "tutorials": [
@@ -14834,6 +15043,50 @@ window.TOKEN_WORKBENCH_DATA = {
       "tier": 80,
       "status": "active",
       "image": "img__tu-gen-academy.webp"
+    },
+    {
+      "id": "tu-llm-cookbook",
+      "title": "llm-cookbook：吴恩达大模型系列课程中文版（Datawhale）",
+      "desc": "Datawhale 出品的面向开发者的 LLM 入门教程，是吴恩达大模型系列课程的中文版，翻译、复现并优化了 11 门课程，覆盖从提示工程、RAG 开发到模型微调的完整入门路径，Jupyter Notebook 形式，免费开源，2026-12-07 更新。",
+      "url": "https://github.com/datawhalechina/llm-cookbook",
+      "discoveredAt": "2026-12-09",
+      "category": "LLM 入门",
+      "org": "Datawhale",
+      "level": "入门",
+      "format": "开源教程",
+      "lang": "中文",
+      "duration": "11 门课程",
+      "sourceUrl": "https://github.com/datawhalechina/llm-cookbook",
+      "tags": [
+        "吴恩达",
+        "中文版",
+        "免费"
+      ],
+      "tier": 90,
+      "status": "active",
+      "image": "img__tu-llm-cookbook.webp"
+    },
+    {
+      "id": "tu-baidu-llm",
+      "title": "从零学习大语言模型：基础到应用实战指南",
+      "desc": "百度开发者中心教程：以构建可验证的知识问答应用为主线，讲解大语言模型基础、提示词设计、模型接入、检索增强生成（RAG）、低秩适配（LoRA）微调与部署评估，帮助读者从理解原理走到交付可评估的应用，适合有少量编程基础的开发者与技术负责人。",
+      "url": "https://developer.baidu.com/article/detail.html?id=12275823",
+      "discoveredAt": "2026-12-09",
+      "category": "大模型实战",
+      "org": "百度开发者中心",
+      "level": "入门→进阶",
+      "format": "图文教程",
+      "lang": "中文",
+      "duration": "按章节",
+      "sourceUrl": "https://developer.baidu.com/article/detail.html?id=12275823",
+      "tags": [
+        "RAG",
+        "LoRA",
+        "实战"
+      ],
+      "tier": 60,
+      "status": "active",
+      "image": "th__ai-model.webp"
     }
   ],
   "monetization": [
@@ -18204,6 +18457,93 @@ window.TOKEN_WORKBENCH_DATA = {
       "status": "active",
       "image": "img__m-dec-microsaas.webp",
       "sourceUrl": "https://mp.weixin.qq.com/s?__biz=MzU2MDU3MTMwMw==&mid=2247483778&idx=1&sn=b520f24a2f45d2db35c845c0677ee34c&chksm=fdcb71283d9c5da0995984f9b2c8d4c4fce4cd82a427ad95836a83d92bcb96ab68466be16e73#microsaas"
+    },
+    {
+      "id": "m-dec-4jobs",
+      "title": "新手做 AI 月入过万的 4 种活：从探店代做到众包出题",
+      "url": "http://a.71muke.com/announcement/2026085260",
+      "discoveredAt": "2026-12-09",
+      "group": "五、2026年12月新增方向",
+      "track": "AI 众包与代做",
+      "tagline": "四个可落地的 AI 副业个案",
+      "way": "盘点四个公开报道的 AI 副业个案：00 后女生做 AI 探店代做月入 4-5 万；法律从业者在众包平台出题月入两万多；外卖员整理聊天记录转 Excel 月流水 11240 元；接定制 PPT 月入 8120 元。核心不是技术而是具体的人、具体的地方、具体的办法：先算清账、小单堆量、守住交付。",
+      "logic": "都是个案非行业平均，能复制的是「小单定价 + 稳定交付 + 持续迭代」的打法，而非收入数字。",
+      "source": "网络更新",
+      "level": "入门→进阶",
+      "resources": [
+        {
+          "name": "新手做 AI 月入过万的 4 种活（71AI应用学院）",
+          "url": "http://a.71muke.com/announcement/2026085260"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "众包出题",
+        "探店代做",
+        "个案拆解"
+      ],
+      "tier": 50,
+      "status": "active",
+      "image": "img__m-dec-4jobs.webp",
+      "sourceUrl": "http://a.71muke.com/announcement/2026085260"
+    },
+    {
+      "id": "m-dec-ppt",
+      "title": "AI 做 PPT/简历副业：月接 47 单、平均月入 1.1 万的 5 步实操",
+      "url": "http://a.71muke.com/announcement/2026085322",
+      "discoveredAt": "2026-12-09",
+      "group": "五、2026年12月新增方向",
+      "track": "AI 做 PPT/简历接单",
+      "tagline": "门槛最低、复制性最强的副业赛道",
+      "way": "95 后 HR 业余用 AI 帮人做 PPT 和简历，一个月接 47 单、最高一单 800 元，工具几乎零成本（Gamma、Kimi、ChatGPT 均有免费额度）；5 步上手：选细分赛道、备 3 套工具、闲鱼/小红书接单、用 Prompt 出稿并手动调整 30%、按时交付做复购。",
+      "logic": "拼执行力不拼创意，客户精准刚需、复购率高，把交付做扎实比追风口更稳。",
+      "source": "网络更新",
+      "level": "入门→进阶",
+      "resources": [
+        {
+          "name": "AI 做 PPT/简历副业 5 步实操（71AI应用学院）",
+          "url": "http://a.71muke.com/announcement/2026085322"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "PPT接单",
+        "简历优化",
+        "高复购"
+      ],
+      "tier": 50,
+      "status": "active",
+      "image": "th__ai-money.webp",
+      "sourceUrl": "http://a.71muke.com/announcement/2026085322"
+    },
+    {
+      "id": "m-dec-video",
+      "title": "AI 视频临界点已至：30 秒直出与 Agent 剪片的 1-2 年窗口期",
+      "url": "https://billionare.me/brief",
+      "discoveredAt": "2026-12-09",
+      "group": "五、2026年12月新增方向",
+      "track": "AI 视频工具变现",
+      "tagline": "成本拐点叠加编程 Agent 剪片",
+      "way": "Seedance 2.5 与可灵已支持一次生成 30 秒视频，MiniMax H3 成本降至约 1 分钱 1 秒，模型全家桶集齐；30 秒直出叠加低成本拐点，配合编程 Agent 自动剪片，视频生成与增强工具迎来爆发窗口，适合尽快补齐新模型画质增强对比内容承接搜索流量。",
+      "logic": "成本拐点 + Agent 自动化双轮驱动，先占内容位再谈放大。",
+      "source": "网络更新",
+      "level": "进阶",
+      "resources": [
+        {
+          "name": "商业情报 2026-12（生财 AI 情报网联合精选）",
+          "url": "https://billionare.me/brief"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "AI视频",
+        "剪片Agent",
+        "窗口期"
+      ],
+      "tier": 60,
+      "status": "active",
+      "image": "img__m-dec-video.webp",
+      "sourceUrl": "https://billionare.me/brief"
     }
   ],
   "news": [
@@ -19313,6 +19653,14 @@ window.TOKEN_WORKBENCH_DATA = {
       "date": "2026-12-09",
       "summary": "Meta 在美国 Meta Lab 门店推出与 AI 代理「Muse」对话的专用装置 Muse Charm，售价 299 美元、附 Verizon 5G 网络 12 个月，面向美国 18 岁以上用户，本周起亦通过 Muse 渠道销售，日本上市时间尚未公布。",
       "image": "th__ai-model.webp"
+    },
+    {
+      "title": "中国信通院发布 12 月「方升」大模型基准测试：Claude Fable 5.2 居首，国产 MiniMax M4 跻身前十",
+      "url": "https://www.cls.cn/detail/2557606",
+      "source": "科创板日报",
+      "date": "2026-12-09",
+        "summary": "据科创板日报报道，中国信通院发布 12 月「方升」大模型基准测试，Claude Fable 5.2 位列榜首，国产 MiniMax M4 成功跻身前十，显示国产大模型在基准评测中的持续进步。",
+"image": "th__ai-model.webp"
     }
   ],
   "projects": [
@@ -19766,6 +20114,39 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "GitHub API（2026-12-09）：26,112 stars / 1,396 forks / Rust / Apache-2.0。",
       "addedAt": "2026-12-09",
       "image": "img__pr-xerj.webp"
+    },
+    {
+      "id": "pr-rust-blender-mcp",
+      "name": "rust-blender-mcp",
+      "title": "EL4CTEO/rust-blender-mcp：Rust 版 Blender MCP，工具调用快 20 倍",
+      "desc": "用 Rust 重写的 Blender 模型上下文协议服务端，AI 客户端可直接调用二十一类类型化工具完成建模、上材质与渲染，官方称工具调用速度比 Python 方案快约 20 倍，Apache-2.0 开源，适合让 AI Agent 高速操控 Blender 做 3D 创作。",
+      "url": "https://github.com/EL4CTEO/rust-blender-mcp",
+      "tags": [
+        "Blender",
+        "MCP",
+        "Rust",
+        "3D建模"
+      ],
+      "custom": false,
+      "notes": "GitHub API（2026-12-09）：1,091 stars / 84 forks / Rust / Apache-2.0。",
+      "addedAt": "2026-12-09",
+      "image": "img__pr-rust-blender-mcp.webp"
+    },
+    {
+      "id": "pr-meshmuse",
+      "name": "Meshmuse",
+      "title": "liebridunin1973/meshmuse：住在 Blender 里的对话式 AI 美术助理",
+      "desc": "Meshmuse 是 Blender 内的对话式 AI 美术助理：用自然语言搭物体、材质与灯光，每一步改动前设确认关卡且可撤销，并内置 MCP 桥供外部 AI 客户端连接，支持本地或云端模型，适合在 3D 场景里边聊边做的创作者。",
+      "url": "https://github.com/liebridunin1973/meshmuse",
+      "tags": [
+        "Blender",
+        "AI美术",
+        "MCP"
+      ],
+      "custom": false,
+      "notes": "GitHub API（2026-12-09）：1,069 stars / 13 forks / MIT。",
+      "addedAt": "2026-12-09",
+      "image": "img__pr-meshmuse.webp"
     }
   ],
   "airdrops": [
@@ -20366,6 +20747,58 @@ window.TOKEN_WORKBENCH_DATA = {
         "谨防售卖早期 FLOP 的假站"
       ],
       "safety": "只认官方验证页，不点群内/私信链接，不输助记词；测试代币无实际价值，凡要求先转账「激活」或付费的页面一律是假站。",
+      "custom": false,
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "ad-hyperliquid-s2",
+      "name": "Hyperliquid Season 2",
+      "title": "Hyperliquid Season 2：向活跃交易者分发 38.88% 未来代币",
+      "desc": "Hyperliquid 是去中心化永续合约 DEX，Season 2 将 38.88% 的未来代币排放分发给活跃交易者与质押者，按 Season 1 经验活跃交易者最高可获约 10 万美元等值奖励；平台报告 100% 运行时间，参与需在官方页面按交易与质押规则积累资格。",
+      "url": "https://hyperliquid.xyz",
+      "chain": "Hyperliquid",
+      "reward": "38.88% 未来 HYPE 代币排放（活跃交易者最高约 $100,000）",
+      "claimMethod": "在 Hyperliquid 官方平台活跃交易与质押积累资格，按赛季规则领取",
+      "deadline": "赛季进行中，以官方页面为准",
+      "status": "claiming",
+      "tags": [
+        "空投",
+        "交易",
+        "DEX"
+      ],
+      "steps": [
+        "打开 Hyperliquid 官方平台并注册账户",
+        "按赛季规则进行交易与质押积累资格",
+        "在官方页面查看 Season 2 排放与领取入口",
+        "领取后核对到账记录"
+      ],
+      "safety": "只认官方平台与页面，不点群内/私信链接，不输助记词；加密交易风险高，勿为空投放大仓位。",
+      "custom": false,
+      "addedAt": "2026-12-09"
+    },
+    {
+      "id": "ad-verityai",
+      "name": "VerityAI",
+      "title": "VerityAI（VERITY）空投：MEXC 瓜分 50,000 奖池",
+      "desc": "庆祝 VerityAI（VERITY）上线，MEXC 推出 Airdrop+ 活动：新用户充值瓜分 24,000 USDT，另有现货、合约挑战与邀请奖励，活动时间 2026 年 12 月 5 日至 12 月 15 日；VerityAI 是面向信息经济的去中心化声誉基础设施，用 AI 驱动的声誉引擎衡量与验证可信度。",
+      "url": "https://www.mexc.ge/zh-TW/announcements/article/airdrop-17827791540078",
+      "chain": "VERITY",
+      "reward": "瓜分 50,000 奖池（充值/交易/邀请多项奖励）",
+      "claimMethod": "在 MEXC 活动页报名并完成充值或交易任务",
+      "deadline": "2026-12-15 16:00（UTC+8）截止",
+      "status": "claiming",
+      "tags": [
+        "空投",
+        "MEXC",
+        "限时"
+      ],
+      "steps": [
+        "打开 MEXC VerityAI 空投活动页",
+        "注册并报名参与 Airdrop+ 活动",
+        "完成新用户充值或交易任务瓜分奖池",
+        "活动截止前核对奖励到账"
+      ],
+      "safety": "只认 MEXC 官方活动页，不点群内/私信链接，不输助记词；活动截止前完成任务，谨防假站与钓鱼页面。",
       "custom": false,
       "addedAt": "2026-12-09"
     }
