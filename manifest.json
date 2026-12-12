@@ -3,7 +3,7 @@
   "short_name": "神机工作台",
   "description": "神机 · SHENJI 全板块资源工作台：免费Token、GitHub趋势、技能库、教程、变现、资讯、项目、空投一站聚合，每日自动更新",
   "lang": "zh-CN",
-  "start_url": "./",
+  "start_url": "./?sharecode=D3KACNHCUW",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",

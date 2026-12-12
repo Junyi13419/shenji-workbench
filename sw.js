@@ -5,7 +5,9 @@ const PRECACHE = ['./', './index.html', './manifest.json', './sw.js'];
 self.addEventListener('install', (event) => {
   event.waitUntil(
     caches.open(CACHE_NAME)
-      .then((cache) => cache.addAll(PRECACHE))
+      .then((cache) => cache.addAll(PRECACHE).catch(() => {
+        // 预缓存失败（如分享码门控拦截）时不阻塞安装，后续访问再补缓存
+      }))
       .then(() => self.skipWaiting())
   );
 });
@@ -24,14 +26,17 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || (url.protocol !== 'http:' && url.protocol !== 'https:')) return;
 
-  // 页面导航：网络优先，成功时回写缓存，失败时回退缓存，保证离线可打开
+  // 页面导航：网络优先，成功时回写缓存；网络异常或门控拦截（非 2xx）时回退缓存，保证离线/过期会话可打开
   if (event.request.mode === 'navigate') {
     event.respondWith(
       fetch(event.request)
         .then((res) => {
-          const copy = res.clone();
-          caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
-          return res;
+          if (res && res.ok) {
+            const copy = res.clone();
+            caches.open(CACHE_NAME).then((cache) => cache.put('./index.html', copy));
+            return res;
+          }
+          return caches.match('./index.html').then((r) => r || caches.match('./') || res);
         })
         .catch(() => caches.match('./index.html').then((r) => r || caches.match('./')))
     );
