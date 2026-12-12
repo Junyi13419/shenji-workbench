@@ -1,0 +1,26 @@
+{
+  "name": "神机 · SHENJI 资源工作台",
+  "short_name": "神机工作台",
+  "description": "神机 · SHENJI 全板块资源工作台：免费Token、GitHub趋势、技能库、教程、变现、资讯、项目、空投一站聚合，每日自动更新",
+  "lang": "zh-CN",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#171206",
+  "theme_color": "#f0d68a",
+  "icons": [
+    {
+      "src": "assets/pwa-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/pwa-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

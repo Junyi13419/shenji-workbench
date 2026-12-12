@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
 <meta name="description" content="神机 SHENJI 资源工作台：全网免费 Token 额度、免费服务器与域名、GitHub 热门榜、AI 教程与 Skill、空投项目与每日 AI 资讯，一站式汇集，每日自动更新。">
 <meta name="keywords" content="免费Token,AI资源,免费额度,GitHub排行榜,AI教程,Skill,空投,神机,SHENJI">
-<meta name="theme-color" content="#090805">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="SHENJI · GOD AI">
@@ -19,6 +18,8 @@
 <meta name="twitter:description" content="全网免费 Token 额度、服务器域名、GitHub 榜单、AI 教程与 Skill、空投项目与每日资讯，每日自动更新。">
 <meta name="twitter:image" content="https://shenji-resource-workbench.app.workbuddy.host/assets/og-cover.jpg?sharecode=LWIAFQPA2A">
 <title>神机 · SHENJI — 以神之眼，观万物之机</title>
+<link rel="manifest" href="manifest.json">
+<meta name="theme-color" content="#f0d68a">
 <link rel="icon" href="assets/shenji.ico?v=4" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/eye-clean-32.png?v=4">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/eye-clean-16.png?v=4">
@@ -26971,6 +26972,16 @@ else requestAnimationFrame(function(){setTimeout(bootApp,0);});
     if(prog>=100){prog=100;clearInterval(timer);timer=null;setTimeout(function(){enter.classList.add('show');},350);}
     fill.style.width=prog+'%';pct.textContent=Math.floor(prog)+'%';
   },110);
+})();
+</script>
+<script>
+/* PWA：注册 Service Worker，实现离线缓存与“添加到主屏幕”安装能力 */
+(function () {
+  if ('serviceWorker' in navigator) {
+    window.addEventListener('load', function () {
+      navigator.serviceWorker.register('./sw.js').catch(function () {});
+    });
+  }
 })();
 </script>
 </body>
