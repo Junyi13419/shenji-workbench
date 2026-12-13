@@ -67,10 +67,6 @@
       });
   }
 
-  /* ===== 页面加载完成后触发检查 ===== */
-  if (document.readyState === 'complete') {
-    checkAndUpdate();
-  } else {
-    window.addEventListener('load', checkAndUpdate);
-  }
+  /* ===== 立即执行检查：脚本在 <head> 中引入，解析到即执行，不等页面渲染完成 ===== */
+  checkAndUpdate();
 })();

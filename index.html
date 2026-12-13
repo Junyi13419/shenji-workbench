@@ -20,6 +20,8 @@
 <title>神机 · SHENJI — 以神之眼，观万物之机</title>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#f0d68a">
+<!-- Service Worker 版本自动检查：置于 <head> 内，HTML 解析到此处立即执行，不等页面渲染完成 -->
+<script src="./sw-version-check.js"></script>
 <link rel="icon" href="assets/shenji.ico?v=4" sizes="any">
 <link rel="icon" type="image/png" sizes="32x32" href="assets/eye-clean-32.png?v=4">
 <link rel="icon" type="image/png" sizes="16x16" href="assets/eye-clean-16.png?v=4">
@@ -27512,6 +27514,5 @@ else requestAnimationFrame(function(){setTimeout(bootApp,0);});
   },110);
 })();
 </script>
-<script src="./sw-version-check.js"></script>
 </body>
 </html>
