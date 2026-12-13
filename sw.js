@@ -1,5 +1,5 @@
 /* 神机 · SHENJI 资源工作台 - Service Worker（离线缓存） */
-const CACHE_NAME = 'shenji-workbench-v1';
+const CACHE_NAME = 'shenji-workbench-v2';
 const PRECACHE = ['./', './index.html', './manifest.json', './sw.js'];
 
 self.addEventListener('install', (event) => {
