@@ -26,10 +26,11 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(event.request.url);
   if (event.request.method !== 'GET' || (url.protocol !== 'http:' && url.protocol !== 'https:')) return;
 
-  // 页面导航：网络优先，成功时回写缓存；网络异常或门控拦截（非 2xx）时回退缓存，保证离线/过期会话可打开
+  // 页面导航：网络优先且强制绕过 HTTP 缓存（no-store），确保每次拿到线上最新；
+  // 成功时回写缓存；网络异常或门控拦截（非 2xx）时回退缓存，保证离线/过期会话可打开
   if (event.request.mode === 'navigate') {
     event.respondWith(
-      fetch(event.request)
+      fetch(event.request, { cache: 'no-store' })
         .then((res) => {
           if (res && res.ok) {
             const copy = res.clone();
