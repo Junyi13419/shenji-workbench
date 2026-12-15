@@ -1516,22 +1516,6 @@ body.tw-modal-open{overflow:hidden}
         <div class="ah-en">SHENJI · CLOUD ACCOUNT</div>
         <div class="ah-sub" data-i18n="login_sub">登录后，个人资料、注册记录、自定义内容将自动同步云端，多端互通不丢失。</div>
       </div>
-      <!-- 注册资料：与账号验证一起填写 -->
-      <div class="reg-grid" id="reg-grid">
-        <input type="file" id="reg-avatar-file" accept="image/*" style="display:none">
-        <div class="reg-title" data-i18n="reg_profile_title">完善注册资料（随账号保存）</div>
-        <div class="reg-avatar-row">
-          <div class="reg-avatar" id="reg-avatar" data-act="upload-reg-avatar" role="button" tabindex="0" title="点击上传自定义头像">?</div>
-          <div class="reg-avatar-tip"><b data-i18n="reg_avatar">头像</b> · <span data-i18n="reg_avatar_tip">选择下方内置头像，或点击左侧头像上传自定义图片（可选）</span></div>
-        </div>
-        <div class="reg-avatar-picks" id="reg-avatar-picks"></div>
-        <div class="reg-field"><label data-i18n="pf_nickname">昵称</label><input id="reg-nickname" data-i18n-ph="pf_nickname_ph" placeholder="你的昵称" maxlength="32"></div>
-        <div class="reg-field"><label data-i18n="reg_age">年龄</label><input id="reg-age" type="number" min="1" max="120" placeholder="—" data-i18n-ph="reg_age_ph"></div>
-        <div class="reg-field wide"><label data-i18n="profile_region">所在地区</label><div id="reg-region"></div></div>
-        <div class="reg-field"><label data-i18n="profile_phone">手机号</label><input id="reg-phone" type="tel" placeholder="—" data-i18n-ph="profile_phone_ph" maxlength="20"></div>
-        <div class="reg-field"><label data-i18n="reg_qq">QQ 号</label><input id="reg-qq" placeholder="—" data-i18n-ph="reg_qq_ph" maxlength="20"></div>
-        <div class="reg-field wide"><label data-i18n="reg_wechat">微信号</label><input id="reg-wechat" placeholder="—" data-i18n-ph="reg_wechat_ph" maxlength="40"></div>
-      </div>
       <div class="auth-tabs">
         <button type="button" class="auth-tab active" data-act="auth-tab" data-tab="email" data-i18n="tab_email">邮箱注册</button>
         <button type="button" class="auth-tab" data-act="auth-tab" data-tab="pwd" data-i18n="tab_pwd">账号密码</button>
@@ -1607,19 +1591,6 @@ body.tw-modal-open{overflow:hidden}
           <section class="panel acct-panel" id="account-card" aria-label="账户概览"></section>
         </aside>
         <div class="profile-main" id="profile-main" style="display:none">
-          <section class="panel profile-form-panel">
-            <div class="panel-head">
-              <div>
-                <h2 data-i18n="center_form_title">个人资料填写</h2>
-                <div class="sub" data-i18n="center_form_sub">填写昵称、头像与个人简介，完善你的个人中心。登录后会随账号同步云端；同时供自动填充书签和 AI 协助注册复用。密码不会被保存。</div>
-              </div>
-            </div>
-            <div class="form-grid" id="profile-form"></div>
-            <div class="form-actions">
-              <button type="button" class="btn primary" data-act="save-profile" data-i18n="save_profile">保存资料</button>
-              <button type="button" class="btn" data-act="copy-profile" data-i18n="copy_profile">复制全部资料</button>
-            </div>
-          </section>
           <section class="panel bookmark-panel">
             <h2 data-i18n="bookmark_title">自动填充书签</h2>
             <div class="sub" data-i18n="bookmark_sub">把下面的按钮拖到浏览器书签栏。以后在任意注册页点一下，即可自动填入上表的邮箱、手机、用户名等字段（密码不会被写入，需手动输入）。</div>
@@ -26819,7 +26790,8 @@ function renderProfile(){
     return section(g.key)+g.keys.map(function(k){return field(byKey(k));}).join('');
   }).join('');
   html+=section('pf_group_region')+'<div class="field" data-wide="1"><label>'+esc(t('profile_region'))+'</label>'+regionSel+'</div>';
-  document.getElementById('profile-form').innerHTML=html;
+  var pfBox=document.getElementById('profile-form');
+  if(pfBox){pfBox.innerHTML=html;}
   updateNickCounter();
   refreshBookmarklet();
 }
