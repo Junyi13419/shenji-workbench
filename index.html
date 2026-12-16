@@ -1215,6 +1215,9 @@ body.tw-modal-open{overflow:hidden}
 }
 
 </style>
+
+<!-- 云服务 SDK（CDN 形式，纯前端无构建步骤） -->
+<script src="https://cdn.jsdelivr.net/npm/@tencent-ai/workbuddy-cloud-sdk@dev/lib/index.global.js"></script>
 </head>
 <body>
 <!-- ===== 开屏启动动画 ===== -->
@@ -25357,9 +25360,9 @@ function applyI18n(){
 
 /* ---------- 云服务（多端同步） ---------- */
 var CLOUD_CONFIG={
-  endpoint:'https://shenji-resource-workbench.app.workbuddy.host',
+  endpoint:'https://shenji-resource-workbench-09920.app.workbuddy.host',
   oauthRelayBaseUrl:'https://www.workbuddy.cn/v2/as/genie-baas/oauth',
-  publishableKey:'wbpk_TGCfmITWAKruDvoIQQcEaw_7ckRS5OaI30SZoz7Uc5riaCXR30wDl5U'
+  publishableKey:'wbpk_WhPhZ7Qwl3c30UiTRebwZj_EvFKzu4mKTf0ox1vODZE21cBWLf4XKCw'
 };
 var cloud=null,cloudReady=false,loggedIn=false,currentUser=null,sdkLoading=null;
 var KIND_MAP={
@@ -25422,6 +25425,34 @@ function cloudPush(kind,value){
     }else{
       cloud.database.from('sync_data').insert({kind:kind,data:value,owner_name:ownerName});
     }
+  });
+}
+
+/* 注册数据同步到云端 reg_users 表：邮箱唯一，已存在则跳过（幂等） */
+function cloudSyncRegUser(email,name,source){
+  if(!cloudReady||!cloud||!cloud.database)return;
+  var payload={email:email,name:name||null,source:source||'local'};
+  cloud.database.from('reg_users').select('id').eq('email',email).maybeSingle().then(function(res){
+    if(res.error)return;
+    if(res.data&&res.data.id)return; /* 云端已有该邮箱注册记录，跳过 */
+    cloud.database.from('reg_users').insert(payload).then(function(r){
+      if(r.error&&r.error.code==='23505'){/* 并发下唯一约束冲突，忽略 */}
+    });
+  });
+}
+/* 从云端拉取全部注册用户（后台管理展示用）；返回 Promise，失败时 reject */
+function cloudFetchRegUsers(){
+  if(!cloudReady||!cloud||!cloud.database)return Promise.reject(new Error('cloud_off'));
+  return cloud.database.from('reg_users').select('email,name,source,created_at').order('created_at',{ascending:false}).then(function(res){
+    if(res.error)throw res.error;
+    return res.data||[];
+  });
+}
+/* 从云端删除指定邮箱的注册记录 */
+function cloudDelRegUser(email){
+  if(!cloudReady||!cloud||!cloud.database)return Promise.reject(new Error('cloud_off'));
+  return cloud.database.from('reg_users').delete().eq('email',email).then(function(res){
+    if(res.error)throw res.error;
   });
 }
 
@@ -25635,6 +25666,7 @@ function submitPwdAuth(email,pass){
     if(!nick||!nick.trim()){if(err)err.textContent=t('login_pwd_err_nick');return;}
     accounts.push({name:nick.trim(),email:email,pass:encodePass(pass),createdAt:new Date().toISOString()});
     saveLocalAccounts(accounts);
+    cloudSyncRegUser(email,nick.trim(),'local'); /* 注册数据同步到云端 */
     var nu={name:nick.trim(),email:email,platform:'本地账号'};
     saveLocalUser(nu);
     onLocalLoginSuccess(nu,t('login_pwd_ok_register'));
@@ -25666,6 +25698,7 @@ function onLoginSuccess(user){
   try{collectRegProfile();}catch(e){}
   closeLoginModal();updateLoginUI();
   cloudPull();toast(t('toast_login_ok'));
+  if(user&&user.email)cloudSyncRegUser(user.email,user.name,'cloud'); /* 云端注册同步 */
   try{if(currentView!=='profile')setView('profile');else renderAccountCard();}catch(e){}
   setTimeout(function(){cloudPull();allocateId();},600);
 }
@@ -27319,10 +27352,26 @@ function fmtRegTime(iso){
 }
 /* 用户注册面板：展示本机已注册用户的昵称、邮箱、注册时间，支持搜索与删除 */
 var adminUsersQuery='';
+var adminUsersCloud=null;   /* 云端注册数据缓存 */
 function renderAdminUsers(){
   var list=document.getElementById('admin-users-list');
   if(!list)return;
-  var accounts=getLocalAccounts();
+  /* 搜索框绑定（静态元素，仅绑定一次） */
+  var si=document.getElementById('adm-users-search');
+  if(si&&!si.dataset.bound){
+    si.dataset.bound='1';
+    si.addEventListener('input',function(){adminUsersQuery=si.value.trim().toLowerCase();renderAdminUsers();});
+  }
+  /* 先以本地数据即时渲染，再异步拉取云端覆盖 */
+  renderAdminUsersRows(getLocalAccounts());
+  cloudFetchRegUsers().then(function(rows){
+    adminUsersCloud=rows.map(function(r){return {name:r.name,email:r.email,createdAt:r.created_at,source:r.source};});
+    renderAdminUsersRows(adminUsersCloud);
+  }).catch(function(){/* 云端不可用，保持本地展示 */});
+}
+function renderAdminUsersRows(accounts){
+  var list=document.getElementById('admin-users-list');
+  if(!list)return;
   /* 侧栏计数徽标 */
   var bd=document.getElementById('adm-users-badge');
   if(bd)bd.textContent=String(accounts.length);
@@ -27333,12 +27382,6 @@ function renderAdminUsers(){
   if(lt){
     var sorted=accounts.slice().sort(function(a,b){return String(b.createdAt||'').localeCompare(String(a.createdAt||''));});
     lt.textContent=sorted.length&&sorted[0].createdAt?fmtRegTime(sorted[0].createdAt):'—';
-  }
-  /* 搜索框绑定（静态元素，仅绑定一次） */
-  var si=document.getElementById('adm-users-search');
-  if(si&&!si.dataset.bound){
-    si.dataset.bound='1';
-    si.addEventListener('input',function(){adminUsersQuery=si.value.trim().toLowerCase();renderAdminUsers();});
   }
   var q=adminUsersQuery;
   var rows=accounts.filter(function(a){
@@ -27362,10 +27405,18 @@ function renderAdminUsers(){
 function adminDelUser(email){
   if(!isAdminMode()){toast(t('toast_admin_only'));return;}
   if(!confirm(t('adm_users_del_confirm')))return;
+  /* 本地删除 */
   var accounts=getLocalAccounts().filter(function(a){return String(a.email||'')!==String(email);});
   saveLocalAccounts(accounts);
-  toast(t('adm_users_del_done'));
-  render();
+  /* 云端删除：成功或失败都刷新界面，失败时从缓存移除保证一致 */
+  cloudDelRegUser(email).catch(function(){
+    if(adminUsersCloud){
+      adminUsersCloud=adminUsersCloud.filter(function(a){return String(a.email||'')!==String(email);});
+    }
+  }).then(function(){
+    toast(t('adm_users_del_done'));
+    render();
+  });
 }
 function renderAdminSearch(){
   var box=document.getElementById('admin-search-results');
