@@ -25428,17 +25428,53 @@ function cloudPush(kind,value){
   });
 }
 
-/* 注册数据同步到云端 reg_users 表：邮箱唯一，已存在则跳过（幂等） */
-function cloudSyncRegUser(email,name,source){
-  if(!cloudReady||!cloud||!cloud.database)return;
+/* 注册同步队列：云服务不可用时暂存 localStorage，恢复后自动补传（按邮箱去重） */
+var REG_SYNC_QUEUE_KEY='tw_reg_sync_queue_v1';
+function regSyncQueue(){try{return JSON.parse(localStorage.getItem(REG_SYNC_QUEUE_KEY)||'[]');}catch(e){return [];}}
+function regSyncEnqueue(item){
+  var q=regSyncQueue();
+  for(var i=0;i<q.length;i++){if(String(q[i].email||'')===String(item.email||''))return;}
+  q.push(item);
+  try{localStorage.setItem(REG_SYNC_QUEUE_KEY,JSON.stringify(q));}catch(e){}
+}
+function regSyncDequeue(email){
+  var q=regSyncQueue().filter(function(it){return String(it.email||'')!==String(email||'');});
+  try{localStorage.setItem(REG_SYNC_QUEUE_KEY,JSON.stringify(q));}catch(e){}
+}
+/* 注册数据同步到云端 reg_users 表：邮箱唯一，已存在则跳过（幂等）
+   createdAt 传入真实注册时间（ISO 字符串），缺省由数据库 now() 生成；
+   失败按指数退避重试 3 次（1s/2s/4s），最终失败入队，云服务就绪后自动补传 */
+function cloudSyncRegUser(email,name,source,createdAt,retry){
+  if(retry===undefined)retry=0;
   var payload={email:email,name:name||null,source:source||'local'};
-  cloud.database.from('reg_users').select('id').eq('email',email).maybeSingle().then(function(res){
-    if(res.error)return;
-    if(res.data&&res.data.id)return; /* 云端已有该邮箱注册记录，跳过 */
-    cloud.database.from('reg_users').insert(payload).then(function(r){
-      if(r.error&&r.error.code==='23505'){/* 并发下唯一约束冲突，忽略 */}
+  if(createdAt)payload.created_at=createdAt;
+  function attempt(){
+    if(!cloudReady||!cloud||!cloud.database){
+      regSyncEnqueue({email:email,name:payload.name,source:payload.source,created_at:payload.created_at||null});
+      return;
+    }
+    cloud.database.from('reg_users').select('id').eq('email',email).maybeSingle().then(function(res){
+      if(res.error)return fail();
+      if(res.data&&res.data.id){regSyncDequeue(email);return;} /* 云端已有该邮箱注册记录，跳过 */
+      cloud.database.from('reg_users').insert(payload).then(function(r){
+        if(r.error&&r.error.code==='23505'){regSyncDequeue(email);return;} /* 并发下唯一约束冲突，忽略 */
+        if(r.error)return fail();
+        regSyncDequeue(email); /* 同步成功，出队 */
+      });
     });
-  });
+  }
+  function fail(){
+    if(retry<3){setTimeout(function(){cloudSyncRegUser(email,name,source,createdAt,retry+1);},1000*Math.pow(2,retry));}
+    else{regSyncEnqueue({email:email,name:payload.name,source:payload.source,created_at:payload.created_at||null});}
+  }
+  attempt();
+}
+/* 云服务就绪后，补传队列中积压的注册同步 */
+function flushRegSyncQueue(){
+  if(!cloudReady||!cloud||!cloud.database)return;
+  var q=regSyncQueue();
+  if(!q.length)return;
+  q.forEach(function(item){cloudSyncRegUser(item.email,item.name,item.source,item.created_at,3);});
 }
 /* 从云端拉取全部注册用户（后台管理展示用）；返回 Promise，失败时 reject */
 function cloudFetchRegUsers(){
@@ -25666,7 +25702,7 @@ function submitPwdAuth(email,pass){
     if(!nick||!nick.trim()){if(err)err.textContent=t('login_pwd_err_nick');return;}
     accounts.push({name:nick.trim(),email:email,pass:encodePass(pass),createdAt:new Date().toISOString()});
     saveLocalAccounts(accounts);
-    cloudSyncRegUser(email,nick.trim(),'local'); /* 注册数据同步到云端 */
+    cloudSyncRegUser(email,nick.trim(),'local',accounts[accounts.length-1].createdAt); /* 注册数据同步到云端（含真实注册时间） */
     var nu={name:nick.trim(),email:email,platform:'本地账号'};
     saveLocalUser(nu);
     onLocalLoginSuccess(nu,t('login_pwd_ok_register'));
@@ -25698,7 +25734,7 @@ function onLoginSuccess(user){
   try{collectRegProfile();}catch(e){}
   closeLoginModal();updateLoginUI();
   cloudPull();toast(t('toast_login_ok'));
-  if(user&&user.email)cloudSyncRegUser(user.email,user.name,'cloud'); /* 云端注册同步 */
+  if(user&&user.email)cloudSyncRegUser(user.email,user.name,'cloud',user.created_at||user.createdAt||null); /* 云端注册同步 */
   try{if(currentView!=='profile')setView('profile');else renderAccountCard();}catch(e){}
   setTimeout(function(){cloudPull();allocateId();},600);
 }
@@ -28307,6 +28343,8 @@ function bootApp(){
     return handleAuthCallback();
   }).then(function(){
     if(loggedIn)cloudPull();
+  }).then(function(){
+    flushRegSyncQueue(); /* 云服务就绪后补传积压的注册同步 */
   }).catch(function(){});
 }
 if(document.readyState==='complete')setTimeout(bootApp,0);
