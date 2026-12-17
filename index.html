@@ -69,6 +69,11 @@ body{
   font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
   font-size:var(--fs-body); line-height:1.6; -webkit-font-smoothing:antialiased;
 }
+/* ===== 防克隆防护：禁用文本选择（输入框/文本域内放行）+ 平铺水印层 ===== */
+body{user-select:none;-webkit-user-select:none}
+input,textarea,[contenteditable]{user-select:text;-webkit-user-select:text}
+.tw-watermark{position:fixed;top:0;left:0;right:0;bottom:0;pointer-events:none;z-index:2147483646;overflow:hidden}
+.tw-watermark span{position:absolute;color:#f0d27a;opacity:.08;font-size:15px;font-weight:700;letter-spacing:1px;white-space:nowrap;transform:rotate(-24deg)}
 a{color:inherit;text-decoration:none}
 button,input,select,textarea{font:inherit;color:inherit}
 button{cursor:pointer;border:none;background:none}
@@ -1802,44 +1807,44 @@ body.tw-modal-open{overflow:hidden}
  *   tier 100=权威, 50=推荐, 20=实用
  */
 window.TOKEN_WORKBENCH_DATA = {
-  "lastUpdated": "2026-12-17T00:23:53.016+08:00",
+  "lastUpdated": "2026-12-18T00:46:57.705+08:00",
   "nextCheck": "每日 09:00 自动搜索更新",
   "updateStats": {
     "offers": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "resources": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "githubTrending": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "skills": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "tutorials": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "monetization": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "news": {
-      "count": 4,
-      "date": "2026-12-17"
+      "count": 3,
+      "date": "2026-12-18"
     },
     "projects": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     },
     "airdrops": {
       "count": 3,
-      "date": "2026-12-17"
+      "date": "2026-12-18"
     }
   },
   "offers": [
@@ -4962,6 +4967,30 @@ window.TOKEN_WORKBENCH_DATA = {
       "title": "VModel 新用户送 10 美元模型调用额度，网页与接口共用余额",
       "url": "https://vmodel.ai",
       "discoveredAt": "2026-12-17"
+    },
+    {
+      "id": "of-priorlabs-tabpfn",
+      "board": "offers",
+      "provider": "Prior Labs",
+      "title": "Prior Labs TabPFN API：Free 档免费跑迁移学习，科研与小样本场景零成本调用",
+      "url": "https://priorlabs.com",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "of-muse-invite",
+      "board": "offers",
+      "provider": "Muse",
+      "title": "Muse 邀请计划：邀请双方各得 1B Tokens，邀请好友即享大额模型额度",
+      "url": "https://muse.ai",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "of-entrim",
+      "board": "offers",
+      "provider": "Entrim",
+      "title": "Entrim 新用户 $10 免费额度：开源模型 Serverless 推理 API，OpenAI 兼容免训练",
+      "url": "https://entrim.ai",
+      "discoveredAt": "2026-12-18"
     }
   ],
   "resources": [
@@ -7610,6 +7639,30 @@ window.TOKEN_WORKBENCH_DATA = {
       "title": "DigitalOcean 新用户 $5 试用金，90 天有效可开入门机型",
       "url": "https://www.digitalocean.com/",
       "discoveredAt": "2026-12-17"
+    },
+    {
+      "id": "res-cf-r2",
+      "board": "resources",
+      "type": "永久免费",
+      "title": "Cloudflare R2：对象存储 10GB 永久免费，零出口费用，兼容 S3 协议",
+      "url": "https://developers.cloudflare.com/r2/",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "res-convex",
+      "board": "resources",
+      "type": "永久免费",
+      "title": "Convex 免费层：每月 1M 函数调用 + 0.5GB 数据库存储，实时后端即开即用",
+      "url": "https://www.convex.dev/",
+      "discoveredAt": "2026-12-18"
+    },
+    {
+      "id": "res-pinecone",
+      "board": "resources",
+      "type": "永久免费",
+      "title": "Pinecone Starter：免费 2GB 向量库，2M 写入单元每月，RAG 检索零成本起步",
+      "url": "https://www.pinecone.io/",
+      "discoveredAt": "2026-12-18"
     }
   ],
   "githubTrending": [
@@ -10255,6 +10308,36 @@ window.TOKEN_WORKBENCH_DATA = {
       "url": "https://github.com/sai2fast/zword",
       "discoveredAt": "2026-12-17",
       "image": "img__gt-zword.webp"
+    },
+    {
+      "id": "gt-agency-agents",
+      "board": "githubTrending",
+      "fullName": "msitarzewski/agency-agents",
+      "title": "msitarzewski/agency-agents：一站式 AI 智能体团队，从前端到红队全角色即开即用",
+      "description": "agency-agents 把完整的 AI 机构打包成一组可调用的智能体，涵盖前端开发、后端、设计、红队等角色，按角色分工协作完成真实任务，开箱即用的智能体团队方案。GitHub API 实查：176,626 stars / 28,887 forks，主语言 Shell，MIT 协议。",
+      "url": "https://github.com/msitarzewski/agency-agents",
+      "discoveredAt": "2026-12-18",
+      "image": "img__gt-agency-agents.webp"
+    },
+    {
+      "id": "gt-autoresearch",
+      "board": "githubTrending",
+      "fullName": "karpathy/autoresearch",
+      "title": "karpathy/autoresearch：单 GPU 自动跑通 nanochat 训练研究的自动化智能体",
+      "description": "autoresearch 让 AI 智能体在单张 GPU 上自动完成 nanochat 训练的研究与实验流程，把模型训练的调参与迭代交给自动化智能体执行，降低研究门槛。GitHub API 实查：102,506 stars / 13,986 forks，主语言 Python，未声明协议（license 为 null）。",
+      "url": "https://github.com/karpathy/autoresearch",
+      "discoveredAt": "2026-12-18",
+      "image": "img__gt-autoresearch.webp"
+    },
+    {
+      "id": "gt-context-mode",
+      "board": "githubTrending",
+      "fullName": "mksglu/context-mode",
+      "title": "mksglu/context-mode：本地插件把工具输出留在沙盒，大幅节省编码智能体上下文",
+      "description": "context-mode 是一个免费的本地插件，将工具输出保留在本地沙盒中，减少 AI 编程智能体的上下文窗口占用，支持 11 种主流编程智能体，让长任务更省 token。GitHub API 实查：42,048 stars / 2,772 forks，主语言 JavaScript，NOASSERTION 协议。",
+      "url": "https://github.com/mksglu/context-mode",
+      "discoveredAt": "2026-12-18",
+      "image": "img__gt-context-mode.webp"
     }
   ],
   "skills": [
@@ -13833,6 +13916,30 @@ window.TOKEN_WORKBENCH_DATA = {
       "url": "https://github.com/EricJujianZou/rederive",
       "discoveredAt": "2026-12-17",
       "image": "img__sk-rederive.webp"
+    },
+    {
+      "id": "sk-animate",
+      "board": "skills",
+      "name": "animate：为 Claude Code 提供任意风格程序化动画的单文件技能",
+      "url": "https://github.com/cth9191/animate",
+      "discoveredAt": "2026-12-18",
+      "image": "img__sk-animate.webp"
+    },
+    {
+      "id": "sk-kubai-icons",
+      "board": "skills",
+      "name": "kubai-icons：以统一风格绘制动态图标的 Agent 技能",
+      "url": "https://github.com/kubai087/kubai-icons",
+      "discoveredAt": "2026-12-18",
+      "image": "img__sk-kubai-icons.webp"
+    },
+    {
+      "id": "sk-emilkowalski",
+      "board": "skills",
+      "name": "emilkowalski/skills：面向设计师与工程师的 Skills 合集",
+      "url": "https://github.com/emilkowalski/skills",
+      "discoveredAt": "2026-12-18",
+      "image": "img__sk-emilkowalski.webp"
     }
   ],
   "tutorials": [
@@ -17079,6 +17186,30 @@ window.TOKEN_WORKBENCH_DATA = {
       "url": "https://blog.csdn.net/a631373000/article/details/172037822",
       "discoveredAt": "2026-12-17",
       "image": "th__ai-model.webp"
+    },
+    {
+      "id": "tu-llm-universe",
+      "board": "tutorials",
+      "title": "LLM Universe：从零搭建大模型应用的系统化实战教程，含 RAG 与 Agent 全流程",
+      "url": "https://github.com/datawhalechina/llm-universe",
+      "discoveredAt": "2026-12-18",
+      "image": "img__tu-llm-universe.webp"
+    },
+    {
+      "id": "tu-csdn-deepseek",
+      "board": "tutorials",
+      "title": "DeepSeek 保姆级教程：从本地部署到 API 调用的完整入门指南",
+      "url": "https://blog.csdn.net/weixin_35748962/article/details/172365479",
+      "discoveredAt": "2026-12-18",
+      "image": "th__ai-video.webp"
+    },
+    {
+      "id": "tu-agent-learning",
+      "board": "tutorials",
+      "title": "AI Agent 系统开发教程：覆盖 LLM 智能体、RAG 与多智能体协作的完整路径",
+      "url": "https://github.com/Haozhe-Xing/agent_learning",
+      "discoveredAt": "2026-12-18",
+      "image": "img__tu-agent-learning.webp"
     }
   ],
   "monetization": [
@@ -20952,6 +21083,36 @@ window.TOKEN_WORKBENCH_DATA = {
       "sourceUrl": "https://v.71muke.com/announcement/2026085642",
       "discoveredAt": "2026-12-17",
       "image": "th__ai-money.webp"
+    },
+    {
+      "id": "m-woshipm-goldrush",
+      "board": "monetization",
+      "track": "副业实操",
+      "title": "AI 变现淘金路径：从工具选型到落地接单的实操拆解",
+      "url": "https://www.woshipm.com/chuangye/6511117.html",
+      "sourceUrl": "https://www.woshipm.com/chuangye/6511117.html",
+      "discoveredAt": "2026-12-18",
+      "image": "img__m-woshipm-goldrush.webp"
+    },
+    {
+      "id": "m-douchuanghui-localops",
+      "board": "monetization",
+      "track": "副业实操",
+      "title": "本地化 AI 运维变现：用本地部署能力承接企业级 AI 落地需求",
+      "url": "https://www.douchuanghui.com/thread-1509-1-408.html",
+      "sourceUrl": "https://www.douchuanghui.com/thread-1509-1-408.html",
+      "discoveredAt": "2026-12-18",
+      "image": "th__ai-money.webp"
+    },
+    {
+      "id": "m-python4office",
+      "board": "monetization",
+      "track": "副业实操",
+      "title": "Python + Office 自动化变现：单人月入过万的 AI 项目落地路径拆解",
+      "url": "https://www.python4office.cn/ads/ai/261212-2%E4%B8%AAAI%E9%A1%B9%E7%9B%AE%E8%B7%9F%E9%80%9A-%E5%89%AA%E8%A7%86%E9%A2%91%E4%B8%80%E5%8D%952700%E5%BB%BA%E7%AB%99%E6%9C%88%E5%85%A5%E4%B8%87",
+      "sourceUrl": "https://www.python4office.cn/ads/ai/261212-2%E4%B8%AAAI%E9%A1%B9%E7%9B%AE%E8%B7%9F%E9%80%9A-%E5%89%AA%E8%A7%86%E9%A2%91%E4%B8%80%E5%8D%952700%E5%BB%BA%E7%AB%99%E6%9C%88%E5%85%A5%E4%B8%87",
+      "discoveredAt": "2026-12-18",
+      "image": "th__ai-money.webp"
     }
   ],
   "news": [
@@ -22309,6 +22470,30 @@ window.TOKEN_WORKBENCH_DATA = {
       "date": "2026-12-17",
       "summary": "MiniMax 计划于 12 月 17 日在中国香港举办 MiniMax Finance Day，重点展示 M4 大模型在智能投研、风险控制与自动化交易等金融场景的深度应用。近日 MiniMax 推出旗舰大模型 M4 的高速版本 M4 Highspeed 并开放 API，每秒可输出超 200 个 Token，输出速度达标准版 2 至 3 倍。",
       "image": "th__ai-model.webp"
+    },
+    {
+      "board": "news",
+      "title": "Meta Muse Video 2 登顶 Arena 三大视频榜单，超越谷歌与阿里",
+      "url": "https://www.163.com/dy/article/LEBF4NDA0556I485.html",
+      "date": "2026-12-18",
+      "summary": "北京时间 12 月 17 日，Arena.ai 宣布 Meta 视频生成模型 Muse Video 2 一举登顶文生视频、图生视频和视频编辑三大榜单，分别超越谷歌 Gemini Omni 1.2 Flash 和阿里万相 3.0。文生视频以 1595 分位居第一，图生视频 1580 分，视频编辑 1451 分，Meta 在视频生成与编辑的人类偏好评测中取得领先。",
+      "image": ""
+    },
+    {
+      "board": "news",
+      "title": "谷歌发布网络安全模型 Gemini Titanium，48 小时测出超百个零日漏洞",
+      "url": "https://www.ccidnet.com/AIqqy/1135378.jhtml",
+      "date": "2026-12-18",
+      "summary": "谷歌推出面向网络防御的前沿模型 Gemini Titanium，仅面向通过 Fairwind Beacon 层级认证的合作伙伴开放。在 Chrome 安全团队测试中，Titanium 发现的已验证漏洞数量是同级竞品的 5 倍，含 140 个此前未知漏洞，并在超 97% 案例中生成更高质量补丁；48 小时早期测试中，安全研究人员借助其发现并报告了 100 多个零日漏洞。",
+      "image": ""
+    },
+    {
+      "board": "news",
+      "title": "Perplexity 开源 3210 亿参数研究模型 Hydra 1 Flash，多智能体协作做网页研究",
+      "url": "https://news.iresearch.cn/content/202612/577260.shtml",
+      "date": "2026-12-18",
+      "summary": "12 月 16 日，Perplexity 发布研究模型 Hydra 1 Flash 并开放权重及配套智能体框架。Hydra 基于智谱 GLM-5.3-Flash 做强化学习后训练，总参数量 3210 亿，支持单智能体与多智能体两种网页研究方式，各智能体共用权重、通过共享消息板协作，模型权重采用 MIT 许可，框架与命令行工具采用 Apache 2.0 许可。",
+      "image": ""
     }
   ],
   "projects": [
@@ -23183,6 +23368,45 @@ window.TOKEN_WORKBENCH_DATA = {
       "url": "https://github.com/future-agi/omega",
       "addedAt": "2026-12-17",
       "image": "img__pr-omega.webp"
+    },
+    {
+      "id": "pr-openhuman",
+      "board": "projects",
+      "name": "openhuman：最快、最省、最高效的开源智能体 harness，本地运行多模型",
+      "fullName": "tinyhumansai/openhuman",
+      "stars": 43211,
+      "forks": 4246,
+      "language": "Rust",
+      "license": "GPL-3.0",
+      "url": "https://github.com/tinyhumansai/openhuman",
+      "addedAt": "2026-12-18",
+      "image": "img__pr-openhuman.webp"
+    },
+    {
+      "id": "pr-memmy-agent",
+      "board": "projects",
+      "name": "memmy-agent：面向所有 AI 智能体的本地个人智能体与记忆中枢",
+      "fullName": "MemTensor/memmy-agent",
+      "stars": 2409,
+      "forks": 236,
+      "language": "TypeScript",
+      "license": "MIT",
+      "url": "https://github.com/MemTensor/memmy-agent",
+      "addedAt": "2026-12-18",
+      "image": "img__pr-memmy-agent.webp"
+    },
+    {
+      "id": "pr-rome",
+      "board": "projects",
+      "name": "rome：面向递归智能体的复合型 Agent OS，开源替代方案",
+      "fullName": "rome-os/rome",
+      "stars": 1134,
+      "forks": 76,
+      "language": "TypeScript",
+      "license": "MIT",
+      "url": "https://github.com/rome-os/rome",
+      "addedAt": "2026-12-18",
+      "image": "img__pr-rome.webp"
     }
   ],
   "airdrops": [
@@ -24317,9 +24541,35 @@ window.TOKEN_WORKBENCH_DATA = {
       "name": "MemeBitcoin SEED RUN：BNB Chain 联盟卡空投，参与领 MBTC",
       "url": "https://freeairdrop.io/",
       "addedAt": "2026-12-17"
+    },
+    {
+      "id": "ad-datcore",
+      "board": "airdrops",
+      "name": "Datcore 空投：注册参与即领代币，空投任务开放中",
+      "url": "https://airdropalert.com/airdrops/datcore",
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "ad-cancore",
+      "board": "airdrops",
+      "name": "Cancore 空投：注册参与领取空投代币，任务进行中",
+      "url": "https://airdrops.io/cancore/",
+      "addedAt": "2026-12-18"
+    },
+    {
+      "id": "ad-zano-quest",
+      "board": "airdrops",
+      "name": "Zano Quest 空投：完成社交任务领取空投奖励",
+      "url": "https://airdropalert.com/airdrops/zano-quest",
+      "addedAt": "2026-12-18"
     }
   ],
   "updateLog": [
+    {
+      "date": "2026-12-18",
+      "summary": "2026-12-18 全板块更新：新增 27 条、原地更新 0 条（offers +3、resources +3、githubTrending +3、skills +3、tutorials +3、monetization +3、news +3、projects +3、airdrops +3），新条目字段补全。",
+      "source": "全网搜索（WebSearch/WebFetch，官方页面与近 30 天信息）"
+    },
     {
       "date": "2026-12-17",
       "summary": "2026-12-17 全板块更新：新增 26 条、原地更新 2 条（offers +3、resources +3、githubTrending +3、skills +3、tutorials +3、monetization +3、news +4、projects +3、airdrops +3），新条目字段补全。",
@@ -24530,6 +24780,48 @@ window.TOKEN_WORKBENCH_DATA = {
 
 </script>
 <script>
+/* ===== 防克隆防护：平铺水印 + 禁右键 + 禁拖拽 + 禁文本选择 ===== */
+(function(){
+  /* 水印：神机 · SHENJI 全屏平铺，克隆者照搬页面时水印一并被带走，用于溯源威慑 */
+  var WM_TEXT='神机 · SHENJI';
+  var wm=document.createElement('div');
+  wm.className='tw-watermark';
+  wm.setAttribute('aria-hidden','true');
+  function paintWatermark(){
+    wm.innerHTML='';
+    var cols=Math.max(3,Math.ceil(innerWidth/230));
+    var rows=Math.max(3,Math.ceil(innerHeight/230));
+    for(var r=0;r<rows;r++){
+      for(var c=0;c<cols;c++){
+        var s=document.createElement('span');
+        s.textContent=WM_TEXT;
+        s.style.left=(c*230+(r%2?115:0))+'px';
+        s.style.top=(r*230)+'px';
+        wm.appendChild(s);
+      }
+    }
+  }
+  if(document.body){
+    paintWatermark();
+    document.body.appendChild(wm);
+    var rt=null;
+    addEventListener('resize',function(){if(rt)clearTimeout(rt);rt=setTimeout(paintWatermark,250);});
+  }
+  /* 禁右键菜单（输入框/文本域内放行，保留粘贴等操作） */
+  document.addEventListener('contextmenu',function(e){
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable))return;
+    e.preventDefault();
+  });
+  /* 禁拖拽（阻止图片/链接拖拽保存、拖放） */
+  document.addEventListener('dragstart',function(e){e.preventDefault();});
+  /* 禁文本选择（输入框/文本域内放行；与 CSS user-select 双保险） */
+  document.addEventListener('selectstart',function(e){
+    var t=e.target;
+    if(t&&(t.tagName==='INPUT'||t.tagName==='TEXTAREA'||t.isContentEditable))return;
+    e.preventDefault();
+  });
+})();
 /* ---------- 存储层 ---------- */
 var K_PROFILE='tw_profile_v1', K_RECORDS='tw_records_v1', K_CUSTOM='tw_custom_v1', K_CUSTOM_RES='tw_custom_res_v1', K_CUSTOM_SK='tw_custom_sk_v1', K_CUSTOM_TU='tw_custom_tu_v1', K_PROJECTS='tw_projects_v1', K_CUSTOM_AD='tw_custom_airdrop_v1', K_FANCY='tw_fancy_v1';
 function load(k,def){try{var v=localStorage.getItem(k);return v?JSON.parse(v):def;}catch(e){return def;}}
@@ -26371,6 +26663,25 @@ function isExpired(o){
 function effectiveStatus(o){
   if(isExpired(o))return 'expired';
   return o.statusTag||'active';
+}
+/* ===== 过期自动失效：每分钟轮检全部活动，过期状态一旦变化立即自动重绘标注，
+   无需用户切视图/筛选等手动操作。仅当签名确实变化时才重绘，不打扰用户输入。 ===== */
+var expirySigCache='',expiryTimer=null;
+function offerExpirySig(){
+  var items=DATA.offers.concat(getCustom()).concat(DATA.resources||[]).concat(getCustomRes());
+  var out=[];
+  for(var i=0;i<items.length;i++){var o=items[i];out.push(o.id+':'+(isExpired(o)?'1':'0'));}
+  return out.join('|');
+}
+function startExpiryWatch(){
+  if(expiryTimer)return;
+  try{expirySigCache=offerExpirySig();}catch(e){expirySigCache='';}
+  expiryTimer=setInterval(function(){
+    try{
+      var s=offerExpirySig();
+      if(s!==expirySigCache){expirySigCache=s;render();}
+    }catch(e){}
+  },60000);
 }
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c];});}
 /* 对外备注：剥离采集时的工作流前缀（日期+复核/收录/官网实测…：），
@@ -28582,6 +28893,8 @@ function bootApp(){
   }).then(function(){
     flushRegSyncQueue(); /* 云服务就绪后补传积压的注册同步 */
   }).catch(function(){});
+  /* 启动过期自动失效轮检（不依赖云服务，本地数据就绪即生效） */
+  startExpiryWatch();
 }
 if(document.readyState==='complete')setTimeout(bootApp,0);
 else requestAnimationFrame(function(){setTimeout(bootApp,0);});
