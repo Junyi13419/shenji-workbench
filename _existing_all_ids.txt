@@ -133,6 +133,9 @@ of-aliyun-bailian
 of-xatokenhub
 of-gitee-ai
 of-moss-vl
+of-tokenhub-tencent
+of-zhipu-flash-free
+of-meetnewai-freetokens
 oracle-always-free
 gcp-free-tier
 azure-free-account
@@ -248,6 +251,8 @@ res-mongodb-atlas
 res-uppcoder
 res-hf-spaces
 res-molab
+res-anyscale-100
+res-gmhz-freegpu
 daily-shanliuling-dsh-image-gen
 daily-elementalsouls-claude-bughunter
 daily-obra-superpowers
@@ -400,6 +405,9 @@ gt-humanoit
 gt-anarlog
 gt-physicsnemo
 gt-ds4
+gt-openbot
+gt-librechat
+gt-rscode
 sk-pixelfx
 sk-docx
 sk-pdf
@@ -589,6 +597,9 @@ sk-scientific-agent
 sk-contentskills
 sk-claude-shorts
 sk-antialgorithm
+sk-popost
+sk-blender-anything
+sk-awesome-skills
 tu-hf-llm
 tu-ms-genai
 tu-ms-agents
@@ -755,6 +766,9 @@ tu-ai-pulse-14
 tu-devpress-30days
 tu-dario-ai
 tu-ai-for-beginners
+tu-hcaiforwarder-inference
+tu-oioi-academy
+tu-apishare-tutorials
 m-c1-content
 m-c1-visual
 m-c1-avatar
@@ -844,6 +858,9 @@ m-toutiao-4ways
 m-sohu-opc
 m-woshipm-xhs
 m-71muke-x
+m-71muke-sidehustles-3paths
+m-71muke-9cases
+m-agenthustles-sidehustles
 cyber-fortune
 xiaodaodao
 lingfeng-ai-workbench
@@ -915,6 +932,9 @@ pr-ai-iam
 pr-jcode
 pr-gnm
 pr-knolo
+pr-harness2
+pr-claude-red
+pr-mtplx
 aster-stage6
 longyu-network
 riggrid-mining-machine
@@ -977,3 +997,4 @@ ad-binance-gwei
 ad-binance-ttd
 ad-okx-strn
 ad-bitrue-xmas
+ad-binance-alpha-timeline
