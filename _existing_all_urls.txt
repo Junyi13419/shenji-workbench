@@ -136,6 +136,9 @@ https://platform.moss.cn
 https://www.tencentcloud.com/zh/document/product/1300/80423
 https://www.apizhongzhuanzhan.com/blog/free-token-zhipu-siliconflow-20261208
 https://meetnewai.com/zh/free-tokens
+https://developer.amd.com.cn/radeon
+https://www.qiniu.com/
+https://www.modelscope.cn/
 https://www.oracle.com/cloud/free/
 https://cloud.google.com/free
 https://azure.microsoft.com/free/
@@ -253,6 +256,9 @@ https://huggingface.co/spaces
 https://molab.new
 https://www.aiworkhard.com/a/189
 https://github.com/GM-HZ/llm_study/blob/main/docs/research/free-gpu-resources.md
+https://free.aliyun.com
+https://www.vyce.cloud
+https://altare.com
 https://github.com/shanliuling/dsh-image-gen
 https://github.com/elementalsouls/Claude-BugHunter
 https://github.com/obra/superpowers
@@ -408,6 +414,8 @@ https://github.com/antirez/ds4
 https://github.com/openbot-hub/openbot
 https://github.com/LibreChat-AI/LibreChat
 https://github.com/rokartur/rscode
+https://github.com/zylon-ai/private-gpt
+https://github.com/multica-ai/multica
 https://github.com/patch-gg/pixelfx/tree/main/skills/pixelfx
 https://github.com/anthropics/skills/tree/main/skills/docx
 https://github.com/anthropics/skills/tree/main/skills/pdf
@@ -600,6 +608,9 @@ https://github.com/mankidev/antialgorithm
 https://github.com/PopostAI/popost
 https://github.com/TiElixir/blender-anything
 https://awesome-skills.com/
+https://github.com/phuryn/pm-skills
+https://github.com/bmad-code-org/BMAD-METHOD
+https://github.com/VoltAgent/claude-code-skills
 https://huggingface.co/learn/llm-course
 https://github.com/microsoft/generative-ai-for-beginners
 https://github.com/microsoft/ai-agents-for-beginners
@@ -769,6 +780,9 @@ https://www.aiposthub.com/microsoft-ai-for-beginners-60k-stars-free-course-20261
 https://hcaiforwarder.club/knowledge/model-inference
 https://oioi-academy.com/learning
 https://apishare.cc/category/tutorials/zh
+https://xdev.asia/ai-research/lo-trinh-llm-rag-agent
+https://blog.csdn.net/weixin_42588877/article/details/171758393
+https://opc.csdn.net/6a2d3cc2f9c78508c5ead87c.html
 https://www.woshipm.com/?p=6461563
 https://yunpan.plus/t/30190-1-1
 https://www.heygen.com/en-in/blog/how-to-create-ai-avatar-youtube-shorts
@@ -859,6 +873,9 @@ https://a.71muke.com/announcement/2026085805
 https://v.71muke.com/announcement/2026085977
 https://a.71muke.com/announcement/2026085978
 https://www.agenthustles.com/guides/best-ai-side-hustles-for-beginners-2026
+https://www.nexv.me/archives/736
+https://v.71muke.com/announcement/2026086132
+https://www.douchuanghui.com/thread-1710-1-45.html
 https://segmentfault.com/a/1190000048445134
 https://www.rebabel.net/en/alibaba-open-sources-qwen4-35b-a3b-3b-active-params-native-ai-daily-2026-12-05
 https://www.rebabel.net/en/alibaba-open-sources-qwen4-35b-a3b-3b-active-params-native-ai-daily-2026-12-05
@@ -1049,6 +1066,10 @@ https://news.qq.com/rain/a/20261221A0BUGK00
 https://m.10jqka.com.cn/20261221/c683114372.shtml
 https://flash.jin10.com/detail/20261221114837171800
 https://finance.sina.com.cn/roll/2026-12-21/doc-inkexfqi7549795.shtml.md
+https://tech.ifeng.com/c/8z3fSioKXuB
+https://news.qq.com/rain/a/20261222A05C9G00
+https://digital.gmw.cn/2026-12/22/content_39168514.htm
+https://www.163.com/dy/article/LEP25ILU0519C6T9.html
 https://cyber-fortune-27815.app.workbuddy.host/?sharecode=55KSUQ7TI5
 https://xiaodaodao.app.workbuddy.host/?sharecode=VNSXQFLIPW#/home
 https://lingfeng-ai-workbench.app.workbuddy.host/?sharecode=6HXGEIRCI3
@@ -1123,6 +1144,9 @@ https://github.com/HiveForensics-AI/knolo-core
 https://github.com/google-research/harness2
 https://github.com/SnailSploit/Claude-Red
 https://github.com/youssofal/MTPLX
+https://github.com/mirabase/mirabase
+https://github.com/bubugx/lumo
+https://github.com/HyunSeob/droidpod
 https://www.asterdex.com/zh-CN/airdrop
 https://mine.longyu.network/?invite=UBXFXUW7
 https://miningmachine.io/r/l5uBqemF
@@ -1186,3 +1210,6 @@ http://www.chaincatcher.com/article/2231328
 https://news.qq.com/rain/a/20261217A0BM5700
 https://blockweeks.com/business/356307
 http://a.foresightnews.pro/timeline/detail/250
+https://kaisar.io
+https://lighter.exchange
+https://genesis.cancore.io

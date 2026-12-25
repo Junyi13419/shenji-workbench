@@ -136,6 +136,9 @@ of-moss-vl
 of-tokenhub-tencent
 of-zhipu-flash-free
 of-meetnewai-freetokens
+of-amd-radeon
+of-qiniu-conatus
+of-modelscope-moli
 oracle-always-free
 gcp-free-tier
 azure-free-account
@@ -253,6 +256,9 @@ res-hf-spaces
 res-molab
 res-anyscale-100
 res-gmhz-freegpu
+res-aliyun-free
+res-vyce
+res-altare
 daily-shanliuling-dsh-image-gen
 daily-elementalsouls-claude-bughunter
 daily-obra-superpowers
@@ -313,7 +319,7 @@ gt-heydamir-unslop
 gt-herdrdev-herdr
 gt-earendil-works-pi
 gt-coreyhaines31-marketingskills
-gt-openmontageinc-openmontage
+gt-openmontage
 gt-heygen-com-hyperframes
 gt-lemomo-ai-lemo-opuscar
 gt-nestjs-agent-skills
@@ -408,6 +414,8 @@ gt-ds4
 gt-openbot
 gt-librechat
 gt-rscode
+gt-private-gpt
+gt-multica
 sk-pixelfx
 sk-docx
 sk-pdf
@@ -600,6 +608,9 @@ sk-antialgorithm
 sk-popost
 sk-blender-anything
 sk-awesome-skills
+sk-pm-skills
+sk-bmad-method
+sk-voltagent
 tu-hf-llm
 tu-ms-genai
 tu-ms-agents
@@ -769,6 +780,9 @@ tu-ai-for-beginners
 tu-hcaiforwarder-inference
 tu-oioi-academy
 tu-apishare-tutorials
+tu-xdev-roadmap
+tu-taotoken-agent
+tu-agent-roadmap-2026
 m-c1-content
 m-c1-visual
 m-c1-avatar
@@ -861,6 +875,9 @@ m-71muke-x
 m-71muke-sidehustles-3paths
 m-71muke-9cases
 m-agenthustles-sidehustles
+m-nexv-4ways
+m-71muke-lever
+m-douchuanghui-virtual
 cyber-fortune
 xiaodaodao
 lingfeng-ai-workbench
@@ -935,6 +952,9 @@ pr-knolo
 pr-harness2
 pr-claude-red
 pr-mtplx
+pr-mirabase
+pr-lumo
+pr-droidpod
 aster-stage6
 longyu-network
 riggrid-mining-machine
@@ -998,3 +1018,6 @@ ad-binance-ttd
 ad-okx-strn
 ad-bitrue-xmas
 ad-binance-alpha-timeline
+ad-kaisar-beta
+ad-lighter-lit
+ad-cancore
