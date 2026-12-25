@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Shenji SHENJI//Daily Resource Digest//ZH
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:神机 · 每日资源更新
+BEGIN:VEVENT
+UID:shenji-daily-2026@shenji134.cc.cd
+DTSTAMP:20261225T202105Z
+DTSTART:20261226T010000Z
+RRULE:FREQ=DAILY
+SUMMARY:神机 · 今日资源更新已上线
+DESCRIPTION:免费 Token 额度、免费云资源、GitHub 热门榜、AI 教程与空投每日自动更新。打开网站查看今日新增：https://shenji134.cc.cd/ （RSS：https://shenji134.cc.cd/feed.xml）
+URL:https://shenji134.cc.cd/
+STATUS:CONFIRMED
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

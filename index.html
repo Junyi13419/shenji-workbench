@@ -11,13 +11,16 @@
 <meta property="og:locale" content="zh_CN">
 <meta property="og:title" content="神机 · SHENJI — 以神之眼，观万物之机">
 <meta property="og:description" content="全网免费 Token 额度、服务器域名、GitHub 榜单、AI 教程与 Skill、空投项目与每日资讯，每日自动更新。">
-<meta property="og:image" content="https://shenji-resource-workbench.app.workbuddy.host/assets/og-cover.jpg?sharecode=LWIAFQPA2A">
-<meta property="og:url" content="https://shenji-resource-workbench.app.workbuddy.host/?sharecode=LWIAFQPA2A">
+<meta property="og:image" content="https://shenji134.cc.cd/assets/og-cover.jpg">
+<meta property="og:url" content="https://shenji134.cc.cd/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="神机 · SHENJI — 以神之眼，观万物之机">
 <meta name="twitter:description" content="全网免费 Token 额度、服务器域名、GitHub 榜单、AI 教程与 Skill、空投项目与每日资讯，每日自动更新。">
-<meta name="twitter:image" content="https://shenji-resource-workbench.app.workbuddy.host/assets/og-cover.jpg?sharecode=LWIAFQPA2A">
+<meta name="twitter:image" content="https://shenji134.cc.cd/assets/og-cover.jpg">
 <title>神机 · SHENJI — 以神之眼，观万物之机</title>
+<link rel="canonical" href="https://shenji134.cc.cd/">
+<link rel="alternate" type="application/rss+xml" title="神机 · SHENJI 每日更新" href="https://shenji134.cc.cd/feed.xml">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"神机 · SHENJI","alternateName":"SHENJI · GOD AI","url":"https://shenji134.cc.cd/","inLanguage":"zh-CN","description":"全网免费 Token 额度、免费服务器与域名、GitHub 热门榜、AI 教程与 Skill、空投项目与每日 AI 资讯，一站式汇集，每日自动更新。"}</script>
 <link rel="manifest" href="manifest.json">
 <meta name="theme-color" content="#f0d68a">
 <!-- Service Worker 版本自动检查：置于 <head> 内，HTML 解析到此处立即执行，不等页面渲染完成 -->
@@ -166,6 +169,28 @@ body::before{content:"";position:fixed;right:-120px;bottom:-140px;width:520px;he
 .upd-tip.show{display:flex}
 .upd-tip .upd-dot{width:6px;height:6px;border-radius:50%;background:var(--accent);flex:0 0 auto}
 .upd-tip b{color:var(--accent);font-weight:600}
+/* 留存功能样式 */
+.daily-banner{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-bottom:18px}
+.daily-banner .db-card{background:linear-gradient(100deg,var(--accent-soft),transparent);border:1px solid var(--border);border-radius:var(--r);padding:13px 16px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.daily-banner .db-card.warn{background:linear-gradient(100deg,var(--warn-soft),transparent);border-color:rgba(240,180,41,.3)}
+.daily-banner .db-txt{font-size:var(--fs-sm);color:var(--muted);line-height:1.5}
+.daily-banner .db-txt b{color:var(--accent);font-size:var(--fs-h3)}
+.daily-banner .db-card.warn .db-txt b{color:var(--warn)}
+.preset-row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px}
+.preset-row .plabel{font-size:var(--fs-xs);color:var(--dim);margin-right:2px}
+.preset{background:var(--panel);border:1px solid var(--border);color:var(--muted);border-radius:var(--r-pill);padding:6px 13px;font-size:var(--fs-xs);cursor:pointer;transition:border-color .15s,color .15s,background .15s}
+.preset:hover{border-color:var(--accent);color:var(--text)}
+.preset.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.fav-btn{padding:4px 10px!important;font-size:14px!important;line-height:1.2!important}
+.fav-btn.fav-on{color:var(--accent);border-color:rgba(232,188,74,.5);background:var(--accent-soft)}
+.fav-summary{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:14px}
+.fav-summary .fs-item{background:var(--panel);border:1px solid var(--border-soft);border-radius:10px;padding:10px 16px;font-size:var(--fs-sm);color:var(--muted)}
+.fav-summary .fs-item b{color:var(--accent);font-size:var(--fs-h2);margin-right:6px}
+.fav-tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px;align-items:center}
+.fav-state-bar{display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin-top:10px;padding-top:10px;border-top:1px dashed var(--border)}
+.fav-state-bar .btn.sm.on{background:var(--accent-soft);border-color:var(--accent);color:var(--accent)}
+.card.fav-hl{outline:2px solid var(--accent);outline-offset:2px}
+@media(max-width:820px){.daily-banner{grid-template-columns:1fr}}
 .stat{background:var(--panel);border:1px solid var(--border-soft);border-radius:var(--radius);padding:15px 17px;position:relative;overflow:hidden}
 .stat::after{content:"";position:absolute;right:-16px;bottom:-22px;width:90px;height:90px;border-radius:50%;background:radial-gradient(circle,rgba(212,175,55,.18),transparent 70%);filter:blur(4px)}
 .stat b{display:block;font-size:25px;line-height:1.2;font-weight:700;letter-spacing:-.5px;color:#f0d68a;text-shadow:0 0 18px rgba(212,175,55,.25);font-variant-numeric:tabular-nums}
@@ -1240,7 +1265,7 @@ body.tw-modal-open{overflow:hidden}
     <div class="b-logo-wrap">
       <div class="b-halo"></div>
       <div class="b-halo2"></div>
-      <img class="b-logo-img" src="assets/shenji-logo.webp" alt="神机 LOGO">
+      <img class="b-logo-img" src="assets/shenji-logo.webp" alt="神机 LOGO" width="160" height="160">
     </div>
     <h1 class="b-brand" id="boot-brand">神机</h1>
     <div class="b-en" id="boot-en">SHENJI · GOD AI</div>
@@ -1255,7 +1280,7 @@ body.tw-modal-open{overflow:hidden}
 <div class="app">
   <aside class="sidebar">
     <div class="logo">
-      <div class="logo-mark"><img src="assets/shenji-logo.webp" alt="神机"></div>
+      <div class="logo-mark"><img src="assets/shenji-logo.webp" alt="神机" width="42" height="42"></div>
       <div class="logo-text"><b data-i18n="brand_name">神机 · SHENJI</b><span data-i18n="brand_en">SHENJI · GOD AI</span></div>
     </div>
     <button type="button" class="admin-entry" id="admin-entry" data-act="admin-entry" title="管理系统">
@@ -1266,6 +1291,8 @@ body.tw-modal-open{overflow:hidden}
     <div class="slogan" data-i18n-title="slogan" data-i18n="slogan">以神之眼，观万物之机</div>
     <nav class="nav" id="nav">
       <button type="button" data-view="profile"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"/></svg></span><span data-i18n="nav_center">个人中心</span></button>
+      <button type="button" data-view="favorites"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg></span><span data-i18n="ret_nav_fav">我的清单</span><span class="cnt" id="nav-fav">0</span></button>
+      <button type="button" data-act="subscribe"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 11a9 9 0 0 1 9 9"/><path d="M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1.5" fill="currentColor" stroke="none"/></svg></span><span data-i18n="ret_sub_nav">订阅每日更新</span></button>
       <button type="button" data-view="offers" class="active"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12l3 6-9 12L3 9l3-6z"/><path d="M3 9h18M9 3l-2 6 5 12 5-12-2-6"/></svg></span><span data-i18n="nav_offers">免费额度</span><span class="cnt" id="nav-count">0</span></button>
       <button type="button" data-view="xiaodou"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/><circle cx="12" cy="13" r="1.6"/><path d="M12 14.6v2"/></svg></span><span data-i18n="nav_xiaodou">小豆码池</span><span class="cnt" id="nav-xd"></span></button>
       <button type="button" data-view="resources"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="6" rx="1.5"/><rect x="3" y="14" width="18" height="6" rx="1.5"/><circle cx="7" cy="7" r="1" fill="currentColor" stroke="none"/><circle cx="7" cy="17" r="1" fill="currentColor" stroke="none"/></svg></span><span data-i18n="nav_resources">服务器 / 域名</span><span class="cnt" id="nav-res">0</span></button>
@@ -1287,7 +1314,7 @@ body.tw-modal-open{overflow:hidden}
         <div class="contact-row" data-act="copy-wechat" title="点击复制微信号"><span class="cico wx"><svg viewBox="0 0 24 24" fill="#fff"><path d="M8.7 3C4.9 3 2 5.6 2 8.9c0 1.9 1 3.5 2.6 4.6L4 16l2.7-1.3c.6.2 1.3.3 2 .3h.6c-.1-.6-.2-1.3-.2-2 0-3.2 3.1-5.8 7-5.8h.5C16.1 4.7 12.8 3 8.7 3zM6.2 7.6a1 1 0 1 1 0-2 1 1 0 0 1 0 2zm5 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2z"/><path d="M22 13.5c0-2.7-2.6-4.9-5.8-4.9s-5.8 2.2-5.8 4.9 2.6 4.9 5.8 4.9c.7 0 1.4-.1 2-.3L21 19l-.6-2.3c1-.9 1.6-2 1.6-3.2zM13.8 12.4a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8zm3.8 0a.9.9 0 1 1 0-1.8.9.9 0 0 1 0 1.8z"/></svg></span><span class="rl" data-i18n="side_wechat">微信</span><b>SVIP13419</b><span class="copy" data-i18n="side_copy">复制</span></div>
         <div class="contact-row" data-act="copy-qq" title="点击复制 QQ 号"><span class="cico qq"><svg viewBox="0 0 24 24" fill="#fff"><path d="M12 2c-3 0-5.2 2.3-5.2 5.4 0 1.4.4 2.6 1.1 3.6-.9.7-1.6 1.8-1.9 3-.2.8-.6 1.3-1.1 1.9-.4.5-.2 1.2.5 1.3 1.2.2 2.3-.3 3.2-1 .9 1.3 2.2 2 3.4 2s2.5-.7 3.4-2c.9.7 2 1.2 3.2 1 .7-.1.9-.8.5-1.3-.5-.6-.9-1.1-1.1-1.9-.3-1.2-1-2.3-1.9-3 .7-1 1.1-2.2 1.1-3.6C17.2 4.3 15 2 12 2z"/></svg></span><span class="rl" data-i18n="side_qq">QQ</span><b>744556604</b><span class="copy" data-i18n="side_copy">复制</span></div>
         <div class="qr-side-link" data-act="show-qr" data-i18n-title="qr_link_tip" title="点击查看二维码，扫码即可添加">
-          <img src="assets/qr-wechat.png" alt="微信二维码">
+          <img src="assets/qr-wechat.png" alt="微信二维码" width="180" height="180">
           <div class="t"><b data-i18n="qr_link_title">微信二维码</b><span data-i18n="qr_link_sub">扫码添加 · 点开可放大</span></div>
           <span class="go" data-i18n="qr_link_go">查看 ›</span>
         </div>
@@ -1337,8 +1364,10 @@ body.tw-modal-open{overflow:hidden}
         <span class="notice-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg></span>
         <div data-i18n-html="notice_offers"><b>关于自动注册：</b>短信验证码、实名认证和人机验证必须由本人完成，工作台无法代替。它会自动填充能填的字段、记住每个平台的账号与 Key、并一键生成协助注册指令。过期活动会自动标注红色「已失效/截止」并沉到底部，每日任务会补入新活动替代；已填的注册记录不会被清除。资料只保存在本机浏览器，不会上传。</div>
       </div>
+      <div class="daily-banner" id="daily-banner"></div>
       <div class="stats" id="stats"><i class="tw-skel"></i><i class="tw-skel"></i><i class="tw-skel"></i><i class="tw-skel"></i></div>
       <div class="upd-tip" id="upd-tip-offers"></div>
+      <div class="preset-row" id="preset-row"></div>
       <div class="toolbar">
         <input class="search" id="search" data-i18n-ph="search_offers" placeholder="搜索平台、活动、标签…">
         <select class="sel" id="f-region"><option value="" data-i18n="region_all">全部地区</option><option data-i18n="region_domestic">国内</option><option data-i18n="region_overseas">海外</option><option data-i18n="region_dom_int">国内/国际</option><option data-i18n="region_overseas_dom">海外/国内可用</option></select>
@@ -1592,6 +1621,16 @@ body.tw-modal-open{overflow:hidden}
 </div>
     </div>
 
+    <div id="view-favorites" style="display:none">
+      <div class="notice">
+        <span class="notice-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9L12 3z"/></svg></span>
+        <div data-i18n="ret_notice_fav"></div>
+      </div>
+      <div class="fav-summary" id="fav-summary"></div>
+      <div class="fav-tabs" id="fav-tabs"></div>
+      <div class="grid" id="fav-cards"></div>
+    </div>
+
     <div id="view-records" style="display:none">
       <div class="notice">
         <span class="notice-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-6 10-6 10 6 10 6-3.6 6-10 6-10-6-10-6z"/><circle cx="12" cy="12" r="3.2"/><circle cx="12" cy="12" r="1" fill="currentColor" stroke="none"/></svg></span>
@@ -1807,44 +1846,44 @@ body.tw-modal-open{overflow:hidden}
  *   tier 100=权威, 50=推荐, 20=实用
  */
 window.TOKEN_WORKBENCH_DATA = {
-  "lastUpdated": "2026-12-25T01:20:54.423+08:00",
+  "lastUpdated": "2026-12-26T00:57:40.698+08:00",
   "nextCheck": "每日 09:00 自动搜索更新",
   "updateStats": {
     "offers": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "resources": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "githubTrending": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "skills": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "tutorials": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "monetization": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "news": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "projects": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     },
     "airdrops": {
       "count": 3,
-      "date": "2026-12-25"
+      "date": "2026-12-26"
     }
   },
   "offers": [
@@ -5261,6 +5300,78 @@ window.TOKEN_WORKBENCH_DATA = {
       ],
       "notes": "符合条件的 OpenAI API 组织与 OpenAI 共享输入输出数据后，Build 档每日最高可获 275 万免费 Token，Launch 或 Grow 档每日最高 1100 万，两组额度独立计算、每天 UTC 00:00 重置，超额按标准费率计费。",
       "discoveredAt": "2026-12-25"
+    },
+    {
+      "id": "of-tokenhub",
+      "board": "offers",
+      "provider": "腾讯云 TokenHub",
+      "title": "腾讯云 TokenHub 新人免费体验包：语言模型各赠 100 万 Token，多模态模型免费额度有效一年",
+      "quota": "语言模型与多模态理解模型各 100 万 Token；视觉/3D 生成按积分赠送",
+      "quotaTier": "新人免费体验",
+      "cadence": "领取起 1 年内有效",
+      "claimMethod": "在腾讯云大模型服务平台 TokenHub 模型广场点击「新用户福利免费体验」领取，或首次调用时自动领取",
+      "url": "https://cloud.tencent.com.cn/document/api/460/130053",
+      "deadline": "2026-12-31",
+      "deadlineText": "活动截至 2026-12-31，领取后 1 年内有效",
+      "requirements": "开通腾讯云 TokenHub 服务，勾选目标模型一键领取",
+      "region": "国内",
+      "source": "腾讯云官方文档",
+      "sourceUrl": "https://cloud.tencent.com.cn/document/api/460/130053",
+      "tags": [
+        "免费 Token",
+        "腾讯云",
+        "多模态模型"
+      ],
+      "notes": "腾讯云大模型服务平台 TokenHub 为新用户提供免费体验包，语言模型与多模态理解模型各赠 100 万 Token（有效期 1 年），混元生视频、混元生 3D 等视觉与 3D 模型按积分赠送，支持从模型广场、开通管理或首次调用三种方式领取。",
+      "discoveredAt": "2026-12-26"
+    },
+    {
+      "id": "of-fal",
+      "board": "offers",
+      "provider": "fal.ai",
+      "title": "fal.ai 注册约 20 美元免费额度：图像与视频生成模型开箱即用",
+      "quota": "约 $20 免费额度",
+      "quotaTier": "新人赠额",
+      "cadence": "一次性发放，注册即得",
+      "claimMethod": "注册 fal.ai 账户即自动获得免费额度，在模型市场直接调用 FLUX、Hailuo 等图像/视频生成模型",
+      "url": "https://fal.ai",
+      "deadline": "",
+      "deadlineText": "无明确截止，注册后随账户发放",
+      "requirements": "注册 fal.ai 账户，无需信用卡",
+      "region": "海外",
+      "source": "aitujian.cn 免费 AI API 额度总表",
+      "sourceUrl": "https://aitujian.cn/free-ai-api.html",
+      "tags": [
+        "免费额度",
+        "图像生成",
+        "视频生成"
+      ],
+      "notes": "fal.ai 为新注册用户赠送约 20 美元免费额度，可在模型市场调用图像生成与视频生成热门模型（如 FLUX、Hailuo 等），适合低成本体验前沿生图生视频能力。",
+      "discoveredAt": "2026-12-26"
+    },
+    {
+      "id": "of-togetherai",
+      "board": "offers",
+      "provider": "Together AI",
+      "title": "Together AI 注册最高 100 美元赠金：高速 GPU 集群调用开源与闭源模型",
+      "quota": "最高 $100 赠金",
+      "quotaTier": "新人赠金",
+      "cadence": "一次性发放，注册即得",
+      "claimMethod": "注册 Together AI 账户，赠金自动入账，用于调用其高速 GPU 集群上的开源与闭源模型",
+      "url": "https://www.together.ai",
+      "deadline": "",
+      "deadlineText": "无明确截止，注册后随账户发放",
+      "requirements": "注册 Together AI 账户，具体额度以注册后账户页为准",
+      "region": "海外",
+      "source": "aitujian.cn 免费 AI API 额度总表",
+      "sourceUrl": "https://aitujian.cn/free-ai-api.html",
+      "tags": [
+        "免费额度",
+        "GPU 推理",
+        "开源模型"
+      ],
+      "notes": "Together AI 为新注册用户赠送最高 100 美元额度，可用于调用其高速 GPU 集群上的开源与闭源模型，适合做推理评测与微调实验。",
+      "discoveredAt": "2026-12-26"
     }
   ],
   "resources": [
@@ -7972,12 +8083,28 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-21"
     },
     {
-      "id": "res-hf-spaces",
+      "id": "res-zerogpu",
       "board": "resources",
-      "type": "免费算力",
-      "title": "Hugging Face Spaces：免费托管 AI 应用与 Demo，ZeroGPU 提供免费推理",
+      "provider": "Hugging Face",
+      "title": "Hugging Face ZeroGPU：Spaces 免费共享 RTX Pro 6000 GPU 时间片",
+      "quota": "免费账号每天约 5 分钟 GPU 配额",
+      "quotaTier": "免费层（每日重置）",
+      "cadence": "每天重置",
+      "claimMethod": "在 Hugging Face Spaces 中使用 ZeroGPU，运行 RTX Pro 6000 Blackwell 48GB 等 GPU 演示",
       "url": "https://huggingface.co/spaces",
-      "discoveredAt": "2026-12-21"
+      "deadline": "",
+      "deadlineText": "长期有效，每日免费 GPU 时间片",
+      "requirements": "注册 Hugging Face 账户，匿名用户约 2 分钟；2026 年起新建 Gradio/Docker Space 需 PRO",
+      "region": "海外",
+      "source": "aitujian.cn 免费 AI API 额度总表",
+      "sourceUrl": "https://aitujian.cn/free-ai-api.html",
+      "tags": [
+        "免费 GPU",
+        "Hugging Face",
+        "Spaces"
+      ],
+      "notes": "Hugging Face ZeroGPU 把共享高端 GPU 切成时间片：免费账号每天约 5 分钟 GPU 配额（匿名 2 分钟），可跑 RTX Pro 6000 Blackwell 48GB，适合快速体验云端 GPU 模型演示。",
+      "discoveredAt": "2026-12-26"
     },
     {
       "id": "res-molab",
@@ -8112,6 +8239,54 @@ window.TOKEN_WORKBENCH_DATA = {
       ],
       "notes": "法国主机商 Simafri 的免费 VPS：0.5 核、512MB 内存、5GB NVMe，root/SSH/Docker 齐全，不休眠、无到期日，代价是网站首页永久挂两条 sponsored 署名链接，一个域名限一台，适合放静态站、小 API 与笔记服务。",
       "discoveredAt": "2026-12-25"
+    },
+    {
+      "id": "res-cloudstudio",
+      "board": "resources",
+      "provider": "腾讯云 Cloud Studio",
+      "title": "腾讯云 Cloud Studio：每月 10000 分钟免费 GPU（T4 16G）云端开发环境",
+      "quota": "每月 10000 分钟开发时长 + 10000 分钟 GPU（T4 16G）",
+      "quotaTier": "免费层（每月重置）",
+      "cadence": "每月重置",
+      "claimMethod": "注册腾讯云 Cloud Studio，浏览器内直接使用 VS Code/Jupyter，预装 Ollama/DeepSeek",
+      "url": "https://cloudstudio.net",
+      "deadline": "",
+      "deadlineText": "长期有效，每月免费额度重置",
+      "requirements": "腾讯云实名认证；无操作约 10 分钟自动关机，最多同时运行 2 台免费空间",
+      "region": "国内",
+      "source": "aitujian.cn 免费 AI API 额度总表",
+      "sourceUrl": "https://aitujian.cn/free-ai-api.html",
+      "tags": [
+        "免费 GPU",
+        "云端 IDE",
+        "开发环境"
+      ],
+      "notes": "腾讯云云端 IDE Cloud Studio 提供每月 10000 分钟免费开发时长与 10000 分钟 GPU 时长（T4 16G 显存 + 8 核 CPU + 32GB 内存），不限制框架，预装 Ollama/DeepSeek，浏览器内直接用 VS Code/Jupyter。",
+      "discoveredAt": "2026-12-26"
+    },
+    {
+      "id": "res-aistudio-gpu",
+      "board": "resources",
+      "provider": "百度 AI Studio",
+      "title": "百度飞桨 AI Studio：每日免费 8 算力点，V100 可跑约 16 小时",
+      "quota": "每天 8 算力点（高级版 GPU 约 16 小时），新用户任务另送约 100 点",
+      "quotaTier": "免费层（每日刷新）",
+      "cadence": "每天刷新；赠送算力点 90 天有效",
+      "claimMethod": "注册百度飞桨 AI Studio，在云端 Notebook 中运行项目即可消耗算力点",
+      "url": "https://aistudio.baidu.com",
+      "deadline": "",
+      "deadlineText": "长期有效，每日刷新；赠送算力点 90 天有效",
+      "requirements": "注册并实名认证；算力点主要面向 PaddlePaddle 生态，跑 PyTorch 可能受限",
+      "region": "国内",
+      "source": "aitujian.cn 免费 AI API 额度总表",
+      "sourceUrl": "https://aitujian.cn/free-ai-api.html",
+      "tags": [
+        "免费 GPU",
+        "PaddlePaddle",
+        "在线 Notebook"
+      ],
+      "notes": "百度飞桨 AI Studio 每日运行项目送 8 算力点，高级版 GPU 环境（V100 16G/32G、A100）可跑约 16 小时，新用户完成任务另送约 100 点（90 天有效），需实名认证，适合跑深度学习训练与实验。",
+      "discoveredAt": "2026-12-26"
     }
   ],
   "githubTrending": [
@@ -11152,6 +11327,72 @@ window.TOKEN_WORKBENCH_DATA = {
       ],
       "notes": "OpenTape 聚合 12 家服务商的 42 个免费交易 API 端点，可追踪 20 个加密市场的预测与行情数据，适合做行情看板与量化实验的免费数据源，MIT 协议。",
       "image": "img__gt-tradingapis.webp"
+    },
+    {
+      "id": "gt-alma",
+      "board": "githubTrending",
+      "rank": 1,
+      "period": "本周",
+      "fullName": "yetone/alma",
+      "language": "Go",
+      "stars": 4312,
+      "forks": 708,
+      "gain": 3502,
+      "description": "开发者 yetone 开源的 AI Agent 客户端，内置 agent 可接入主流模型提供商，支持 skills、MCP，并配有浏览器与本地记忆",
+      "url": "https://github.com/yetone/alma",
+      "discoveredAt": "2026-12-26",
+      "tags": [
+        "AI Agent",
+        "客户端",
+        "MCP",
+        "MIT"
+      ],
+      "notes": "开发者 yetone 开源的 Alma 是 AI Agent 客户端（herdr 的 GUI 客户端），覆盖 macOS、Windows、Linux、iPhone 与 Android，内置 agent 可接入主流模型提供商，支持 skills 与 MCP，并配有浏览器和本地记忆，MIT 协议，上线即引发关注、7 天涨星超 3500。",
+      "image": "img__gt-alma.webp"
+    },
+    {
+      "id": "gt-inferrax",
+      "board": "githubTrending",
+      "rank": 2,
+      "period": "本周",
+      "fullName": "erfanzar/inferrax",
+      "language": "Rust",
+      "stars": 777,
+      "forks": 57,
+      "gain": 680,
+      "description": "独立 Rust + Metal 4.1 的 LLM 推理与服务引擎，在 Apple Silicon 上用约 23GiB 内存运行 95B MoE 模型",
+      "url": "https://github.com/erfanzar/inferrax",
+      "discoveredAt": "2026-12-26",
+      "tags": [
+        "LLM 推理",
+        "Rust",
+        "Apple Silicon",
+        "MIT"
+      ],
+      "notes": "inferrax 是独立开发的 Rust + Metal 4.1 LLM 推理与服务引擎，专为 Apple Silicon 优化，可在约 23GiB 内存中运行 95B MoE 模型，为 Mac 本地跑大模型提供轻量推理方案，MIT 协议。",
+      "image": "img__gt-inferrax.webp"
+    },
+    {
+      "id": "gt-skyfall",
+      "board": "githubTrending",
+      "rank": 3,
+      "period": "本周",
+      "fullName": "PycKamil/skyfall",
+      "language": "Swift",
+      "stars": 2860,
+      "forks": 195,
+      "gain": 2650,
+      "description": "本地优先的 macOS 电脑操作智能体，由 Gemma 和 Apple Core AI 驱动",
+      "url": "https://github.com/PycKamil/skyfall",
+      "discoveredAt": "2026-12-26",
+      "tags": [
+        "电脑操作",
+        "智能体",
+        "macOS",
+        "MIT"
+      ],
+      "notes": "skyfall 是本地优先的 macOS 电脑操作（computer-use）智能体，由 Gemma 模型与 Apple Core AI 驱动，可在本地完成屏幕操作与任务执行，MIT 协议，是 macOS 上本地化智能体的代表新项目。",
+      "image": "img__gt-skyfall.webp"
     }
   ],
   "skills": [
@@ -13998,26 +14239,26 @@ window.TOKEN_WORKBENCH_DATA = {
       "image": "img__handoff.webp"
     },
     {
-      "id": "sk-pstack-claude",
-      "name": "pstack-claude",
+      "id": "sk-pstack",
+      "board": "skills",
+      "name": "pstack-claude 技能",
       "repo": "michael-denyer/pstack-claude",
-      "title": "pstack-claude：严谨 Agent 工作流多 harness 移植",
-      "desc": "把 Poteto pstack 的严谨 Agent 工作流与 Cursor 原语，翻译适配到 Claude Code、Codex、Copilot、DeepSeek Harness、Gemini 等多个编程 harness。",
+      "category": "多工具适配工程工作流",
+      "install": "按仓库文档安装到对应代理",
       "url": "https://github.com/michael-denyer/pstack-claude",
-      "discoveredAt": "2026-12-06",
-      "category": "Agent 工作流",
-      "install": "/plugin marketplace add michael-denyer/pstack-claude；/plugin install pstack-claude@pstack-claude",
       "sourceUrl": "https://github.com/michael-denyer/pstack-claude",
-      "installs": "5.3K stars",
+      "installs": "多代理通用",
       "tier": 50,
       "tags": [
-        "Agent工作流",
-        "多Harness",
-        "Claude Code"
+        "工程工作流",
+        "多代理",
+        "Claude Code",
+        "MIT"
       ],
-      "notes": "GitHub API（2026-12-06）：5,288 stars / 510 forks / JavaScript / MIT。",
+      "notes": "pstack-claude 把 Poteto 的 pstack 严格 Agent 工作流翻译为 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code 等 15+ 编程代理可用的插件，复现 Cursor 原生工作流原语，MIT 协议，适合跨工具统一工程规范的团队。",
+      "discoveredAt": "2026-12-26",
       "status": "active",
-      "image": "img__sk-pstack-claude.webp"
+      "image": "img__sk-pstack.webp"
     },
     {
       "id": "sk-ccbp",
@@ -14505,45 +14746,45 @@ window.TOKEN_WORKBENCH_DATA = {
     },
     {
       "id": "sk-chisle",
+      "board": "skills",
       "name": "Chisle",
       "repo": "JayPokale/Chisle",
-      "title": "Chisle：三轴砍掉 AI 编码 Agent 的 Token 账单，零依赖带基准",
-      "desc": "Chisle 是给 AI 编码 Agent 降本的技能：从三个维度压缩 Token 消耗——言简意赅的表达（terse prose）、YAGNI 优先的代码（不写多余代码）、工具输出压缩，面向 Claude Code、Pi、Cursor、Codex、Gemini 等主流编码代理。零依赖实现，并公开了包含「失败用例」在内的基准测试，诚实对比收益与代价，帮助团队量化评估接入后的 Token 节省效果。JavaScript 实现，MIT 开源，GitHub API（2026-12-12）实查 1,351 stars / 91 forks / MIT，适合想控制编码 Agent 使用成本、关注 Token 优化的开发者。",
+      "category": "降本减 Token 技能",
+      "install": "按仓库文档安装",
       "url": "https://github.com/JayPokale/Chisle",
-      "discoveredAt": "2026-12-12",
-      "category": "成本优化",
-      "install": "将仓库克隆后按 README 接入 Claude Code、Pi、Cursor、Codex、Gemini 等编码代理",
       "sourceUrl": "https://github.com/JayPokale/Chisle",
-      "installs": "1.4K stars",
-      "tier": 55,
+      "installs": "Claude Code / Pi / Cursor / Codex / Gemini 等",
+      "tier": 50,
       "tags": [
-        "Token优化",
         "降本",
-        "零依赖"
+        "Token 压缩",
+        "编码代理",
+        "MIT"
       ],
-      "notes": "GitHub API（2026-12-12）：1,351 stars / 91 forks / JavaScript / MIT，从表达、代码、工具输出三轴压缩 Token 消耗，公开含失败用例的基准测试，适合想控制编码 Agent 使用成本的开发者。",
+      "notes": "Chisle 从三个维度削减 AI 编码代理的 Token 开销——精简表达、YAGNI 优先的代码写法与工具输出压缩，支持 Claude Code、Pi、Cursor、Codex、Gemini 等多代理，零依赖并公开包含失败用例的基准数据，MIT 协议。",
+      "discoveredAt": "2026-12-26",
       "status": "active",
       "image": "img__sk-chisle.webp"
     },
     {
       "id": "sk-delegate",
+      "board": "skills",
       "name": "delegate-skills",
       "repo": "amElnagdy/delegate-skills",
-      "title": "delegate-skills：把编码任务委派给独立编码 Agent，评审 diff 后自己合入",
-      "desc": "delegate-skills 是把编码任务委派给独立编码 Agent CLI 的技能：将实现任务派发给单独的编码代理执行，产出 diff 后由使用者评审，再由自己落地提交（one per implementer，每个实现者只负责一次提交），在保留代码质量控制权的同时获得并行编码能力，兼容 Claude Code、Antigravity 等编码代理。JavaScript 实现，MIT 开源，GitHub API（2026-12-12）实查 2,740 stars / 234 forks / MIT，适合想在多 Agent 协作中保持评审主导权的开发者。",
+      "category": "代理任务委派工作流",
+      "install": "按仓库文档安装",
       "url": "https://github.com/amElnagdy/delegate-skills",
-      "discoveredAt": "2026-12-12",
-      "category": "多Agent协作",
-      "install": "克隆仓库后按 README 将技能安装到 Claude Code 等编码代理，按 one per implementer 模式委派任务、评审 diff 后自己合入",
       "sourceUrl": "https://github.com/amElnagdy/delegate-skills",
-      "installs": "2.7K stars",
-      "tier": 55,
+      "installs": "Claude Code / Codex 等",
+      "tier": 50,
       "tags": [
         "任务委派",
-        "代码评审",
-        "多Agent"
+        "编码代理",
+        "工作流",
+        "MIT"
       ],
-      "notes": "GitHub API（2026-12-12）：2,740 stars / 234 forks / JavaScript / MIT，把编码任务委派给独立编码 Agent 执行，保留评审与合入控制权，适合多 Agent 协作中保持代码质量主导权。",
+      "notes": "delegate-skills 提供「委派编码任务给独立编码代理 CLI、审查 diff、自己落地提交」的工作流，每个实现者一个代理，降低单代理上下文压力并提升审查独立性，MIT 协议，适合需要多代理分工的编码流程。",
+      "discoveredAt": "2026-12-26",
       "status": "active",
       "image": "img__sk-delegate.webp"
     },
@@ -15042,26 +15283,27 @@ window.TOKEN_WORKBENCH_DATA = {
       "image": "img__tu-hf-llm.webp"
     },
     {
-      "id": "tu-ms-genai",
-      "title": "Generative AI for Beginners",
+      "id": "tut-microsoft-genai",
+      "board": "tutorials",
+      "title": "微软 Generative AI for Beginners：21 堂免费开源生成式 AI 全景课",
       "category": "大模型应用与开发",
       "org": "Microsoft",
       "level": "入门",
-      "format": "文档课程",
-      "lang": "英文",
-      "duration": "21 课",
-      "desc": "GitHub 上免费的代码优先课程，从提示词、API 调用一路做到聊天应用与搜索应用，适合有基础 Python 的人。",
+      "format": "开源课程（讲义 + 视频 + 代码示例）",
+      "lang": "多语言（含简体中文）",
+      "duration": "21 课时",
       "url": "https://github.com/microsoft/generative-ai-for-beginners",
-      "sourceUrl": "https://offladder.com/answers/free-ai-courses",
+      "sourceUrl": "https://github.com/microsoft/generative-ai-for-beginners",
       "tags": [
-        "入门",
-        "Python",
-        "实战"
+        "生成式 AI",
+        "免费课程",
+        "RAG",
+        "开源"
       ],
       "tier": 100,
-      "discoveredAt": "2026-11-23",
+      "discoveredAt": "2026-12-26",
       "status": "active",
-      "image": "img__tu-ms-genai.webp"
+      "image": "img__tut-microsoft-genai.webp"
     },
     {
       "id": "tu-ms-agents",
@@ -18488,6 +18730,52 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-25",
       "status": "active",
       "image": "img__tut-harness-engineering.webp"
+    },
+    {
+      "id": "tut-opencode-goal",
+      "board": "tutorials",
+      "title": "OpenCode v2 目标驱动工作流：/goal 与后台子代理实战教程",
+      "category": "AI 编码代理进阶",
+      "org": "learnopencode.com",
+      "level": "高级",
+      "format": "在线教程（含代码示例）",
+      "lang": "英文",
+      "duration": "约 1 课时",
+      "url": "https://learnopencode.com/en/3-workflow/04-goal-mode",
+      "sourceUrl": "https://learnopencode.com/en/3-workflow/04-goal-mode",
+      "tags": [
+        "AI 编码",
+        "目标驱动",
+        "子代理",
+        "OpenCode"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-26",
+      "status": "active",
+      "image": "img__tut-opencode-goal.webp"
+    },
+    {
+      "id": "tut-opencode-automation",
+      "board": "tutorials",
+      "title": "OpenCode v2 自动化调度：/automation 定时与事件驱动工作流教程",
+      "category": "AI 编码代理进阶",
+      "org": "learnopencode.com",
+      "level": "高级",
+      "format": "在线教程（含代码示例）",
+      "lang": "英文",
+      "duration": "约 1 课时",
+      "url": "https://learnopencode.com/en/3-workflow/05-automations",
+      "sourceUrl": "https://learnopencode.com/en/3-workflow/05-automations",
+      "tags": [
+        "AI 编码",
+        "定时任务",
+        "自动化",
+        "OpenCode"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-26",
+      "status": "active",
+      "image": "img__tut-opencode-automation.webp"
     }
   ],
   "monetization": [
@@ -22769,6 +23057,93 @@ window.TOKEN_WORKBENCH_DATA = {
       "status": "active",
       "url": "https://v.71muke.com/announcement/2026086097",
       "image": "img__mo-ai-30cases.webp"
+    },
+    {
+      "id": "mo-gptlive",
+      "board": "monetization",
+      "group": "三、主流商业化收费模式",
+      "track": "GPT-Live 垂直小工具",
+      "tagline": "GPT-Live-1.2 每分钟 0.07 美元，10 分钟服务成本不到 5 块钱，适合按次收费小工具",
+      "logic": "OpenAI 公布 GPT-Live-1.2 API 定价后，实时看、听、说的能力成本大幅下降，把「具体人群的具体痛点」对上摄像头实时指导场景，做成按次收费或月卡的小工具，单点模型成本极低、定价空间看场景价值",
+      "source": "yeyulingfeng.com AI 变现玩法拆解",
+      "sourceUrl": "https://www.yeyulingfeng.com/a/1846276.html",
+      "level": "工具封装",
+      "resources": [
+        {
+          "name": "玩法原文：用 GPT-Live 做垂直小工具",
+          "url": "https://www.yeyulingfeng.com/a/1846276.html"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "API 封装",
+        "按次收费",
+        "实时视频",
+        "低成本"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-26",
+      "status": "active",
+      "url": "https://www.yeyulingfeng.com/a/1846276.html",
+      "image": "img__mo-gptlive.webp"
+    },
+    {
+      "id": "mo-font-money",
+      "board": "monetization",
+      "group": "一、C端轻资产变现",
+      "track": "AI 定制字体与表情包",
+      "tagline": "8 个字造一套字库、半小时做一套表情包，当天可开工的低成本玩法",
+      "logic": "用 AI 把造字与表情包制作门槛拉到极低，靠定制签名字体、品牌字体、微信表情赞赏与商家吉祥物定制变现；真正值钱的是设计审美与获客渠道，而非工具操作本身",
+      "source": "yeyulingfeng.com AI 变现玩法拆解",
+      "sourceUrl": "https://www.yeyulingfeng.com/a/1846276.html#font-money",
+      "level": "实操指南",
+      "resources": [
+        {
+          "name": "玩法原文：8 个字造一套字体",
+          "url": "https://www.yeyulingfeng.com/a/1846276.html"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "AI 定制",
+        "字体",
+        "表情包",
+        "低门槛"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-26",
+      "status": "active",
+      "url": "https://www.yeyulingfeng.com/a/1846276.html#font-money",
+      "image": "img__mo-font-money.webp"
+    },
+    {
+      "id": "mo-year-recap",
+      "board": "monetization",
+      "group": "一、C端轻资产变现",
+      "track": "AI 年末回忆视频",
+      "tagline": "12 月怀旧内容旺季，一张照片串成 30 秒竖屏短片吃平台播放分成",
+      "logic": "年底是 TikTok、Instagram Reels、YouTube Shorts 怀旧内容旺季，用 AI 把 8-12 张照片串成分镜，配怀旧音乐与逐月字幕，一稿多平台分发赚播放分成，跑通后可做矩阵与定制单",
+      "source": "yeyulingfeng.com AI 变现玩法拆解",
+      "sourceUrl": "https://www.yeyulingfeng.com/a/1846276.html#year-recap",
+      "level": "应季玩法",
+      "resources": [
+        {
+          "name": "玩法原文：AI 年末回忆视频",
+          "url": "https://www.yeyulingfeng.com/a/1846276.html"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "短视频",
+        "怀旧内容",
+        "播放分成",
+        "应季"
+      ],
+      "tier": 50,
+      "discoveredAt": "2026-12-26",
+      "status": "active",
+      "url": "https://www.yeyulingfeng.com/a/1846276.html#year-recap",
+      "image": "img__mo-year-recap.webp"
     }
   ],
   "news": [
@@ -22805,12 +23180,13 @@ window.TOKEN_WORKBENCH_DATA = {
       "image": "th__ai-model.webp"
     },
     {
-      "date": "2026-12-06",
-      "title": "智谱推出 GLM-5.4，新增图像视频输入",
-      "summary": "智谱发布 GLM-5.4，新增图像与视频输入，智能指数从 32 升至 42，750B 参数支持 1M 上下文，成本与上代持平。",
+      "board": "news",
+      "date": "2026-12-26",
+      "title": "面壁智能发布 MiniCPM-o 5.5：35B-A3B 全双工全模态智能体，移动端本地可流畅交互",
       "url": "https://airebao.com/daily",
-      "source": "AI 热报",
-      "image": "img__nw-05.webp"
+      "source": "AI 早报（airebao.com）",
+      "image": "img__n-minicpm.webp",
+      "summary": "面壁智能发布新的智能体模型 MiniCPM-o 5.5，采用 35B 总参数、A3B 激活的 MoE 架构，实现全双工全模态交互，能边看、边听、边说、边思考、边行动，对话中途可直接调用工具，并承诺开源权重，适合移动端本地部署的语音与多模态智能体场景。"
     },
     {
       "date": "2026-12-06",
@@ -24339,6 +24715,24 @@ window.TOKEN_WORKBENCH_DATA = {
       "source": "腾讯科技",
       "image": "img__n-minicpm-o.webp",
       "summary": "12 月 23 日面壁智能在技术开放日发布原生全双工全模态智能体模型 MiniCPM-o 5.5，采用 35B-A3B 混合专家架构，实现边听边看边说、边思考边行动，已在搭载 M4 芯片的 iPad 实现端侧实时交互原型，内存占用从 42.4GiB 降至 7.58GiB，后续将开源，并同步发布端侧原生智能生产系统 AgentCPM。"
+    },
+    {
+      "board": "news",
+      "date": "2026-12-26",
+      "title": "腾讯混元发布并开源 Hy4.1 flash：220B 参数多模态模型，OSWorld 2.1 成功率 74.9%",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "source": "腾讯混元官方更新日志",
+      "image": "th__ai-model.webp",
+      "summary": "腾讯混元发布并开源新一代多模态模型 Hy4.1 flash，总参数约 220B、激活约 12B，支持文本与图像输入及 1M Token 上下文，在办公、前端编程与电脑操作能力上较前代明显提升；OSWorld 2.1 任务成功率 74.9%，已首发接入 WorkBuddy 并限时免费至 2027 年 1 月 31 日，模型权重在 Hugging Face、ModelScope 与 AtomGit 开放。"
+    },
+    {
+      "board": "news",
+      "date": "2026-12-26",
+      "title": "Anthropic 发布 Opus 5.6 与 Sonnet 5.6：65 分登顶智能指数，Sonnet 成为免费默认模型",
+      "url": "https://cnbc.com",
+      "source": "CNBC",
+      "image": "img__n-opus56.webp",
+      "summary": "Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，距上代约三个月。Opus 以 65 分登顶 Artificial Analysis 智能指数、领先次名 3 分，单任务成本不到对手一半；两款均支持 100 万 Token 上下文、API 定价不变，Sonnet 成为免费默认模型，主要强化编程与法律等专业工作能力。"
     }
   ],
   "projects": [
@@ -25506,6 +25900,51 @@ window.TOKEN_WORKBENCH_DATA = {
       "addedAt": "2026-12-25",
       "custom": "",
       "image": "img__pr-opentape.webp"
+    },
+    {
+      "id": "pr-opentick",
+      "board": "projects",
+      "name": "OpenTick",
+      "url": "https://github.com/RitOnchain/opentick",
+      "tags": [
+        "开源工具",
+        "行情图表",
+        "Rust",
+        "MIT"
+      ],
+      "addedAt": "2026-12-26",
+      "custom": "",
+      "image": "img__pr-opentick.webp"
+    },
+    {
+      "id": "pr-ai-pentest",
+      "board": "projects",
+      "name": "ai-pentest",
+      "url": "https://github.com/khang99kl/ai-pentest",
+      "tags": [
+        "安全测试",
+        "渗透测试",
+        "Python",
+        "LLM 工具"
+      ],
+      "addedAt": "2026-12-26",
+      "custom": "",
+      "image": "img__pr-ai-pentest.webp"
+    },
+    {
+      "id": "pr-magic-scraper",
+      "board": "projects",
+      "name": "magic-scraper",
+      "url": "https://github.com/Abomination81/magic-scraper",
+      "tags": [
+        "爬虫",
+        "MCP",
+        "Python",
+        "AI 助手"
+      ],
+      "addedAt": "2026-12-26",
+      "custom": "",
+      "image": "img__pr-magic-scraper.webp"
     }
   ],
   "airdrops": [
@@ -26066,29 +26505,29 @@ window.TOKEN_WORKBENCH_DATA = {
     },
     {
       "id": "ad-flop",
-      "name": "FLOP · 测试网空投",
-      "title": "FLOP：公共测试网已开放，关注后续激活块",
-      "desc": "FLOP 公共测试网于 2026 年 11 月 24 日开放，但开放阶段不计分：测试代币无实际价值，加入并不自动获得奖励资格，凭证赚取需等待未来的激活块，激活前的操作不做回补；目前无主网代币与领取通道，需关注官方验证页与状态页，谨防售卖早期 FLOP 的假站。",
-      "url": "https://cryptocompass.com/articles/best-crypto-airdrops-december-2026-5-projects-deadlines#flop",
-      "chain": "FLOP",
-      "reward": "测试网凭证（暂无价值，等待激活块）",
-      "claimMethod": "关注官方验证页与状态页，激活块公布后按规则参与",
-      "deadline": "测试网阶段无明确截止（激活时间未公布）",
-      "status": "upcoming",
+      "board": "airdrops",
+      "name": "FLOP Network Testnet 空投",
+      "url": "https://airdropalert.com/airdrops/flop-network-testnet/",
+      "chain": "FLOP 网络（AI 原生 L1）",
+      "reward": "建议 4.4 亿 $FLOP 创世空投",
+      "claimMethod": "通过 FLOP Chat 使用免费测试网 $FLOP 与 AI 模型对话赚取 Agent 凭证，或经测试网 faucet 领取补充额度",
+      "deadline": "测试网进行中",
+      "status": "进行中",
       "tags": [
-        "空投",
+        "AI 公链",
         "测试网",
-        "关注中"
+        "免费参与",
+        "无硬件要求"
       ],
       "steps": [
-        "打开 FLOP 官方验证页确认真实域名",
-        "关注测试网状态页的激活块公告",
-        "激活块公布前的操作不做回补，暂不产生价值",
-        "谨防售卖早期 FLOP 的假站"
+        "访问 FLOP Network 官网并进入 FLOP Chat",
+        "连接钱包，使用免费测试网 $FLOP 与 AI 模型对话",
+        "在 Usage 中查看 Agent 凭证获取进度并续领额度",
+        "凭证最终按规则折算主网 $FLOP 空投"
       ],
-      "safety": "只认官方验证页，不点群内/私信链接，不输助记词；测试代币无实际价值，凡要求先转账「激活」或付费的页面一律是假站。",
-      "custom": false,
-      "addedAt": "2026-12-09"
+      "safety": "使用官方 FLOP Chat 与文档参与，勿点击陌生链接或提供助记词；测试网凭证折算比例与解锁规则以官方公告为准。",
+      "addedAt": "2026-12-26",
+      "custom": ""
     },
     {
       "id": "ad-hyperliquid-s2",
@@ -26844,9 +27283,71 @@ window.TOKEN_WORKBENCH_DATA = {
       "safety": "只在官方应用与检查器操作，勿点击私信链接或支付任何费用认领。",
       "addedAt": "2026-12-25",
       "custom": ""
+    },
+    {
+      "id": "ad-vperp",
+      "board": "airdrops",
+      "name": "Vperp 测试网",
+      "url": "https://airdrops.io/vperp",
+      "chain": "自有 L1（Base Sepolia 测试网）",
+      "reward": "1000 tUSDC 测试资金 + 主网白名单优先资格",
+      "claimMethod": "连接钱包绑定邀请码，从 faucet 领取 1000 tUSDC，在测试网下订单并体验各类订单类型",
+      "deadline": "测试网开放中",
+      "status": "进行中",
+      "tags": [
+        "DEX 测试网",
+        "永续合约",
+        "免费交易",
+        "白名单"
+      ],
+      "steps": [
+        "打开 Vperp 测试网邀请页，连接钱包并签名绑定邀请码",
+        "点击 faucet 领取 1000 tUSDC 测试资金",
+        "选择市场下订单（建议低杠杆），体验限价单与撤单",
+        "参与交易排行榜并提交反馈，等待主网白名单资格"
+      ],
+      "safety": "测试网资金非真币，注意 40 倍杠杆下可能被清算；项目未官宣空投，白名单资格以官方说明为准。",
+      "addedAt": "2026-12-26",
+      "custom": ""
+    },
+    {
+      "id": "ad-strato",
+      "board": "airdrops",
+      "name": "Gate Launchpool 第 391 期 Strato（STRATO）",
+      "url": "https://www.gate.com/zh/announcements/article/103442",
+      "chain": "Gate 平台质押池",
+      "reward": "143,670 STRATO（100% 解锁）",
+      "claimMethod": "登录 Gate 完成身份认证，进入 Launchpool 质押不低于门槛的 BTC/ETH/STRATO，每小时按质押占比发放奖励",
+      "deadline": "2027-01-13",
+      "status": "进行中",
+      "tags": [
+        "交易所活动",
+        "质押挖矿",
+        "Launchpool",
+        "低门槛"
+      ],
+      "steps": [
+        "登录 Gate 账号并完成身份认证",
+        "进入 Launchpool 第 391 期 Strato 活动页",
+        "持有不低于 0.000001 BTC / 0.00003 ETH / 1 STRATO 并点击参与",
+        "按质押占比每小时自动获得 STRATO 奖励"
+      ],
+      "safety": "BTC/ETH 质押池有 60 日总交易量门槛（BTC/ETH 池要求 60,000 USD 起），请提前完成交易量要求；区块链初创项目存在较大风险，注意价格波动与提现限制。",
+      "addedAt": "2026-12-26",
+      "custom": ""
     }
   ],
   "updateLog": [
+    {
+      "date": "2026-12-26",
+      "summary": "2026-12-26 全板块更新：新增 2 条、原地更新 25 条（offers +3、resources +3、githubTrending +3、skills +3、tutorials +3、monetization +3、news +3、projects +3、airdrops +3），新条目字段补全。",
+      "source": "全网搜索（WebSearch/WebFetch，官方页面与近 30 天信息）"
+    },
+    {
+      "date": "2026-12-26",
+      "summary": "2026-12-26 全板块更新：新增 18 条、原地更新 9 条（offers +3、resources +3、githubTrending +3、skills +3、tutorials +3、monetization +3、news +3、projects +3、airdrops +3），新条目字段补全。",
+      "source": "全网搜索（WebSearch/WebFetch，官方页面与近 30 天信息）"
+    },
     {
       "date": "2026-12-25",
       "summary": "2026-12-25 全板块更新：新增 23 条、原地更新 4 条（offers +3、resources +3、githubTrending +3、skills +3、tutorials +3、monetization +3、news +3、projects +3、airdrops +3），新条目字段补全。",
@@ -27148,6 +27649,7 @@ window.TOKEN_WORKBENCH_DATA = {
   });
 })();
 /* ---------- 存储层 ---------- */
+var K_FAVS='tw_favs_v1', K_VISIT='tw_last_visit_v1';
 var K_PROFILE='tw_profile_v1', K_RECORDS='tw_records_v1', K_CUSTOM='tw_custom_v1', K_CUSTOM_RES='tw_custom_res_v1', K_CUSTOM_SK='tw_custom_sk_v1', K_CUSTOM_TU='tw_custom_tu_v1', K_PROJECTS='tw_projects_v1', K_CUSTOM_AD='tw_custom_airdrop_v1', K_FANCY='tw_fancy_v1';
 function load(k,def){try{var v=localStorage.getItem(k);return v?JSON.parse(v):def;}catch(e){return def;}}
 function save(k,v){localStorage.setItem(k,JSON.stringify(v));if(cloudReady&&loggedIn&&cloud){var kind=KIND_MAP[k];if(kind)cloudPush(kind,v);}}
@@ -27280,7 +27782,7 @@ custom_modal_res:'添加自定义资源',custom_modal_act:'添加自定义活动
 c_title_res_ph:'如 永久免费 1核1G 主机',c_title_act_ph:'如 新用户送 1000 万 Token',c_type:'资源类型',c_type_cloud:'云服务器',c_type_host:'云主机',c_type_serverless:'Serverless',c_type_hosting:'托管平台',c_type_domain:'域名',
 c_quota_res:'免费配置 / 额度',c_quota_act:'免费额度',c_quota_ph:'额度描述',c_cadence:'周期',c_cadence_1:'永久',c_cadence_12:'12个月',c_cadence_6:'6个月',c_cadence_3:'1-3个月',c_cadence_once:'一次性',c_cadence_daily:'每日',c_cadence_monthly:'每月',c_cadence_usage:'按量',
 c_url:'注册 / 活动链接 *',c_url_ph:'https://',c_deadline:'截止日期',c_method:'领取方式',c_method_ph:'如 邮箱注册即可',c_notes:'备注',add_resource:'添加资源',add_activity:'添加活动',
-login_title:'登录 · 云端同步',login_app:'神机资源工作台',login_sub:'登录后，个人资料、注册记录、自定义内容将自动同步云端，多端互通不丢失。',reg_title:"注册 / 登录 · 云端同步",tab_email:"邮箱注册",tab_wechat:"微信登录",tab_phone:"手机号",login_email_ph:"邮箱地址（支持 QQ 邮箱）",email_login:"注册 / 登录",login_email_tip:"无需手机。首次用邮箱验证码即自动注册，可顺手设置密码（之后可用账号密码方式登录）；之后用同一邮箱收码即可登录。系统对发送频率与失败次数有限制，防止批量注册。",login_email_pass_ph:"密码（注册时设置，可选）",login_wechat_tip:"在微信中打开可一键授权；电脑上打开会显示二维码，用微信扫码即可。授权后自动完成注册与登录。",login_phone_tip:"手机号登录为可选项，推荐优先使用邮箱或微信，更方便且无需手机验证。",login_err_email:"请输入正确的邮箱地址",login_locked:"尝试次数过多，请 {n} 分钟后再试",login_throttle:"发送过于频繁，请 {n} 秒后重试",login_no_cloud:"云服务暂未就绪，请稍后再试",nav_center:"个人中心",pf_nickname:"昵称",pf_nickname_ph:"你的昵称",pf_group_identity:"基本身份",pf_group_contact:"联系方式",pf_group_accounts:"平台账号",pf_group_region:"所在地区",pf_avatar:"头像图片地址",pf_avatar_ph:"https://example.com/avatar.png（可选）",pf_bio:"个人简介",pf_bio_ph:"简单介绍一下自己（可选）",acct_guest_title:"尚未登录",acct_guest_sub:"登录后在这里查看账号信息、登录方式、云端同步状态。",acct_btn_login:"登录 / 注册",acct_unnamed:"未设置昵称",acct_signed_in:"已登录",acct_provider:"登录方式",acct_uid:"账号 ID",acct_cloud_on:"云端同步已开启",acct_cloud_off:"云端同步未开启",avatar_edit:"点击上传",avatar_err_type:"请选择图片文件",avatar_err_size:"图片不能超过 {n}MB",avatar_ok:"头像已更新",id_allocating:"分配中…",fancy_pool_title:"靓号池",fancy_pool_desc:"以下号码不自动分配，保留给后期靓号系统：短号（1-5 位）与规律号（豹子、连号、ABAB 等）。",fancy_pool_intro:"靓号池收录不自动分配的号码。你的账号会按顺序获得 100000 起的普通号，规律号会被自动跳过。",fancy_pool_note:"后期可上线靓号系统，用这些号码做自选、兑换或会员权益。当前号码仅作展示，暂不支持选购。",region_prov_ph:"选择省份",region_city_ph:"选择城市",region_dist_ph:"选择区县",
+login_title:'登录 · 云端同步',login_app:'神机资源工作台',login_sub:'登录后，个人资料、注册记录、自定义内容将自动同步云端，多端互通不丢失。',reg_title:"注册 / 登录 · 云端同步",tab_email:"邮箱注册",tab_wechat:"微信登录",tab_phone:"手机号",login_email_ph:"邮箱地址（支持 QQ 邮箱）",email_login:"注册 / 登录",login_email_tip:"无需手机。首次用邮箱验证码即自动注册，可顺手设置密码（之后可用账号密码方式登录）；之后用同一邮箱收码即可登录。系统对发送频率与失败次数有限制，防止批量注册。",login_email_pass_ph:"密码（注册时设置，可选）",login_wechat_tip:"在微信中打开可一键授权；电脑上打开会显示二维码，用微信扫码即可。授权后自动完成注册与登录。",login_phone_tip:"手机号登录为可选项，推荐优先使用邮箱或微信，更方便且无需手机验证。",login_err_email:"请输入正确的邮箱地址",login_locked:"尝试次数过多，请 {n} 分钟后再试",login_throttle:"发送过于频繁，请 {n} 秒后重试",login_no_cloud:"当前域名不支持云端登录，请使用本地账号或应用同源站点",nav_center:"个人中心",pf_nickname:"昵称",pf_nickname_ph:"你的昵称",pf_group_identity:"基本身份",pf_group_contact:"联系方式",pf_group_accounts:"平台账号",pf_group_region:"所在地区",pf_avatar:"头像图片地址",pf_avatar_ph:"https://example.com/avatar.png（可选）",pf_bio:"个人简介",pf_bio_ph:"简单介绍一下自己（可选）",acct_guest_title:"尚未登录",acct_guest_sub:"登录后在这里查看账号信息、登录方式、云端同步状态。",acct_btn_login:"登录 / 注册",acct_unnamed:"未设置昵称",acct_signed_in:"已登录",acct_provider:"登录方式",acct_uid:"账号 ID",acct_cloud_on:"云端同步已开启",acct_cloud_off:"云端同步未开启",avatar_edit:"点击上传",avatar_err_type:"请选择图片文件",avatar_err_size:"图片不能超过 {n}MB",avatar_ok:"头像已更新",id_allocating:"分配中…",fancy_pool_title:"靓号池",fancy_pool_desc:"以下号码不自动分配，保留给后期靓号系统：短号（1-5 位）与规律号（豹子、连号、ABAB 等）。",fancy_pool_intro:"靓号池收录不自动分配的号码。你的账号会按顺序获得 100000 起的普通号，规律号会被自动跳过。",fancy_pool_note:"后期可上线靓号系统，用这些号码做自选、兑换或会员权益。当前号码仅作展示，暂不支持选购。",region_prov_ph:"选择省份",region_city_ph:"选择城市",region_dist_ph:"选择区县",
 login_phone:'手机号',send_code:'获取验证码',login_code:'短信验证码',phone_login:'登录',login_err_phone:'请输入正确的 11 位手机号',login_err_code:'请输入验证码',login_err_otp:'请先获取验证码',toast_auth_cb:'授权回调缺少有效的登录方式',tab_pwd:'账号密码',login_pwd_email_ph:'邮箱地址',login_pwd_pass_ph:'密码（至少 6 位）',login_pwd_nick_ph:'昵称（注册必填）',login_pwd_submit:'注册 / 登录',login_pwd_tip:'本地账号体系：账号与密码只保存在本机浏览器（localStorage），不上传云端、无需验证码。密码经 Base64 编码存储（非加密），注册时需填写昵称，邮箱查重后自动登录。',login_pwd_err_email:'请输入正确的邮箱地址',login_pwd_err_pass:'密码至少 6 位',login_pwd_err_wrong:'邮箱或密码不正确',login_pwd_err_nick:'请填写昵称（注册必填）',login_pwd_ok_login:'登录成功（本地账号）',login_pwd_ok_register:'注册成功，欢迎加入（本地账号）',
 title_xiaodou:'神机·SHENJI·小豆码池',sub_xiaodou:'社区公开邀请码聚合 · 自动刷新 · 一键复制 · 本机记录',
 xd_notice:'<b>关于小豆码池：</b>数据聚合自社区公开分享的小豆邀请码（X / 微博 / 知乎 / LINUX DO），每 5 秒自动同步，非官方页面。「可能可用」仅代表原帖未被社区反馈失效，一码仅限一次、先到先得；「我试过了」标记只保存在本机浏览器，不会上传。请遵守各平台规则，切勿用于违规用途。',
@@ -27322,7 +27824,21 @@ nav_news:'AI 新闻资讯',nav_projects:'项目展示',title_news:'AI 新闻资�
 skcat_agent:'Agent 开发 / 工作流',skcat_cloud:'云服务 / 运维',skcat_fe:'前端设计',skcat_fe_ds:'前端设计 / 设计系统',skcat_be:'后端开发 / Rust',skcat_mm:'多媒体创作',skcat_sec:'安全审计',skcat_dev:'开发工程',skcat_opt:'技能优化 / Agent',skcat_eff_cloud:'效率 / 云盘',skcat_eff_collab:'效率 / 协作',skcat_mem:'效率记忆',skcat_data:'数据科研',skcat_office:'文档办公',skcat_browser:'浏览器自动化',skcat_game:'游戏开发 / 游戏特效',skcat_mkt:'营销增长',skcat_video_agent:'视频制作 / Agent',skcat_video_cam:'视频制作 / 运镜',skcat_res:'资源目录',tucat_aigc:'AIGC创意与视觉设计',tucat_biz:'AI商业战略与产品',tucat_gov:'AI安全、治理与伦理',tucat_wf:'AI工作流与自动化',tucat_agent:'Agent 开发',tucat_agent_gc:'Agent 开发 / Google Cloud',tucat_agent_mcp:'Agent 开发与 MCP',tucat_agent_pat:'Agent 开发与设计模式',tucat_emb:'具身智能与硬件AI',tucat_llm:'大模型应用与开发',tucat_ml:'机器学习基础',tucat_gpu:'深度学习 / GPU 计算',
 fmt_nb_mini:'Notebook 微课程',fmt_nb:'Notebook 课程',fmt_yt:'YouTube 视频',fmt_col:'专栏',fmt_col_pod:'专栏 / 播客',fmt_zhrepo:'中文课程 + 代码仓库',fmt_gpulab:'云 GPU Lab',fmt_lab:'交互实验室',fmt_recipe:'代码食谱',fmt_spec:'在线专项课',fmt_book:'在线书',fmt_manual:'在线手册',fmt_course:'在线课程',fmt_courselab:'在线课程 + Lab',fmt_sec:'安全指南',fmt_doc:'官方文档',fmt_fw:'官方框架',fmt_guide:'实战指南',fmt_article:'实战文章',fmt_oszh:'开源中文课程',fmt_os:'开源教程',fmt_oslib:'开源教程库',fmt_osdoc:'开源文档',fmt_oscourse:'开源课程',fmt_osproj:'开源项目',fmt_doct:'文档教程',fmt_docc:'文档课程',fmt_law:'法规解读',fmt_series:'视频系列',fmt_video:'视频课程',fmt_res:'资源指南',fmt_uni:'高校课程',mg_c_light:'一、C端轻资产变现',mg_b_service:'二、B端重服务与解决方案',mg_b_content:'二、内容与流量变现',mg_model:'三、主流商业化收费模式',mg_b_svc2:'三、B 端服务变现',mg_brand:'四、个人品牌变现',mg_advice:'四、核心破局建议',
 btn_admin_panel:'⚙ 管理系统',admin_panel_title:'管理系统',admin_panel_sub:'统一管理管理模式、自定义空投项目与数据备份',admin_mode_toggle:'管理员模式',admin_mode_desc:'开启后可在各板块添加自定义项目并管理数据；关闭后仅可浏览',btn_admin_close:'退出管理',btn_admin_go_airdrop:'去空投板块添加',admin_panel_stats:'数据概览',admin_panel_stats_desc:'各板块自定义项目数量统计',admin_panel_custom:'自定义内容管理',admin_panel_custom_desc:'快速跳转到对应板块管理自定义项目',admin_panel_airdrop:'空投自定义项目',admin_panel_airdrop_empty:'暂无自定义空投项目，到空投板块添加第一个吧',admin_panel_import:'数据备份',admin_panel_import_desc:'导出全部数据备份，或从备份文件恢复',btn_export:'导出备份',btn_import:'导入备份',toast_airdrop_updated:'空投项目已更新',toast_airdrop_bad_url:'链接格式不正确，请输入以 http:// 或 https:// 开头的完整网址',toast_airdrop_dup:'已存在名称或链接相同的空投项目',toast_airdrop_no_change:'内容没有变化',airdrop_edit:'编辑空投项目',airdrop_edit_btn:'编辑',btn_add_airdrop:'＋ 添加空投项目',a_url_hint:'必须以 http:// 或 https:// 开头，且为完整可访问的网址',a_steps_ph:'每行一个操作步骤，如：1. 打开官网',a_safety_ph:'如：不输入助记词、不转保证金、认准官方合约地址',nav_admin:'管理系统',ps_registered:'已注册项目',ps_completeness:'资料完整度',ps_cloud:'云端同步',admin_entry_sub:'管理员入口 · 需验证',title_admin:'管理系统',sub_admin:'管理模式开关 · 自定义项目与数据备份统一管理',admin_panel_offers:'自定义活动',admin_panel_resources:'自定义资源',admin_panel_skills:'自定义 Skill',admin_panel_tutorials:'自定义教程',admin_panel_projects:'自定义项目',a_status_claiming:'领取中',a_status_ended:'已结束',
-admin_builtin:'内置',admin_custom:'自定义',admin_total:'合计',admin_overview:'工作台总览',admin_overview_desc:'全部板块内置与自定义条目实时统计',admin_search:'全站检索',admin_search_desc:'跨板块搜索任意条目的名称、简介、标签与网址',admin_search_ph:'输入关键词检索全部板块…',admin_search_hint:'在上方输入关键词，可检索全部板块的条目',admin_search_none:'没有找到匹配的条目',admin_search_found:'找到',admin_locate:'定位',admin_manage:'自定义内容管理',admin_manage_desc:'管理全部板块的自定义条目，内置条目只读',admin_custom_empty:'还没有添加自定义条目。开启管理员模式后，可在各板块点击“＋ 添加”创建。',admin_health:'数据健康自检',admin_health_desc:'检查重复 ID、无效链接与关键字段缺失',admin_health_run:'开始自检',admin_health_running:'正在检查全部板块数据…',admin_health_ok:'未发现问题，数据状态良好',admin_health_found:'发现问题共',admin_health_dup:'重复 ID',admin_health_url:'无效链接',admin_health_missing:'关键字段缺失',admin_gate_title:'管理员验证',admin_gate_desc:'该区域仅限管理员访问，请输入管理密码',admin_gate_ph:'请输入管理密码',admin_gate_submit:'验证并进入',admin_gate_wrong:'密码错误，请重新输入',admin_gate_ok:'验证通过，已进入管理模式',reg_avatar:'头像',reg_avatar_tip:'选择下方内置头像，或点击左侧头像上传自定义图片（可选）',adm_title:'管理控制台',adm_nav_cap:'管理模块',adm_tab_overview:'总览',adm_tab_content:'内容管理',adm_tab_search:'全站检索',adm_tab_fancy:'靓号设置',adm_tab_health:'健康自检',adm_tab_users:'用户注册',adm_users_title:'用户注册管理',adm_users_desc:'查看本机已注册用户的昵称、邮箱与注册时间，支持搜索与删除',adm_users_count:'注册用户',adm_users_latest:'最近注册',adm_users_col_name:'昵称',adm_users_col_email:'邮箱',adm_users_col_time:'注册时间',adm_users_col_ops:'操作',adm_users_search:'搜索昵称或邮箱',adm_users_empty:'暂无注册用户',adm_users_del:'删除',adm_users_del_confirm:'确定删除该用户？删除后该账号将无法登录。',adm_users_del_done:'已删除用户',adm_users_note:'本机注册信息仅保存在当前浏览器，清除浏览器数据后将丢失；如需跨设备管理，请开通云服务。',adm_tab_backup:'数据备份',adm_console_ver:'控制台 v2',adm_state_on:'已启用',adm_state_off:'已停用',adm_state_all:'全部状态',adm_filter_all:'全部板块',adm_add:'新增条目',adm_batch_del:'批量删除',adm_col_name:'名称',adm_col_section:'板块',adm_col_state:'状态',adm_col_link:'链接',adm_col_ops:'操作',adm_no_items:'没有匹配的条目',adm_edit:'编辑',adm_enable:'启用',adm_disable:'停用',adm_save:'保存',adm_saved:'修改已保存',adm_toggled:'状态已切换',adm_select_first:'请先勾选要删除的条目',adm_confirm_batch:'确定删除选中的 {n} 条自定义内容？此操作不可撤销。',adm_content_desc:'筛选、编辑、启停、批量删除全部自定义条目',adm_backup_hint:'备份包含个人资料、注册记录与全部自定义内容；导入会覆盖当前数据，请先导出留存。',admin_state_on:'管理模式已开启',admin_state_off:'管理模式已关闭',admin_state_desc_on:'可编辑与删除自定义条目',admin_state_desc_off:'只读模式 · 开启右上角开关以管理',admin_fancy_title:'靓号系统设置',admin_fancy_desc:'设置靓号池的号码、说明与备注，保存后立即在前台生效（仅存本机浏览器）',admin_fancy_numbers:'号码列表（每行一个，也可用逗号分隔）',admin_fancy_intro:'靓号池说明',admin_fancy_note:'备注提示',admin_fancy_save:'保存靓号设置',admin_fancy_saved:'靓号设置已保存',admin_fancy_empty:'请先填写至少一个号码',admin_fancy_ph:'例如：100000',admin_fancy_preview:'当前预览',reg_age:'年龄',reg_age_ph:'请输入年龄',reg_qq:'QQ 号',reg_qq_ph:'你的 QQ 号',reg_wechat:'微信号',reg_wechat_ph:'你的微信号'
+admin_builtin:'内置',admin_custom:'自定义',admin_total:'合计',admin_overview:'工作台总览',admin_overview_desc:'全部板块内置与自定义条目实时统计',admin_search:'全站检索',admin_search_desc:'跨板块搜索任意条目的名称、简介、标签与网址',admin_search_ph:'输入关键词检索全部板块…',admin_search_hint:'在上方输入关键词，可检索全部板块的条目',admin_search_none:'没有找到匹配的条目',admin_search_found:'找到',admin_locate:'定位',admin_manage:'自定义内容管理',admin_manage_desc:'管理全部板块的自定义条目，内置条目只读',admin_custom_empty:'还没有添加自定义条目。开启管理员模式后，可在各板块点击“＋ 添加”创建。',admin_health:'数据健康自检',admin_health_desc:'检查重复 ID、无效链接与关键字段缺失',admin_health_run:'开始自检',admin_health_running:'正在检查全部板块数据…',admin_health_ok:'未发现问题，数据状态良好',admin_health_found:'发现问题共',admin_health_dup:'重复 ID',admin_health_url:'无效链接',admin_health_missing:'关键字段缺失',admin_gate_title:'管理员验证',admin_gate_desc:'该区域仅限管理员访问，请输入管理密码',admin_gate_ph:'请输入管理密码',admin_gate_submit:'验证并进入',admin_gate_wrong:'密码错误，请重新输入',admin_gate_ok:'验证通过，已进入管理模式',reg_avatar:'头像',reg_avatar_tip:'选择下方内置头像，或点击左侧头像上传自定义图片（可选）',adm_title:'管理控制台',adm_nav_cap:'管理模块',adm_tab_overview:'总览',adm_tab_content:'内容管理',adm_tab_search:'全站检索',adm_tab_fancy:'靓号设置',adm_tab_health:'健康自检',adm_tab_users:'用户注册',adm_users_title:'用户注册管理',adm_users_desc:'查看本机已注册用户的昵称、邮箱与注册时间，支持搜索与删除',adm_users_count:'注册用户',adm_users_latest:'最近注册',adm_users_col_name:'昵称',adm_users_col_email:'邮箱',adm_users_col_time:'注册时间',adm_users_col_ops:'操作',adm_users_search:'搜索昵称或邮箱',adm_users_empty:'暂无注册用户',adm_users_del:'删除',adm_users_del_confirm:'确定删除该用户？删除后该账号将无法登录。',adm_users_del_done:'已删除用户',adm_users_note:'本机注册信息仅保存在当前浏览器，清除浏览器数据后将丢失；如需跨设备管理，请开通云服务。',adm_tab_backup:'数据备份',adm_console_ver:'控制台 v2',adm_state_on:'已启用',adm_state_off:'已停用',adm_state_all:'全部状态',adm_filter_all:'全部板块',adm_add:'新增条目',adm_batch_del:'批量删除',adm_col_name:'名称',adm_col_section:'板块',adm_col_state:'状态',adm_col_link:'链接',adm_col_ops:'操作',adm_no_items:'没有匹配的条目',adm_edit:'编辑',adm_enable:'启用',adm_disable:'停用',adm_save:'保存',adm_saved:'修改已保存',adm_toggled:'状态已切换',adm_select_first:'请先勾选要删除的条目',adm_confirm_batch:'确定删除选中的 {n} 条自定义内容？此操作不可撤销。',adm_content_desc:'筛选、编辑、启停、批量删除全部自定义条目',adm_backup_hint:'备份包含个人资料、注册记录与全部自定义内容；导入会覆盖当前数据，请先导出留存。',admin_state_on:'管理模式已开启',admin_state_off:'管理模式已关闭',admin_state_desc_on:'可编辑与删除自定义条目',admin_state_desc_off:'只读模式 · 开启右上角开关以管理',admin_fancy_title:'靓号系统设置',admin_fancy_desc:'设置靓号池的号码、说明与备注，保存后立即在前台生效（仅存本机浏览器）',admin_fancy_numbers:'号码列表（每行一个，也可用逗号分隔）',admin_fancy_intro:'靓号池说明',admin_fancy_note:'备注提示',admin_fancy_save:'保存靓号设置',admin_fancy_saved:'靓号设置已保存',admin_fancy_empty:'请先填写至少一个号码',admin_fancy_ph:'例如：100000',admin_fancy_preview:'当前预览',reg_age:'年龄',reg_age_ph:'请输入年龄',reg_qq:'QQ 号',reg_qq_ph:'你的 QQ 号',reg_wechat:'你的微信号',reg_wechat_ph:'你的微信号',
+ret_nav_fav:'我的清单',ret_title_fav:'我的清单',ret_sub_fav:'把感兴趣的资源攒起来，按状态管理领取进度',
+ret_notice_fav:'收藏后可在「我的清单」集中管理领取状态（待领 / 在用 / 已领）。数据保存在本机浏览器，登录后自动同步至云端，换设备也能继续。',
+ret_banner_new:'自你上次来访，<b>{n}</b> 条资源已更新',
+ret_banner_first:'今日已更新 <b>{n}</b> 条资源',
+ret_banner_ending:'<b>{n}</b> 条资源将在 7 天内截止',
+ret_btn_updated:'查看更新',ret_btn_ending:'去处理',
+ret_preset_label:'快捷场景',ret_preset_all:'全部',ret_preset_fast:'3 分钟起步',ret_preset_nocard:'免信用卡',ret_preset_cn:'国内直连',ret_preset_daily:'每日可刷',ret_preset_new:'近期更新',
+ret_fav_add:'收藏',ret_fav_del:'取消收藏',ret_fav_todo:'待领',ret_fav_using:'在用',ret_fav_done:'已领',ret_fav_empty:'清单还是空的，点卡片上的 ☆ 收藏感兴趣的资源',ret_fav_clear:'清空清单',ret_fav_clear_confirm:'确定清空我的清单？',
+ret_share_item:'分享本条',ret_share_view:'复制当前页链接',
+ret_toast_fav:'已加入我的清单',ret_toast_unfav:'已移出清单',ret_toast_link:'链接已复制',
+ret_sub_nav:'订阅每日更新',ret_sub_btn:'订阅更新',ret_sub_title:'订阅神机每日更新',
+ret_sub_desc:'每日 00:00 自动补新，RSS / 日历提醒不错过新增额度与即将截止的资源',
+ret_sub_rss:'复制 RSS 地址',ret_sub_ics:'下载日历提醒',ret_sub_ics_link:'复制日历订阅链接',
+ret_sub_hint:'RSS 阅读器可看每日新增条目；将日历订阅链接加入手机或电脑日历，每天 09:00 收到提醒。'
 
 },
 en:{
@@ -27461,7 +27977,21 @@ nav_news:'AI News',nav_projects:'Projects',title_news:'AI News',sub_news:'Daily 
 skcat_agent:'Agent Dev / Workflow',skcat_cloud:'Cloud Services / Ops',skcat_fe:'Frontend Design',skcat_fe_ds:'Frontend Design / Design System',skcat_be:'Backend Dev / Rust',skcat_mm:'Multimedia Creation',skcat_sec:'Security Audit',skcat_dev:'Dev Engineering',skcat_opt:'Skill Optimization / Agent',skcat_eff_cloud:'Efficiency / Cloud Drive',skcat_eff_collab:'Efficiency / Collaboration',skcat_mem:'Efficiency Memory',skcat_data:'Data Research',skcat_office:'Documents & Office',skcat_browser:'Browser Automation',skcat_game:'Game Dev / Effects',skcat_mkt:'Marketing Growth',skcat_video_agent:'Video Production / Agent',skcat_video_cam:'Video Production / Camera Work',skcat_res:'Resource Catalog',tucat_aigc:'AIGC Creative & Visual Design',tucat_biz:'AI Business Strategy & Product',tucat_gov:'AI Safety, Governance & Ethics',tucat_wf:'AI Workflow & Automation',tucat_agent:'Agent Development',tucat_agent_gc:'Agent Development / Google Cloud',tucat_agent_mcp:'Agent Development & MCP',tucat_agent_pat:'Agent Development & Design Patterns',tucat_emb:'Embodied AI & Hardware AI',tucat_llm:'LLM Application & Development',tucat_ml:'Machine Learning Basics',tucat_gpu:'Deep Learning / GPU Computing',
 fmt_nb_mini:'Notebook Mini-course',fmt_nb:'Notebook Course',fmt_yt:'YouTube Video',fmt_col:'Column',fmt_col_pod:'Column / Podcast',fmt_zhrepo:'Chinese Course + Repo',fmt_gpulab:'Cloud GPU Lab',fmt_lab:'Interactive Lab',fmt_recipe:'Code Recipes',fmt_spec:'Online Special Course',fmt_book:'Online Book',fmt_manual:'Online Manual',fmt_course:'Online Course',fmt_courselab:'Online Course + Lab',fmt_sec:'Security Guide',fmt_doc:'Official Docs',fmt_fw:'Official Framework',fmt_guide:'Practical Guide',fmt_article:'Practical Articles',fmt_oszh:'Open-source Chinese Course',fmt_os:'Open-source Tutorial',fmt_oslib:'Open-source Tutorial Library',fmt_osdoc:'Open-source Docs',fmt_oscourse:'Open-source Course',fmt_osproj:'Open-source Project',fmt_doct:'Doc Tutorial',fmt_docc:'Doc Course',fmt_law:'Regulation Explained',fmt_series:'Video Series',fmt_video:'Video Course',fmt_res:'Resource Guide',fmt_uni:'University Course',mg_c_light:'1. C-side Light-asset Monetization',mg_b_service:'2. B-side Heavy Services & Solutions',mg_b_content:'2. Content & Traffic Monetization',mg_model:'3. Mainstream Commercial Models',mg_b_svc2:'3. B-side Service Monetization',mg_brand:'4. Personal Brand Monetization',mg_advice:'4. Core Breakthrough Advice',
 admin_builtin:'Built-in',admin_custom:'Custom',admin_total:'Total',admin_overview:'Workbench Overview',admin_overview_desc:'Live counts of built-in and custom entries across all sections',admin_search:'Global Search',admin_search_desc:'Search names, summaries, tags and URLs across all sections',admin_search_ph:'Type a keyword to search all sections…',admin_search_hint:'Enter a keyword above to search entries across all sections',admin_search_none:'No matching entries found',admin_search_found:'Found',admin_locate:'Locate',admin_manage:'Custom Content Manager',admin_manage_desc:'Manage custom entries in every section; built-in entries are read-only',admin_custom_empty:'No custom entries yet. Turn on admin mode and use the + Add button in each section.',admin_health:'Data Health Check',admin_health_desc:'Scan for duplicate IDs, invalid URLs and missing key fields',admin_health_run:'Run Check',admin_health_running:'Checking all sections…',admin_health_ok:'No issues found. Data looks healthy.',admin_health_found:'Issues found:',admin_health_dup:'Duplicate ID',admin_health_url:'Invalid URL',admin_health_missing:'Missing key field',admin_gate_title:'Administrator Verification',admin_gate_desc:'This area is restricted to administrators. Please enter the admin password.',admin_gate_ph:'Enter admin password',admin_gate_submit:'Verify & Enter',admin_gate_wrong:'Incorrect password, please try again',admin_gate_ok:'Verified. Admin mode enabled.',
-nav_admin:'Management',ps_registered:'Registered',ps_completeness:'Profile Completeness',ps_cloud:'Cloud Sync',admin_entry_sub:'Admin access · verification required',reg_avatar:'Avatar',reg_avatar_tip:'Pick a built-in avatar below, or click the avatar on the left to upload your own (optional)',adm_title:'Admin console',adm_nav_cap:'Modules',adm_tab_overview:'Overview',adm_tab_content:'Content',adm_tab_search:'Search',adm_tab_fancy:'Fancy numbers',adm_tab_health:'Health check',adm_tab_users:'User sign-ups',adm_users_title:'User sign-ups',adm_users_desc:'View nicknames, emails and sign-up times of registered users on this device, with search and delete',adm_users_count:'Registered',adm_users_latest:'Latest sign-up',adm_users_col_name:'Nickname',adm_users_col_email:'Email',adm_users_col_time:'Sign-up time',adm_users_col_ops:'Actions',adm_users_search:'Search nickname or email',adm_users_empty:'No registered users yet',adm_users_del:'Delete',adm_users_del_confirm:'Delete this user? The account will no longer be able to sign in.',adm_users_del_done:'User deleted',adm_users_note:'Sign-up data is stored only in this browser; clearing browser data will remove it. Enable cloud service for cross-device management.',adm_tab_backup:'Backup',adm_console_ver:'Console v2',adm_state_on:'Enabled',adm_state_off:'Disabled',adm_state_all:'All states',adm_filter_all:'All sections',adm_add:'Add item',adm_batch_del:'Batch delete',adm_col_name:'Name',adm_col_section:'Section',adm_col_state:'Status',adm_col_link:'Link',adm_col_ops:'Actions',adm_no_items:'No matching items',adm_edit:'Edit',adm_enable:'Enable',adm_disable:'Disable',adm_save:'Save',adm_saved:'Changes saved',adm_toggled:'Status updated',adm_select_first:'Select items to delete first',adm_confirm_batch:'Delete {n} selected custom items? This cannot be undone.',adm_content_desc:'Filter, edit, enable or disable, and batch-delete custom items',adm_backup_hint:'Backup includes your profile, registration records and all custom items. Import overwrites current data - export first.',admin_state_on:'Admin mode on',admin_state_off:'Admin mode off',admin_state_desc_on:'You can edit and delete custom items',admin_state_desc_off:'Read only - turn on the switch to manage',admin_fancy_title:'Fancy Number Settings',admin_fancy_desc:'Configure numbers, description and note for the fancy pool. Changes take effect immediately (stored in this browser only).',admin_fancy_numbers:'Number list (one per line, commas also work)',admin_fancy_intro:'Pool description',admin_fancy_note:'Note',admin_fancy_save:'Save fancy settings',admin_fancy_saved:'Fancy settings saved',admin_fancy_empty:'Enter at least one number first',admin_fancy_ph:'e.g. 100000',admin_fancy_preview:'Current preview',reg_age:'Age',reg_age_ph:'Your age',reg_qq:'QQ Number',reg_qq_ph:'Your QQ number',reg_wechat:'WeChat ID',reg_wechat_ph:'Your WeChat ID'
+nav_admin:'Management',ps_registered:'Registered',ps_completeness:'Profile Completeness',ps_cloud:'Cloud Sync',admin_entry_sub:'Admin access · verification required',reg_avatar:'Avatar',reg_avatar_tip:'Pick a built-in avatar below, or click the avatar on the left to upload your own (optional)',adm_title:'Admin console',adm_nav_cap:'Modules',adm_tab_overview:'Overview',adm_tab_content:'Content',adm_tab_search:'Search',adm_tab_fancy:'Fancy numbers',adm_tab_health:'Health check',adm_tab_users:'User sign-ups',adm_users_title:'User sign-ups',adm_users_desc:'View nicknames, emails and sign-up times of registered users on this device, with search and delete',adm_users_count:'Registered',adm_users_latest:'Latest sign-up',adm_users_col_name:'Nickname',adm_users_col_email:'Email',adm_users_col_time:'Sign-up time',adm_users_col_ops:'Actions',adm_users_search:'Search nickname or email',adm_users_empty:'No registered users yet',adm_users_del:'Delete',adm_users_del_confirm:'Delete this user? The account will no longer be able to sign in.',adm_users_del_done:'User deleted',adm_users_note:'Sign-up data is stored only in this browser; clearing browser data will remove it. Enable cloud service for cross-device management.',adm_tab_backup:'Backup',adm_console_ver:'Console v2',adm_state_on:'Enabled',adm_state_off:'Disabled',adm_state_all:'All states',adm_filter_all:'All sections',adm_add:'Add item',adm_batch_del:'Batch delete',adm_col_name:'Name',adm_col_section:'Section',adm_col_state:'Status',adm_col_link:'Link',adm_col_ops:'Actions',adm_no_items:'No matching items',adm_edit:'Edit',adm_enable:'Enable',adm_disable:'Disable',adm_save:'Save',adm_saved:'Changes saved',adm_toggled:'Status updated',adm_select_first:'Select items to delete first',adm_confirm_batch:'Delete {n} selected custom items? This cannot be undone.',adm_content_desc:'Filter, edit, enable or disable, and batch-delete custom items',adm_backup_hint:'Backup includes your profile, registration records and all custom items. Import overwrites current data - export first.',admin_state_on:'Admin mode on',admin_state_off:'Admin mode off',admin_state_desc_on:'You can edit and delete custom items',admin_state_desc_off:'Read only - turn on the switch to manage',admin_fancy_title:'Fancy Number Settings',admin_fancy_desc:'Configure numbers, description and note for the fancy pool. Changes take effect immediately (stored in this browser only).',admin_fancy_numbers:'Number list (one per line, commas also work)',admin_fancy_intro:'Pool description',admin_fancy_note:'Note',admin_fancy_save:'Save fancy settings',admin_fancy_saved:'Fancy settings saved',admin_fancy_empty:'Enter at least one number first',admin_fancy_ph:'e.g. 100000',admin_fancy_preview:'Current preview',reg_age:'Age',reg_age_ph:'Your age',reg_qq:'QQ Number',reg_qq_ph:'Your QQ number',admin_gate_ok:'Verified. Administrator mode active.',
+ret_nav_fav:'My List',ret_title_fav:'My List',ret_sub_fav:'Save resources and track your claim progress',
+ret_notice_fav:'Saved items appear here with status tracking (To claim / In use / Claimed). Stored locally and synced to the cloud after sign-in.',
+ret_banner_new:'<b>{n}</b> resources updated since your last visit',
+ret_banner_first:'<b>{n}</b> resources updated today',
+ret_banner_ending:'<b>{n}</b> resources expire within 7 days',
+ret_btn_updated:'View updates',ret_btn_ending:'Take action',
+ret_preset_label:'Quick filters',ret_preset_all:'All',ret_preset_fast:'3-min start',ret_preset_nocard:'No credit card',ret_preset_cn:'Direct CN access',ret_preset_daily:'Daily reset',ret_preset_new:'Recently updated',
+ret_fav_add:'Save',ret_fav_del:'Remove',ret_fav_todo:'To claim',ret_fav_using:'In use',ret_fav_done:'Claimed',ret_fav_empty:'Your list is empty. Click ☆ on any card to save it.',ret_fav_clear:'Clear list',ret_fav_clear_confirm:'Clear your entire list?',
+ret_share_item:'Share item',ret_share_view:'Copy current page link',
+ret_toast_fav:'Saved to My List',ret_toast_unfav:'Removed from My List',ret_toast_link:'Link copied',
+ret_sub_nav:'Subscribe to Updates',ret_sub_btn:'Subscribe',ret_sub_title:'Subscribe to Daily Updates',
+ret_sub_desc:'Fresh resources added daily at 00:00. Use RSS or calendar reminders to never miss new quotas.',
+ret_sub_rss:'Copy RSS URL',ret_sub_ics:'Download Reminder',ret_sub_ics_link:'Copy Calendar URL',
+ret_sub_hint:'Read daily additions in any RSS reader, or add the calendar subscription URL for a 09:00 daily reminder.'
 
 },
 th:{
@@ -28225,12 +28755,20 @@ var KIND_MAP={
   tw_custom_res_v1:'custom_resources',
   tw_custom_sk_v1:'custom_skills',
   tw_custom_tu_v1:'custom_tutorials',
-  tw_projects_v1:'custom_projects'
+  tw_projects_v1:'custom_projects',
+  tw_favs_v1:'favorites'
 };
 var KIND_TO_KEY={};
 Object.keys(KIND_MAP).forEach(function(k){KIND_TO_KEY[KIND_MAP[k]]=k;});
 
+/* 云服务按应用保留域名做严格 Origin 校验；独立域名下直接走本地账号，不发注定失败的请求 */
+function cloudOriginOK(){
+  var o=(location.origin||'').toLowerCase();
+  return o==='https://shenji-resource-workbench-09920.app.workbuddy.host'||
+         /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/.test(o);
+}
 function ensureCloud(){
+  if(!cloudOriginOK())return Promise.resolve(null);
   if(cloudReady)return Promise.resolve(cloud);
   if(sdkLoading)return sdkLoading;
   sdkLoading=new Promise(function(resolve){
@@ -28428,7 +28966,7 @@ function submitEmailLogin(email,code,pass){
     var accounts=getLocalAccounts();
     var exist=null;
     for(var i=0;i<accounts.length;i++){if(accounts[i].email===email){exist=accounts[i];break;}}
-    if(exist&&exist.pass!==encodePass(pass)){err.textContent=t('login_pwd_err_wrong');return;}
+    if(exist&&!checkPass(pass, exist.pass)){err.textContent=t('login_pwd_err_wrong');return;}
   }
   ensureCloud().then(function(c){
     if(!c){err.textContent=t('login_no_cloud');return;}
@@ -28515,8 +29053,67 @@ function localStoreDel(k){
     /* localStorage 不可用：仅账号内存降级有意义，用户键无需内存态 */
   }
 }
-function encodePass(p){
-  try{return btoa(unescape(encodeURIComponent(p)));}catch(e){return p;}
+/* 同步 SHA-256（纯 JS，无外部依赖；用于本地密码派生与会话令牌，非服务端鉴权） */
+function sha256Hex(ascii){
+  var K=[1116352408,1899447441,3049323471,3921009573,961987163,1508970993,2453635748,2870763221,
+    3624381080,310598401,607225278,1426881987,1925078388,2162078206,2614888103,3248222580,
+    3835390401,4022224774,264347078,604807628,770255983,1249150122,1555081692,1996064986,
+    2554220882,2821834349,2952996808,3210313671,3336571891,3584528711,113926993,338241895,
+    666307205,773529912,1294757372,1396182291,1695183700,1986661051,2177026350,2456956037,
+    2730485921,2820302411,3259730800,3345764771,3516065817,3600352804,4094571909,275423344,
+    430227734,506948616,659060556,883997877,958139571,1322822218,1537002063,1747873779,
+    1955562222,2024104815,2227730452,2361852424,2428436474,2756734187,3204031479,3329325298];
+  var H=[1779033703,3144134277,1013904242,2773480762,1359893119,2600822924,528734635,1541459225];
+  function rotr(x,n){return (x>>>n)|(x<<(32-n));}
+  var bytes=[];
+  for(var i=0;i<ascii.length;i++){
+    var c=ascii.charCodeAt(i);
+    if(c<128)bytes.push(c);
+    else if(c<2048){bytes.push(192|(c>>6),128|(c&63));}
+    else if(c<55296||c>=57344){bytes.push(224|(c>>12),128|((c>>6)&63),128|(c&63));}
+    else {i++;var cp=0x10000+(((c&1023)<<10)|(ascii.charCodeAt(i)&1023));
+      bytes.push(240|(cp>>18),128|((cp>>12)&63),128|((cp>>6)&63),128|(cp&63));}
+  }
+  var bitLen=bytes.length*8;
+  bytes.push(128);
+  while(bytes.length%64!==56)bytes.push(0);
+  var hi=Math.floor(bitLen/0x100000000),lo=bitLen>>>0;
+  bytes.push((hi>>>24)&255,(hi>>>16)&255,(hi>>>8)&255,hi&255,(lo>>>24)&255,(lo>>>16)&255,(lo>>>8)&255,lo&255);
+  var W=new Array(64);
+  for(var off=0;off<bytes.length;off+=64){
+    for(var t=0;t<16;t++)W[t]=(bytes[off+4*t]<<24)|(bytes[off+4*t+1]<<16)|(bytes[off+4*t+2]<<8)|bytes[off+4*t+3];
+    for(var t=16;t<64;t++){
+      var s0=rotr(W[t-15],7)^rotr(W[t-15],18)^(W[t-15]>>>3);
+      var s1=rotr(W[t-2],17)^rotr(W[t-2],19)^(W[t-2]>>>10);
+      W[t]=(W[t-16]+s0+W[t-7]+s1)>>>0;
+    }
+    var a=H[0],b=H[1],c=H[2],d=H[3],e=H[4],f=H[5],g=H[6],h=H[7];
+    for(var t=0;t<64;t++){
+      var S1=rotr(e,6)^rotr(e,11)^rotr(e,25);
+      var ch=(e&f)^((~e)&g);
+      var t1=(h+S1+ch+K[t]+W[t])>>>0;
+      var S0=rotr(a,2)^rotr(a,13)^rotr(a,22);
+      var maj=(a&b)^(a&c)^(b&c);
+      var t2=(S0+maj)>>>0;
+      h=g;g=f;f=e;e=(d+t1)>>>0;d=c;c=b;b=a;a=(t1+t2)>>>0;
+    }
+    H[0]=(H[0]+a)>>>0;H[1]=(H[1]+b)>>>0;H[2]=(H[2]+c)>>>0;H[3]=(H[3]+d)>>>0;
+    H[4]=(H[4]+e)>>>0;H[5]=(H[5]+f)>>>0;H[6]=(H[6]+g)>>>0;H[7]=(H[7]+h)>>>0;
+  }
+  var out='';
+  for(var i=0;i<8;i++)out+=('00000000'+H[i].toString(16)).slice(-8);
+  return out;
+}
+var LOCAL_PASS_SALT='shenji-local-v2-2026';
+
+function encodePass(p){return 'sha256$'+sha256Hex(LOCAL_PASS_SALT+'|'+String(p));}
+function checkPass(p,stored){
+  if(!stored)return false;
+  if(String(stored).indexOf('sha256$')===0)return stored===encodePass(p);
+  /* 兼容旧版 Base64 记录：校验通过后自动迁移为加盐哈希 */
+  var old;try{old=btoa(unescape(encodeURIComponent(String(p))));}catch(e){old=String(p);}
+  if(stored===old)return true;
+  return false;
 }
 function getLocalAccounts(){
   var s=localStoreGet(LOCAL_ACCOUNTS_KEY);
@@ -28545,7 +29142,7 @@ function submitPwdAuth(email,pass){
   for(var i=0;i<accounts.length;i++){if(accounts[i].email===email){exist=accounts[i];break;}}
   if(exist){
     /* 登录：校验密码 */
-    if(exist.pass!==encodePass(pass)){if(err)err.textContent=t('login_pwd_err_wrong');return;}
+    if(!checkPass(pass, exist.pass)){if(err)err.textContent=t('login_pwd_err_wrong');return;}
     var u={name:exist.name||'',email:exist.email,platform:'本地账号'};
     saveLocalUser(u);
     onLocalLoginSuccess(u,t('login_pwd_ok_login'));
@@ -28644,6 +29241,17 @@ function openLoginModal(){
     var ee2=document.getElementById('login-email-err');
     if(ee2)ee2.textContent=t('login_locked').replace('{n}',guardRemain());
   }
+  var _co=document.getElementById('cloud-origin-note');
+  if(!_co){
+    _co=document.createElement('div');_co.id='cloud-origin-note';_co.className='lm-err';
+    _co.style.cssText='color:var(--muted);font-size:12px;line-height:1.6;margin:6px 0';
+    var _le=document.getElementById('login-error');
+    if(_le&&_le.parentNode)_le.parentNode.insertBefore(_co,_le);
+  }
+  if(_co){
+    _co.style.display=cloudOriginOK()?'none':'block';
+    if(!cloudOriginOK())_co.innerHTML='当前为独立域名，云端登录与多端同步请使用 <a href="https://shenji-resource-workbench-09920.app.workbuddy.host/?sharecode=D3KACNHCUW" target="_blank" rel="noopener" style="color:var(--accent);text-decoration:underline">应用同源同步版</a>；本地账号、我的清单与订阅功能不受影响。';
+  }
   m.classList.add('show');
 }
 function closeLoginModal(){
@@ -28651,10 +29259,11 @@ function closeLoginModal(){
   if(m)m.classList.remove('show');
 }
 var ADMIN_KEY='tw_admin_mode_v1';
-var ADMIN_PASS_HASH=3198762709;          /* 管理密码校验值（哈希，非明文） */
+var ADMIN_PASS_HASH=3198762709;          /* 管理密码校验值（兼容原密码，纯静态前端门禁仅防误触） */
 var ADMIN_UNLOCK_KEY='tw_admin_unlock_v1'; /* 会话级：关闭标签页后需重新验证 */
+var ADMIN_TOKEN_PREFIX='shenji-adm-'+ADMIN_PASS_HASH+'-';
 function adminPassHash(str){var h=5381;for(var i=0;i<str.length;i++)h=(((h*33)>>>0)+str.charCodeAt(i))>>>0;return h>>>0;}
-function adminUnlocked(){try{return sessionStorage.getItem(ADMIN_UNLOCK_KEY)==='1';}catch(e){return false;}}
+function adminUnlocked(){try{var v=sessionStorage.getItem(ADMIN_UNLOCK_KEY)||'';return v.indexOf(ADMIN_TOKEN_PREFIX)===0;}catch(e){return false;}}
 var GATED_VIEWS=['records','patrol','log','admin']; /* 访客不可见、需密码解锁的板块 */
 function openAdminGate(after){
   if(adminUnlocked()){if(after)after();return;}
@@ -28680,7 +29289,7 @@ function submitAdminGate(){
     if(inp){inp.value='';inp.focus();}
     return;
   }
-  try{sessionStorage.setItem(ADMIN_UNLOCK_KEY,'1');}catch(e){}
+  try{sessionStorage.setItem(ADMIN_UNLOCK_KEY,ADMIN_TOKEN_PREFIX+sha256Hex(ADMIN_TOKEN_PREFIX+String(Date.now())));}catch(e){}
   applyAdminVisibility();
   closeModal();toast(t('admin_gate_ok'));
   if(adminGateAfter){var cb=adminGateAfter;adminGateAfter=null;cb();}
@@ -29047,12 +29656,9 @@ var MC_GRADS=[
 ];
 function mcHash(s){var h=0;s=String(s||'');for(var i=0;i<s.length;i++){h=(h*31+s.charCodeAt(i))|0;}return Math.abs(h);}
 function isVideoFormat(f){return /视频|Video|YouTube|影片|動画|영상/i.test(String(f||''));}
-/* 线上部署要求静态资源请求携带 sharecode，否则 403；本地 file:// 直接读相对路径 */
-function assetUrl(path){
-  var m=location.search.match(/[?&]sharecode=([^&]+)/);
-  return path+(m?('?sharecode='+encodeURIComponent(m[1])):'');
-}
-/* 内置头像为本地静态资源，线上需带 sharecode；自定义头像为 data URL 原样返回 */
+/* 分享码保护已关闭，静态资源直接按相对路径访问 */
+function assetUrl(path){return path;}
+/* 内置头像为本地静态资源；自定义头像为 data URL 原样返回 */
 function avatarSrc(v){
   if(!v)return '';
   return /^assets\/avatars\//.test(v)?assetUrl(v):v;
@@ -29115,17 +29721,11 @@ function fallbackCopy(s){var ta=document.createElement('textarea');ta.value=s;ta
 /* ---------- 小豆码池 ---------- */
 var XD_DATA_URL='https://good1uck.github.io/xiaodou-codes/codes.json';
 var XD_SNAPSHOT_URL='xiaodou-codes.json';
-function xdSnapshotUrl(){
-  /* 线上部署要求资源请求携带 sharecode，否则 403；本地 file:// 下无此参数则直接读相对路径 */
-  var m=location.search.match(/[?&]sharecode=([^&]+)/);
-  return XD_SNAPSHOT_URL+(m?('?sharecode='+encodeURIComponent(m[1])+'&t='):'?t=')+Date.now();
-}
-/* 分享弹窗二维码图片地址：线上须带 sharecode，本地直接读相对路径 */
-var SHARE_URL='https://shenji-resource-workbench.app.workbuddy.host/?sharecode=LWIAFQPA2A';
-function shareQrUrl(){
-  var m=location.search.match(/[?&]sharecode=([^&]+)/);
-  return 'assets/qr-share.png'+(m?('?sharecode='+encodeURIComponent(m[1])):'');
-}
+/* 分享码保护已关闭，快照按相对路径直接读取 */
+function xdSnapshotUrl(){return XD_SNAPSHOT_URL+'?t='+Date.now();}
+/* 分享弹窗指向正式域名，二维码本地直读 */
+var SHARE_URL='https://shenji134.cc.cd/';
+function shareQrUrl(){return 'assets/qr-share.png';}
 var XD_REFRESH_SEC=5;
 var XD_SOURCE='https://xiaodou-code-pool-e54blnpc9ma.qoder.website/';
 var xdState={items:[],lastUpdated:'',countdown:XD_REFRESH_SEC,loading:false,tried:load('tw_xd_tried',[]),timer:null,inited:false,snapshotLoaded:false,snapshotTried:false};
@@ -29268,11 +29868,11 @@ function renderXiaodou(){
 
 /* ---------- 视图 ---------- */
 var currentView='offers';
-var TITLES={offers:['title_offers','sub_offers'],xiaodou:['title_xiaodou','sub_xiaodou'],resources:['title_resources','sub_resources'],github:['title_github','sub_github'],skills:['title_skills','sub_skills'],tutorials:['title_tutorials','sub_tutorials'],monetization:['title_monetization','sub_monetization'],news:['title_news','sub_news'],projects:['title_projects','sub_projects'],airdrop:['title_airdrop','sub_airdrop'],profile:['title_profile','sub_profile'],records:['title_records','sub_records'],patrol:['title_patrol','sub_patrol'],log:['title_log','sub_log'],admin:['title_admin','sub_admin']};
+var TITLES={offers:['title_offers','sub_offers'],xiaodou:['title_xiaodou','sub_xiaodou'],resources:['title_resources','sub_resources'],github:['title_github','sub_github'],skills:['title_skills','sub_skills'],tutorials:['title_tutorials','sub_tutorials'],monetization:['title_monetization','sub_monetization'],news:['title_news','sub_news'],projects:['title_projects','sub_projects'],airdrop:['title_airdrop','sub_airdrop'],profile:['title_profile','sub_profile'],favorites:['ret_title_fav','ret_sub_fav'],records:['title_records','sub_records'],patrol:['title_patrol','sub_patrol'],log:['title_log','sub_log'],admin:['title_admin','sub_admin']};
 function setView(v){
   if(GATED_VIEWS.indexOf(v)>=0&&!adminUnlocked()){openAdminGate(function(){setView(v);});return;}
   currentView=v;
-  ['offers','xiaodou','resources','github','skills','tutorials','monetization','news','projects','airdrop','profile','records','patrol','log','admin'].forEach(function(x){document.getElementById('view-'+x).style.display=x===v?'':'none';});
+  ['offers','xiaodou','resources','github','skills','tutorials','monetization','news','projects','airdrop','profile','favorites','records','patrol','log','admin'].forEach(function(x){document.getElementById('view-'+x).style.display=x===v?'':'none';});
   applyAdminVisibility();
   Array.prototype.forEach.call(document.querySelectorAll('#nav button'),function(b){b.classList.toggle('active',b.dataset.view===v);});
   document.getElementById('view-title').textContent=t(TITLES[v][0]);
@@ -29403,7 +30003,9 @@ function sortList(list,sort){
   });
   return list;
 }
-function cardHtml(o,recs){
+function cardHtml(o,recs,board){
+  board=board||'offers';
+  var fk=favKeyOf(o,board==='resources'?'res':'offer');
   var r=recs[o.id]||{}, done=r.status==='registered', expired=isExpired(o);
   var cls='card'+(expired?' expired':(done?' registered':(o.statusTag==='ending'?' ending':'')));
   var chips='<span class="chip '+(o.source==='原文'?'src-orig':'')+'">'+esc(trVal(o.source))+'</span>'+
@@ -29413,7 +30015,7 @@ function cardHtml(o,recs){
   var delAct=o.customRes?'del-custom-res':(o.custom?'del-custom':'');
   var _ck=o.customRes?'resource':'offer';var _ph=ghImageName(o.url)||themeImageFor(_ck,o);
   var cover=mediaCover(_ck,o.id||o.provider,{badge:o.provider,corner:trVal(o.cadence),photo:o.image||_ph});
-  return '<article class="'+cls+'">'+cover+
+  return '<article class="'+cls+'" data-card-id="'+esc(o.id)+'">'+cover+
     '<div class="card-top"><span class="provider">'+esc(o.provider)+'</span>'+chips+'</div>'+
     '<div class="card-title">'+esc(o.title)+'</div>'+
     '<div class="quota">'+esc(o.quota)+'</div>'+
@@ -29426,6 +30028,8 @@ function cardHtml(o,recs){
       '<button class="btn sm" data-act="record" data-id="'+esc(o.id)+'">'+(done?esc(t('view_record')):esc(t('fill_record')))+'</button>'+
       (expired?'':'<button class="btn sm" data-act="ai" data-id="'+esc(o.id)+'">'+esc(t('ai_register'))+'</button>')+
       (delAct?'<button class="btn sm danger" data-act="'+delAct+'" data-id="'+esc(o.id)+'">'+esc(t('del'))+'</button>':'')+
+      favChipHtml(o,fk)+
+      '<button class="btn sm" data-act="share-item" data-fav="'+esc(fk)+'" title="'+esc(t('ret_share_item'))+'">'+esc(t('ret_share_item'))+'</button>'+
     '</div></article>';
 }
 function renderCards(){
@@ -29437,10 +30041,11 @@ function renderCards(){
     if(q&&hay.indexOf(q)<0)return false;
     if(rg&&o.region!==rg)return false;
     if(cd&&String(o.cadence||'').indexOf(cd)<0)return false;
+    if(activePreset&&!presetMatch(o,activePreset))return false;
     return statusFilterOK(o,st,recs);
   });
   sortList(list,sort);
-  document.getElementById('cards').innerHTML=list.length?list.map(function(o){return cardHtml(o,recs);}).join(''):'<div class="empty">'+esc(t('empty_offers'))+'</div>';
+  document.getElementById('cards').innerHTML=list.length?list.map(function(o){return cardHtml(o,recs,'offers');}).join(''):'<div class="empty">'+esc(t('empty_offers'))+'</div>';
 }
 function renderResources(){
   var q=(document.getElementById('res-search').value||'').trim().toLowerCase();
@@ -29454,7 +30059,7 @@ function renderResources(){
     return statusFilterOK(o,st,recs);
   });
   sortList(list,sort);
-  document.getElementById('res-cards').innerHTML=list.length?list.map(function(o){return cardHtml(o,recs);}).join(''):'<div class="empty">'+esc(t('empty_res'))+'</div>';
+  document.getElementById('res-cards').innerHTML=list.length?list.map(function(o){return cardHtml(o,recs,'resources');}).join(''):'<div class="empty">'+esc(t('empty_res'))+'</div>';
 }
 function fillGithubLanguages(){
   var langs={};
@@ -30403,10 +31008,119 @@ if(window.MutationObserver){
     }
   }).observe(document.documentElement,{childList:true,subtree:true});
 }
+/* ============ 留存功能：回访提示 / 到期预警 / 我的清单 / 场景预设 ============ */
+var activePreset='', favoritesFilter='all', visitBaseline='';
+function todayStr(){var d=new Date(),p=function(n){return String(n).padStart(2,'0');};return d.getFullYear()+'-'+p(d.getMonth()+1)+'-'+p(d.getDate());}
+function getFavs(){var v=load(K_FAVS,{});return v&&typeof v==='object'&&!Array.isArray(v)?v:{};}
+function saveFavs(v){save(K_FAVS,v||{});}
+function favKeyOf(o,board){return (board==='res'?'res:':'offer:')+String(o.id||o.provider||'');}
+function findFavItem(key){
+  var os=(DATA.offers||[]).concat(getCustom()), rs=(DATA.resources||[]).concat(getCustomRes());
+  for(var i=0;i<os.length;i++){if('offer:'+String(os[i].id)===key)return {item:os[i],board:'offers'};}
+  for(var j=0;j<rs.length;j++){if('res:'+String(rs[j].id)===key)return {item:rs[j],board:'resources'};}
+  return null;
+}
+function favChipHtml(o,key){
+  var f=getFavs()[key], on=!!f;
+  return '<button type="button" class="btn sm fav-btn'+(on?' fav-on':'')+'" data-act="fav" data-fav="'+esc(key)+'" aria-pressed="'+(on?'true':'false')+'" title="'+esc(t(on?'ret_fav_del':'ret_fav_add'))+'">'+(on?'★':'☆')+'</button>';
+}
+function lastVisitDate(){try{return localStorage.getItem(K_VISIT)||'';}catch(e){return '';}}
+function markVisit(){try{localStorage.setItem(K_VISIT,todayStr());}catch(e){}}
+function updatedSince(dstr){
+  var fields={offers:'discoveredAt',resources:'discoveredAt',githubTrending:'discoveredAt',skills:'discoveredAt',tutorials:'discoveredAt',monetization:'discoveredAt',news:'date',projects:'addedAt',airdrops:'addedAt'};
+  var base=dstr||todayStr(), n=0;
+  Object.keys(fields).forEach(function(k){
+    (DATA[k]||[]).forEach(function(it){
+      var v=String((it&&it[fields[k]])||'').slice(0,10);
+      if(v&&v>=base)n++;
+    });
+  });
+  return n;
+}
+function endingSoonCount(){
+  var items=(DATA.offers||[]).concat(getCustom()).concat(DATA.resources||[]).concat(getCustomRes());
+  var n=0;
+  items.forEach(function(o){var d=daysLeft(o.deadline);if(d!==null&&d>=0&&d<=7&&!isExpired(o))n++;});
+  (DATA.airdrops||[]).forEach(function(a){var d=daysLeft(a.deadline);if(d!==null&&d>=0&&d<=7)n++;});
+  return n;
+}
+function renderDailyBanner(){
+  var el=document.getElementById('daily-banner');if(!el)return;
+  var last=lastVisitDate()||todayStr(), upd=updatedSince(last), end=endingSoonCount();
+  visitBaseline=last;
+  var hadVisit=!!lastVisitDate();
+  var txt=hadVisit?t('ret_banner_new').replace('{n}',upd):t('ret_banner_first').replace('{n}',upd);
+  el.innerHTML=
+    (upd?'<div class="db-card"><div class="db-txt">'+txt+'</div><button type="button" class="btn sm" data-act="db-updated">'+esc(t('ret_btn_updated'))+'</button></div>':'')+
+    (end?'<div class="db-card warn"><div class="db-txt">'+t('ret_banner_ending').replace('{n}',end)+'</div><button type="button" class="btn sm" data-act="db-ending">'+esc(t('ret_btn_ending'))+'</button></div>':'')+
+    '<div class="db-card"><div class="db-txt">'+esc(t('ret_sub_desc'))+'</div><button type="button" class="btn sm" data-act="subscribe">'+esc(t('ret_sub_btn'))+'</button></div>';
+  markVisit();
+}
+var PRESETS=[
+  {k:'',label:'ret_preset_all'},
+  {k:'fast',label:'ret_preset_fast'},
+  {k:'nocard',label:'ret_preset_nocard'},
+  {k:'cn',label:'ret_preset_cn'},
+  {k:'daily',label:'ret_preset_daily'},
+  {k:'updated',label:'ret_preset_new'}
+];
+function presetMatch(o,k){
+  var parts=[o.claimMethod,o.quota,o.requirements,o.tags,publicNotes(o.notes)];
+  var txt=parts.map(function(x){return Array.isArray(x)?x.join(' '):String(x||'');}).join(' ');
+  var region=String(o.region||''), cad=String(o.cadence||'');
+  if(k==='fast')return /免信用卡|免绑卡|无需信用卡|无需绑卡|免卡|注册即领|注册即得/.test(txt);
+  if(k==='nocard')return /免信用卡|免绑卡|无需信用卡|无需绑卡|免卡|不绑卡/.test(txt);
+  if(k==='cn')return region.indexOf('国内')>=0;
+  if(k==='daily')return /每日|每天|每\s*5\s*小时/.test(cad);
+  if(k==='updated'){var d=String(o.discoveredAt||'').slice(0,10);return d>=(visitBaseline||todayStr());}
+  return true;
+}
+function renderPresetRow(){
+  var el=document.getElementById('preset-row');if(!el)return;
+  el.innerHTML='<span class="plabel">'+esc(t('ret_preset_label'))+'</span>'+PRESETS.map(function(p){
+    return '<button type="button" class="preset'+(activePreset===p.k?' on':'')+'" data-act="preset" data-preset="'+esc(p.k)+'">'+esc(t(p.label))+'</button>';
+  }).join('');
+}
+function renderFavorites(){
+  var box=document.getElementById('fav-cards'), tabs=document.getElementById('fav-tabs'), sum=document.getElementById('fav-summary');
+  if(!box)return;
+  var favs=getFavs(), keys=Object.keys(favs), st=favoritesFilter||'all';
+  var counts={todo:0,using:0,done:0};
+  keys.forEach(function(k){var s=(favs[k]&&favs[k].state)||'todo';if(counts[s]!=null)counts[s]++;});
+  if(sum)sum.innerHTML='<div class="fs-item"><b>'+keys.length+'</b>'+esc(t('ret_nav_fav'))+'</div>'+
+    '<div class="fs-item"><b>'+counts.todo+'</b>'+esc(t('ret_fav_todo'))+'</div>'+
+    '<div class="fs-item"><b>'+counts.using+'</b>'+esc(t('ret_fav_using'))+'</div>'+
+    '<div class="fs-item"><b>'+counts.done+'</b>'+esc(t('ret_fav_done'))+'</div>';
+  if(tabs)tabs.innerHTML=[['all',''],['todo','ret_fav_todo'],['using','ret_fav_using'],['done','ret_fav_done']].map(function(x){
+    return '<button type="button" class="preset'+(st===x[0]?' on':'')+'" data-act="fav-tab" data-ftab="'+x[0]+'">'+esc(x[1]?t(x[1]):'全部')+'</button>';
+  }).join('')+(keys.length?'<button type="button" class="preset" data-act="fav-clear">'+esc(t('ret_fav_clear'))+'</button>':'');
+  var rows=[];
+  keys.forEach(function(k){
+    var f=favs[k]||{}, found=findFavItem(k);
+    if(!found)return;
+    if(st!=='all'&&((f.state||'todo')!==st))return;
+    var o=found.item, exp=isExpired(o);
+    rows.push('<div class="card fav-card'+(exp?' expired':'')+'" data-card-id="'+esc(o.id)+'">'+
+      '<div class="card-top"><span class="provider">'+esc(o.provider||o.name||'')+'</span><span class="chip">'+(found.board==='resources'?esc(t('nav_resources')):esc(t('nav_offers')))+'</span>'+(exp?'<span class="chip expired">'+esc(t('chip_expired'))+'</span>':'')+'</div>'+
+      '<div class="card-title">'+esc(o.title||o.name||'')+'</div>'+
+      (o.quota?'<div class="quota">'+esc(o.quota)+'</div>':'')+
+      (o.deadline?'<div class="meta"><span><b>'+esc(t('meta_deadline'))+'：</b>'+deadlineLabel(o)+'</span></div>':'')+
+      '<div class="fav-state-bar">'+
+        ['todo','using','done'].map(function(x){return '<button type="button" class="btn sm'+((f.state||'todo')===x?' on':'')+'" data-act="fav-state" data-fav="'+esc(k)+'" data-fstate="'+x+'">'+esc(t('ret_fav_'+x))+'</button>';}).join('')+
+        (o.url&&!exp?'<button type="button" class="btn sm primary" data-act="fav-open" data-fav="'+esc(k)+'">'+esc(t('open_site'))+'</button>':'')+
+        '<button type="button" class="btn sm" data-act="share-item" data-fav="'+esc(k)+'">'+esc(t('ret_share_item'))+'</button>'+
+        '<button type="button" class="btn sm danger" data-act="fav" data-fav="'+esc(k)+'">'+esc(t('ret_fav_del'))+'</button>'+
+      '</div></div>');
+  });
+  box.innerHTML=rows.length?rows.join(''):'<div class="empty">'+esc(t('ret_fav_empty'))+'</div>';
+}
 function render(){
   if(!window.TOKEN_WORKBENCH_DATA)loadWorkbenchData();
   renderStats();
   renderUpdTips();
+  renderDailyBanner();
+  renderPresetRow();
+  var _navFav=document.getElementById('nav-fav');if(_navFav)_navFav.textContent=String(Object.keys(getFavs()).length);
   if(currentView==='offers')renderCards();
   if(currentView==='xiaodou'){xdInit();renderXiaodou();}
   if(currentView==='resources')renderResources();
@@ -30418,6 +31132,7 @@ function render(){
   if(currentView==='projects')renderProjects();
   if(currentView==='airdrop')renderAirdrops();
   if(currentView==='profile')renderProfile();
+  if(currentView==='favorites')renderFavorites();
   if(currentView==='records')renderRecords();
   if(currentView==='patrol')renderPatrol();
   if(currentView==='log')renderLog();
@@ -30589,16 +31304,34 @@ function openModal(title,body,foot){
   document.getElementById('modal-mask').classList.add('show');
 }
 function closeModal(){document.getElementById('modal-mask').classList.remove('show');}
-function openShareModal(){
+function openShareModal(link){
+  var url=link||SHARE_URL;
   var body='<div class="share-modal">'+
     '<div class="share-qr-box"><img src="'+shareQrUrl()+'" alt="Share QR"></div>'+
     '<p class="share-desc">'+esc(t('share_desc'))+'</p>'+
-    '<div class="share-link-row"><input id="share-link-input" readonly value="'+esc(SHARE_URL)+'" aria-label="share link"></div>'+
+    '<div class="share-link-row"><input id="share-link-input" readonly value="'+esc(url)+'" aria-label="share link"></div>'+
     '<div class="share-actions">'+
       '<button class="btn primary" data-act="share-copy">'+esc(t('share_copy'))+'</button>'+
+      '<button class="btn" data-act="share-view">'+esc(t('ret_share_view'))+'</button>'+
       '<button class="btn" data-act="share-download">'+esc(t('share_download'))+'</button>'+
+      '<button class="btn" data-act="subscribe">'+esc(t('ret_sub_btn'))+'</button>'+
     '</div></div>';
   openModal(t('share_title'),body,'<button class="btn" data-act="close-modal">'+esc(t('contact_close'))+'</button>');
+}
+function openSubscribeModal(){
+  var rssUrl=SHARE_URL+'feed.xml', icsUrl=SHARE_URL+'shenji-daily.ics';
+  var body='<div class="share-modal">'+
+    '<p class="share-desc">'+esc(t('ret_sub_desc'))+'</p>'+
+    '<div class="share-link-row"><input id="sub-rss-input" readonly value="'+esc(rssUrl)+'" aria-label="RSS URL"></div>'+
+    '<div class="share-actions">'+
+      '<button class="btn primary" data-act="sub-copy-rss">'+esc(t('ret_sub_rss'))+'</button>'+
+      '<button class="btn" data-act="sub-ics">'+esc(t('ret_sub_ics'))+'</button>'+
+      '<button class="btn" data-act="sub-copy-ics">'+esc(t('ret_sub_ics_link'))+'</button>'+
+    '</div>'+
+    '<p class="share-desc" style="margin-top:6px">'+esc(t('ret_sub_hint'))+'</p>'+
+    '<div class="share-link-row"><input id="sub-ics-input" readonly value="'+esc(icsUrl)+'" aria-label="Calendar subscription URL"></div>'+
+    '</div>';
+  openModal(t('ret_sub_title'),body,'<button class="btn" data-act="close-modal">'+esc(t('contact_close'))+'</button>');
 }
 function openRecordModal(id){
   var o=findOffer(id); if(!o)return;
@@ -30788,6 +31521,48 @@ document.addEventListener('click',function(e){
   var b=e.target.closest('[data-act]'); if(!b)return;
   var act=b.dataset.act, id=b.dataset.id;
   if(e.target.id==='login-user'&&loggedIn){setView('profile');return;}
+  /* 留存功能：收藏 / 清单 / 场景预设 / 锚点分享 */
+  if(act==='fav'){
+    var fk=b.dataset.fav, fs=getFavs();
+    if(fs[fk]){delete fs[fk];toast(t('ret_toast_unfav'));}
+    else{fs[fk]={state:'todo',ts:new Date().toISOString()};toast(t('ret_toast_fav'));}
+    saveFavs(fs);render();return;
+  }
+  if(act==='fav-state'){
+    var sk=b.dataset.fav, ss=getFavs();
+    if(ss[sk]){ss[sk].state=b.dataset.fstate||'todo';ss[sk].ts=new Date().toISOString();saveFavs(ss);render();}
+    return;
+  }
+  if(act==='fav-open'){
+    var fo=findFavItem(b.dataset.fav);if(fo&&fo.item&&fo.item.url)window.open(fo.item.url,'_blank','noopener');
+    return;
+  }
+  if(act==='fav-tab'){favoritesFilter=b.dataset.ftab||'all';renderFavorites();return;}
+  if(act==='fav-clear'){
+    if(!confirm(t('ret_fav_clear_confirm')))return;
+    saveFavs({});render();return;
+  }
+  if(act==='preset'){
+    var pk=b.dataset.preset||'';
+    activePreset=(activePreset===pk&&pk)?'':pk;
+    renderPresetRow();renderCards();return;
+  }
+  if(act==='db-updated'){activePreset='updated';setView('offers');return;}
+  if(act==='db-ending'){
+    var _fs=document.getElementById('f-status'), _so=document.getElementById('f-sort');
+    if(_fs)_fs.value='ending';if(_so)_so.value='deadline';
+    activePreset='';setView('offers');return;
+  }
+  if(act==='share-item'){
+    var _favk=b.dataset.fav||'', _fi=_favk?findFavItem(_favk):null;
+    var _link=_fi?SHARE_URL+'?view='+_fi.board+'&id='+encodeURIComponent(_fi.item.id):SHARE_URL;
+    openShareModal(_link);return;
+  }
+  if(act==='share-view'){openShareModal(SHARE_URL+'?view='+encodeURIComponent(currentView));return;}
+  if(act==='subscribe'){openSubscribeModal();return;}
+  if(act==='sub-copy-rss'){var _ri=document.getElementById('sub-rss-input');copyText(_ri?_ri.value:SHARE_URL+'feed.xml');return;}
+  if(act==='sub-copy-ics'){var _ci=document.getElementById('sub-ics-input');copyText(_ci?_ci.value:SHARE_URL+'shenji-daily.ics');return;}
+  if(act==='sub-ics'){var _sa=document.createElement('a');_sa.href=SHARE_URL+'shenji-daily.ics';_sa.download='shenji-daily.ics';document.body.appendChild(_sa);_sa.click();document.body.removeChild(_sa);return;}
   /* 小豆码池 */
   if(act==='xd-refresh'){xdFetch(true);return;}
   if(act==='xd-copy'){copyText(b.dataset.code);return;}
@@ -30919,7 +31694,7 @@ document.addEventListener('click',function(e){
     openModal(t('qr_modal_title'),qbody,'<button class="btn" data-act="close-modal">'+esc(t('contact_close'))+'</button>');
   }
   else if(act==='share')openShareModal();
-  else if(act==='share-copy')copyText(SHARE_URL);
+  else if(act==='share-copy'){var _si=document.getElementById('share-link-input');copyText(_si?_si.value:SHARE_URL);}
   else if(act==='share-download'){
     var a=document.createElement('a');a.href=shareQrUrl();a.download='shenji-workbench-qr.png';
     document.body.appendChild(a);a.click();document.body.removeChild(a);
@@ -31195,6 +31970,33 @@ function bootApp(){
   applyI18n();
   var _mv=location.search.match(/[?&]view=([^&]+)/);
   if(_mv){try{var _v=decodeURIComponent(_mv[1]);if(TITLES[_v])setView(_v);}catch(e){}}
+  /* 分享直达单条：?view=<board>&id=<itemId> */
+  var _idp=location.search.match(/[?&]id=([^&]+)/);
+  if(_idp){
+    try{
+      var _want=decodeURIComponent(_idp[1]);
+      var _map={offers:(DATA.offers||[]).concat(getCustom()),resources:(DATA.resources||[]).concat(getCustomRes()),skills:allSkills(),tutorials:allTutorials(),projects:allProjects(),airdrop:allAirdrops()};
+      var _targetView='';
+      Object.keys(_map).forEach(function(_k){
+        if(_targetView)return;
+        var _hit=_map[_k].filter(function(x){return String(x.id)===_want;})[0];
+        if(_hit)_targetView=_k;
+      });
+      if(_targetView){
+        setView(_targetView);
+        setTimeout(function(){
+          var _cards=document.querySelectorAll('[data-card-id]');
+          for(var _i=0;_i<_cards.length;_i++){
+            if(_cards[_i].getAttribute('data-card-id')===_want){
+              _cards[_i].classList.add('fav-hl');
+              _cards[_i].scrollIntoView({block:'center',behavior:'smooth'});
+              break;
+            }
+          }
+        },250);
+      }
+    }catch(e){}
+  }
 
   /* 云服务启动流程：加载 SDK → 处理 OAuth 回调（微信等）→ 已登录则拉取云端数据同步 */
   updateLoginUI();
@@ -31233,8 +32035,9 @@ else requestAnimationFrame(function(){setTimeout(bootApp,0);});
   var booting=true;
   function ssGet(k){try{return sessionStorage.getItem(k);}catch(e){return null;}}
   function ssSet(k,v){try{sessionStorage.setItem(k,v);}catch(e){}}
-  if(ssGet('shenji_booted')==='1'&&!force){
-    boot.parentNode.removeChild(boot);return;
+  var reduceMotion=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if(reduceMotion||(ssGet('shenji_booted')==='1'&&!force)){
+    if(boot.parentNode)boot.parentNode.removeChild(boot);return;
   }
 
   // 电路粒子背景
@@ -31296,15 +32099,15 @@ else requestAnimationFrame(function(){setTimeout(bootApp,0);});
   enter.addEventListener('click',finish);
   skip.addEventListener('click',finish);
   document.body.style.overflow='hidden';
-  setTimeout(function(){brand.classList.add('show');},450);
-  setTimeout(function(){en.classList.add('show');},1500);
-  setTimeout(function(){typeText(slogan,t('boot_slogan'),95);},2100);
-  setTimeout(function(){loader.classList.add('show');},400);
+  setTimeout(function(){brand.classList.add('show');},100);
+  setTimeout(function(){en.classList.add('show');},320);
+  setTimeout(function(){typeText(slogan,t('boot_slogan'),45);},480);
+  setTimeout(function(){loader.classList.add('show');},120);
   timer=setInterval(function(){
-    prog+=Math.random()*7+2;
-    if(prog>=100){prog=100;clearInterval(timer);timer=null;setTimeout(function(){enter.classList.add('show');},350);}
+    prog+=Math.random()*9+7;
+    if(prog>=100){prog=100;clearInterval(timer);timer=null;enter.classList.add('show');setTimeout(finish,220);}
     fill.style.width=prog+'%';pct.textContent=Math.floor(prog)+'%';
-  },110);
+  },60);
 })();
 </script>
 </body>

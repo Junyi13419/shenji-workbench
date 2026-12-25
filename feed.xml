@@ -1,0 +1,223 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>神机 · SHENJI 每日更新</title>
+    <link>https://shenji134.cc.cd/</link>
+    <description>全网免费 Token 额度、免费云资源、GitHub 热门榜、AI 教程与 Skill、空投项目与每日资讯，每日自动更新。</description>
+    <language>zh-CN</language>
+    <lastBuildDate>Fri, 25 Dec 2026 20:21:05 +0000</lastBuildDate>
+    <pubDate>Fri, 25 Dec 2026 20:21:05 +0000</pubDate>
+    <ttl>60</ttl>
+    <atom:link href="https://shenji134.cc.cd/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[免费额度] 腾讯云 TokenHub 新人免费体验包：语言模型各赠 100 万 Token，多模态模型免费额度有效一年</title>
+      <link>https://shenji134.cc.cd/?view=offers&amp;id=of-tokenhub</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=offers&amp;id=of-tokenhub</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费额度&lt;/p&gt;&lt;p&gt;语言模型与多模态理解模型各 100 万 Token；视觉/3D 生成按积分赠送 腾讯云大模型服务平台 TokenHub 为新用户提供免费体验包，语言模型与多模态理解模型各赠 100 万 Token（有效期 1 年），混元生视频、混元生 3D 等视觉与 3D 模型按积分赠送，支持从模型广场、开通管理或首次调用三种方式领取。 在腾讯云大模型服务平台 TokenHub 模型广场点击「新用户福利免费体验」领取，或首次调用时自动领取&lt;/p&gt;&lt;p&gt;来源：https://cloud.tencent.com.cn/document/api/460/130053&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费额度] fal.ai 注册约 20 美元免费额度：图像与视频生成模型开箱即用</title>
+      <link>https://shenji134.cc.cd/?view=offers&amp;id=of-fal</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=offers&amp;id=of-fal</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费额度&lt;/p&gt;&lt;p&gt;约 $20 免费额度 fal.ai 为新注册用户赠送约 20 美元免费额度，可在模型市场调用图像生成与视频生成热门模型（如 FLUX、Hailuo 等），适合低成本体验前沿生图生视频能力。 注册 fal.ai 账户即自动获得免费额度，在模型市场直接调用 FLUX、Hailuo 等图像/视频生成模型&lt;/p&gt;&lt;p&gt;来源：https://fal.ai&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费额度] Together AI 注册最高 100 美元赠金：高速 GPU 集群调用开源与闭源模型</title>
+      <link>https://shenji134.cc.cd/?view=offers&amp;id=of-togetherai</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=offers&amp;id=of-togetherai</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费额度&lt;/p&gt;&lt;p&gt;最高 $100 赠金 Together AI 为新注册用户赠送最高 100 美元额度，可用于调用其高速 GPU 集群上的开源与闭源模型，适合做推理评测与微调实验。 注册 Together AI 账户，赠金自动入账，用于调用其高速 GPU 集群上的开源与闭源模型&lt;/p&gt;&lt;p&gt;来源：https://www.together.ai&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费资源] Hugging Face ZeroGPU：Spaces 免费共享 RTX Pro 6000 GPU 时间片</title>
+      <link>https://shenji134.cc.cd/?view=resources&amp;id=res-zerogpu</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=resources&amp;id=res-zerogpu</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费资源&lt;/p&gt;&lt;p&gt;免费账号每天约 5 分钟 GPU 配额 Hugging Face ZeroGPU 把共享高端 GPU 切成时间片：免费账号每天约 5 分钟 GPU 配额（匿名 2 分钟），可跑 RTX Pro 6000 Blackwell 48GB，适合快速体验云端 GPU 模型演示。 在 Hugging Face Spaces 中使用 ZeroGPU，运行 RTX Pro 6000 Blackwell 48GB 等 GPU 演示&lt;/p&gt;&lt;p&gt;来源：https://huggingface.co/spaces&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费资源] 腾讯云 Cloud Studio：每月 10000 分钟免费 GPU（T4 16G）云端开发环境</title>
+      <link>https://shenji134.cc.cd/?view=resources&amp;id=res-cloudstudio</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=resources&amp;id=res-cloudstudio</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费资源&lt;/p&gt;&lt;p&gt;每月 10000 分钟开发时长 + 10000 分钟 GPU（T4 16G） 腾讯云云端 IDE Cloud Studio 提供每月 10000 分钟免费开发时长与 10000 分钟 GPU 时长（T4 16G 显存 + 8 核 CPU + 32GB 内存），不限制框架，预装 Ollama/DeepSeek，浏览器内直接用 VS Code/Jupyter。 注册腾讯云 Cloud Studio，浏览器内直接使用 VS Code/Jupyter，预装 Ollama/DeepSeek&lt;/p&gt;&lt;p&gt;来源：https://cloudstudio.net&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费资源] 百度飞桨 AI Studio：每日免费 8 算力点，V100 可跑约 16 小时</title>
+      <link>https://shenji134.cc.cd/?view=resources&amp;id=res-aistudio-gpu</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=resources&amp;id=res-aistudio-gpu</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费资源&lt;/p&gt;&lt;p&gt;每天 8 算力点（高级版 GPU 约 16 小时），新用户任务另送约 100 点 百度飞桨 AI Studio 每日运行项目送 8 算力点，高级版 GPU 环境（V100 16G/32G、A100）可跑约 16 小时，新用户完成任务另送约 100 点（90 天有效），需实名认证，适合跑深度学习训练与实验。 注册百度飞桨 AI Studio，在云端 Notebook 中运行项目即可消耗算力点&lt;/p&gt;&lt;p&gt;来源：https://aistudio.baidu.com&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[GitHub 榜] 未命名资源</title>
+      <link>https://shenji134.cc.cd/?view=github</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=github</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：GitHub 榜&lt;/p&gt;&lt;p&gt;开发者 yetone 开源的 AI Agent 客户端，内置 agent 可接入主流模型提供商，支持 skills、MCP，并配有浏览器与本地记忆 开发者 yetone 开源的 Alma 是 AI Agent 客户端（herdr 的 GUI 客户端），覆盖 macOS、Windows、Linux、iPhone 与 Android，内置 agent 可接入主流模型提供商，支持 skills 与 MCP，并配有浏览器和本地记忆，MIT 协议，上线即引发关注、7 天涨星超 3500。&lt;/p&gt;&lt;p&gt;来源：https://github.com/yetone/alma&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[GitHub 榜] 未命名资源</title>
+      <link>https://shenji134.cc.cd/?view=github</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=github</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：GitHub 榜&lt;/p&gt;&lt;p&gt;独立 Rust + Metal 4.1 的 LLM 推理与服务引擎，在 Apple Silicon 上用约 23GiB 内存运行 95B MoE 模型 inferrax 是独立开发的 Rust + Metal 4.1 LLM 推理与服务引擎，专为 Apple Silicon 优化，可在约 23GiB 内存中运行 95B MoE 模型，为 Mac 本地跑大模型提供轻量推理方案，MIT 协议。&lt;/p&gt;&lt;p&gt;来源：https://github.com/erfanzar/inferrax&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[GitHub 榜] 未命名资源</title>
+      <link>https://shenji134.cc.cd/?view=github</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=github</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：GitHub 榜&lt;/p&gt;&lt;p&gt;本地优先的 macOS 电脑操作智能体，由 Gemma 和 Apple Core AI 驱动 skyfall 是本地优先的 macOS 电脑操作（computer-use）智能体，由 Gemma 模型与 Apple Core AI 驱动，可在本地完成屏幕操作与任务执行，MIT 协议，是 macOS 上本地化智能体的代表新项目。&lt;/p&gt;&lt;p&gt;来源：https://github.com/PycKamil/skyfall&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Skill 库] pstack-claude 技能</title>
+      <link>https://shenji134.cc.cd/?view=skills&amp;id=sk-pstack</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=skills&amp;id=sk-pstack</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：Skill 库&lt;/p&gt;&lt;p&gt;pstack-claude 把 Poteto 的 pstack 严格 Agent 工作流翻译为 Antigravity、Claude Code、Codex、Copilot、DeepSeek Harness、Gemini、Grok Build、Kimi Code、MiniMax Code 等 15+ 编程代理可用的插件，复现 Cursor 原生工作流原语，MIT 协议，适合跨工具统一工程规范的团队。&lt;/p&gt;&lt;p&gt;来源：https://github.com/michael-denyer/pstack-claude&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Skill 库] Chisle</title>
+      <link>https://shenji134.cc.cd/?view=skills&amp;id=sk-chisle</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=skills&amp;id=sk-chisle</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：Skill 库&lt;/p&gt;&lt;p&gt;Chisle 从三个维度削减 AI 编码代理的 Token 开销——精简表达、YAGNI 优先的代码写法与工具输出压缩，支持 Claude Code、Pi、Cursor、Codex、Gemini 等多代理，零依赖并公开包含失败用例的基准数据，MIT 协议。&lt;/p&gt;&lt;p&gt;来源：https://github.com/JayPokale/Chisle&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[Skill 库] delegate-skills</title>
+      <link>https://shenji134.cc.cd/?view=skills&amp;id=sk-delegate</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=skills&amp;id=sk-delegate</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：Skill 库&lt;/p&gt;&lt;p&gt;delegate-skills 提供「委派编码任务给独立编码代理 CLI、审查 diff、自己落地提交」的工作流，每个实现者一个代理，降低单代理上下文压力并提升审查独立性，MIT 协议，适合需要多代理分工的编码流程。&lt;/p&gt;&lt;p&gt;来源：https://github.com/amElnagdy/delegate-skills&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 教程] 微软 Generative AI for Beginners：21 堂免费开源生成式 AI 全景课</title>
+      <link>https://shenji134.cc.cd/?view=tutorials&amp;id=tut-microsoft-genai</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=tutorials&amp;id=tut-microsoft-genai</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 教程&lt;/p&gt;&lt;p&gt;来源：https://github.com/microsoft/generative-ai-for-beginners&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 教程] OpenCode v2 目标驱动工作流：/goal 与后台子代理实战教程</title>
+      <link>https://shenji134.cc.cd/?view=tutorials&amp;id=tut-opencode-goal</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=tutorials&amp;id=tut-opencode-goal</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 教程&lt;/p&gt;&lt;p&gt;来源：https://learnopencode.com/en/3-workflow/04-goal-mode&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 教程] OpenCode v2 自动化调度：/automation 定时与事件驱动工作流教程</title>
+      <link>https://shenji134.cc.cd/?view=tutorials&amp;id=tut-opencode-automation</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=tutorials&amp;id=tut-opencode-automation</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 教程&lt;/p&gt;&lt;p&gt;来源：https://learnopencode.com/en/3-workflow/05-automations&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 变现] 未命名资源</title>
+      <link>https://shenji134.cc.cd/?view=monetization</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=monetization</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 变现&lt;/p&gt;&lt;p&gt;来源：https://www.yeyulingfeng.com/a/1846276.html&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 变现] 未命名资源</title>
+      <link>https://shenji134.cc.cd/?view=monetization</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=monetization</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 变现&lt;/p&gt;&lt;p&gt;来源：https://www.yeyulingfeng.com/a/1846276.html#font-money&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 变现] 未命名资源</title>
+      <link>https://shenji134.cc.cd/?view=monetization</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=monetization</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 变现&lt;/p&gt;&lt;p&gt;来源：https://www.yeyulingfeng.com/a/1846276.html#year-recap&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 资讯] 面壁智能发布 MiniCPM-o 5.5：35B-A3B 全双工全模态智能体，移动端本地可流畅交互</title>
+      <link>https://shenji134.cc.cd/?view=news</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=news</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 资讯&lt;/p&gt;&lt;p&gt;面壁智能发布新的智能体模型 MiniCPM-o 5.5，采用 35B 总参数、A3B 激活的 MoE 架构，实现全双工全模态交互，能边看、边听、边说、边思考、边行动，对话中途可直接调用工具，并承诺开源权重，适合移动端本地部署的语音与多模态智能体场景。&lt;/p&gt;&lt;p&gt;来源：https://airebao.com/daily&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 资讯] 腾讯混元发布并开源 Hy4.1 flash：220B 参数多模态模型，OSWorld 2.1 成功率 74.9%</title>
+      <link>https://shenji134.cc.cd/?view=news</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=news</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 资讯&lt;/p&gt;&lt;p&gt;腾讯混元发布并开源新一代多模态模型 Hy4.1 flash，总参数约 220B、激活约 12B，支持文本与图像输入及 1M Token 上下文，在办公、前端编程与电脑操作能力上较前代明显提升；OSWorld 2.1 任务成功率 74.9%，已首发接入 WorkBuddy 并限时免费至 2027 年 1 月 31 日，模型权重在 Hugging Face、ModelScope 与 AtomGit 开放。&lt;/p&gt;&lt;p&gt;来源：https://huggingface.co/tencent/Hy4.1-flash&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[AI 资讯] Anthropic 发布 Opus 5.6 与 Sonnet 5.6：65 分登顶智能指数，Sonnet 成为免费默认模型</title>
+      <link>https://shenji134.cc.cd/?view=news</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=news</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：AI 资讯&lt;/p&gt;&lt;p&gt;Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，距上代约三个月。Opus 以 65 分登顶 Artificial Analysis 智能指数、领先次名 3 分，单任务成本不到对手一半；两款均支持 100 万 Token 上下文、API 定价不变，Sonnet 成为免费默认模型，主要强化编程与法律等专业工作能力。&lt;/p&gt;&lt;p&gt;来源：https://cnbc.com&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[开源项目] OpenTick</title>
+      <link>https://shenji134.cc.cd/?view=projects&amp;id=pr-opentick</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=projects&amp;id=pr-opentick</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：开源项目&lt;/p&gt;&lt;p&gt;来源：https://github.com/RitOnchain/opentick&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[开源项目] ai-pentest</title>
+      <link>https://shenji134.cc.cd/?view=projects&amp;id=pr-ai-pentest</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=projects&amp;id=pr-ai-pentest</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：开源项目&lt;/p&gt;&lt;p&gt;来源：https://github.com/khang99kl/ai-pentest&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[开源项目] magic-scraper</title>
+      <link>https://shenji134.cc.cd/?view=projects&amp;id=pr-magic-scraper</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=projects&amp;id=pr-magic-scraper</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：开源项目&lt;/p&gt;&lt;p&gt;来源：https://github.com/Abomination81/magic-scraper&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[空投项目] FLOP Network Testnet 空投</title>
+      <link>https://shenji134.cc.cd/?view=airdrop&amp;id=ad-flop</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=airdrop&amp;id=ad-flop</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：空投项目&lt;/p&gt;&lt;p&gt;通过 FLOP Chat 使用免费测试网 $FLOP 与 AI 模型对话赚取 Agent 凭证，或经测试网 faucet 领取补充额度&lt;/p&gt;&lt;p&gt;来源：https://airdropalert.com/airdrops/flop-network-testnet/&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[空投项目] Vperp 测试网</title>
+      <link>https://shenji134.cc.cd/?view=airdrop&amp;id=ad-vperp</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=airdrop&amp;id=ad-vperp</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：空投项目&lt;/p&gt;&lt;p&gt;连接钱包绑定邀请码，从 faucet 领取 1000 tUSDC，在测试网下订单并体验各类订单类型&lt;/p&gt;&lt;p&gt;来源：https://airdrops.io/vperp&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[空投项目] Gate Launchpool 第 391 期 Strato（STRATO）</title>
+      <link>https://shenji134.cc.cd/?view=airdrop&amp;id=ad-strato</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=airdrop&amp;id=ad-strato</guid>
+      <pubDate>Sat, 26 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：空投项目&lt;/p&gt;&lt;p&gt;登录 Gate 完成身份认证，进入 Launchpool 质押不低于门槛的 BTC/ETH/STRATO，每小时按质押占比发放奖励&lt;/p&gt;&lt;p&gt;来源：https://www.gate.com/zh/announcements/article/103442&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费额度] 小红书 Dots dots3-note Preview 免费调用：开放平台注册即送 API Key，恢复收费前免费</title>
+      <link>https://shenji134.cc.cd/?view=offers&amp;id=of-dots</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=offers&amp;id=of-dots</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费额度&lt;/p&gt;&lt;p&gt;单密钥默认每分钟 60 次请求、150 万 Token 小红书 dots studio 推出的 dots3-note Preview 模型，开放平台注册即可创建 API Key 免费调用，恢复收费前官方会提前在官网与开放平台告知。 在 Dots 开放平台用手机号登录并创建 API Key，直接调用 dots3-note-prev 模型&lt;/p&gt;&lt;p&gt;来源：https://dots.xiaohongshu.com&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费额度] Wafer 初创企业免费 AI 额度：获批初创可领 1000-10000 美元 AI 算力额度</title>
+      <link>https://shenji134.cc.cd/?view=offers&amp;id=of-wafer</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=offers&amp;id=of-wafer</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费额度&lt;/p&gt;&lt;p&gt;1000 - 10000 美元免费 AI 额度 Wafer 面向获批初创企业发放 1000 至 10000 美元免费 AI 额度，额度通过邮件发放，可通过兼容 OpenAI 且不保留数据的 API 评估开放模型，适合初创团队零成本跑推理验证。 用工作邮箱和公司网站在 Wafer 官网申请，获批后额度通过邮件发放，走兼容 OpenAI 且不保留数据的 API 评估开放模型&lt;/p&gt;&lt;p&gt;来源：https://www.wafer.ai&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>[免费额度] OpenAI Data Sharing 每日免费 API Token：共享数据换每日免费用量，最高每日 1100 万 Token</title>
+      <link>https://shenji134.cc.cd/?view=offers&amp;id=of-openai-datasharing</link>
+      <guid isPermaLink="true">https://shenji134.cc.cd/?view=offers&amp;id=of-openai-datasharing</guid>
+      <pubDate>Fri, 25 Dec 2026 01:00:00 +0000</pubDate>
+      <description>&lt;p&gt;板块：免费额度&lt;/p&gt;&lt;p&gt;Build 档每日最高 275 万 Token，Launch/Grow 档每日最高 1100 万 Token 符合条件的 OpenAI API 组织与 OpenAI 共享输入输出数据后，Build 档每日最高可获 275 万免费 Token，Launch 或 Grow 档每日最高 1100 万，两组额度独立计算、每天 UTC 00:00 重置，超额按标准费率计费。 在 OpenAI API 组织设置中开启输入与输出数据共享，保持账户余额为正并启用参与项目的每日免费用量资格&lt;/p&gt;&lt;p&gt;来源：https://platform.openai.com/docs/guides/data-sharing&lt;/p&gt;</description>
+    </item>
+  </channel>
+</rss>
