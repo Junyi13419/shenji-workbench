@@ -1869,44 +1869,44 @@ body.tw-modal-open{overflow:hidden}
  *   tier 100=权威, 50=推荐, 20=实用
  */
 window.TOKEN_WORKBENCH_DATA = {
-  "lastUpdated": "2026-12-26T00:57:40.698+08:00",
+  "lastUpdated": "2026-12-27T01:00:43.673+08:00",
   "nextCheck": "每日 09:00 自动搜索更新",
   "updateStats": {
     "offers": {
       "count": 3,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "resources": {
       "count": 3,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "githubTrending": {
-      "count": 3,
-      "date": "2026-12-26"
+      "count": 5,
+      "date": "2026-12-27"
     },
     "skills": {
       "count": 3,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "tutorials": {
-      "count": 3,
-      "date": "2026-12-26"
+      "count": 2,
+      "date": "2026-12-27"
     },
     "monetization": {
-      "count": 3,
-      "date": "2026-12-26"
+      "count": 1,
+      "date": "2026-12-27"
     },
     "news": {
       "count": 3,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "projects": {
       "count": 3,
-      "date": "2026-12-26"
+      "date": "2026-12-27"
     },
     "airdrops": {
-      "count": 3,
-      "date": "2026-12-26"
+      "count": 2,
+      "date": "2026-12-27"
     }
   },
   "offers": [
@@ -5490,6 +5490,81 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "Together AI 为新注册用户赠送最高 100 美元额度，可用于调用其高速 GPU 集群上的开源与闭源模型，适合做推理评测与微调实验。",
       "discoveredAt": "2026-12-26",
       "image": "img__of-togetherai.webp"
+    },
+    {
+      "id": "of-modelscope-magic",
+      "board": "offers",
+      "provider": "魔搭社区",
+      "title": "魔搭社区 API-Inference（魔粒）：每日约 270 魔粒，按次扣费跑旗舰模型",
+      "quota": "每日约 270 魔粒（登录送 200、绑定阿里云账号送 50、社区互动最多再得 20）",
+      "quotaTier": "免费层（每日刷新）",
+      "cadence": "每日续杯；短期魔粒 24 小时有效，长期魔粒 90 天有效",
+      "claimMethod": "注册魔搭社区账号，获取访问令牌（只读权限即可），OpenAI 兼容接口 base_url 填 https://api-inference.modelscope.cn/v1",
+      "url": "https://www.modelscope.cn/posts/440339",
+      "deadline": "",
+      "deadlineText": "长期活动，以魔搭官方页面为准",
+      "requirements": "注册魔搭账号并获取访问令牌；按次扣费：轻量模型 0.5 魔粒/次、主流 1 魔粒/次、旗舰 2 魔粒/次",
+      "region": "国内",
+      "source": "魔搭社区免费大模型 API 额度整理",
+      "sourceUrl": "https://www.modelscope.cn/posts/440339",
+      "tags": [
+        "免费额度",
+        "OpenAI 兼容",
+        "Qwen",
+        "每日续杯"
+      ],
+      "notes": "魔搭社区 API-Inference 采用魔粒按次扣费，每日登录与互动合计约 270 魔粒，可打约 135 次旗舰模型，支持 Qwen4-35B-A3B、DeepSeek-V4.1-Flash、GLM-5.2 等，OpenAI 兼容接口接入，适合长上下文大请求与 Agent 长链任务。",
+      "discoveredAt": "2026-12-27"
+    },
+    {
+      "id": "of-nvidia-nim",
+      "board": "offers",
+      "provider": "NVIDIA",
+      "title": "NVIDIA NIM 免费 API：免费调用 GLM-5.3 等顶级开放模型，限速 40 次/分钟",
+      "quota": "免费调用，限速约 40 次/分钟、10000 次/天，不用绑卡",
+      "quotaTier": "免费层（限速型）",
+      "cadence": "长期有效，无需绑卡",
+      "claimMethod": "注册 NVIDIA 开发者账号获取 API Key，OpenAI 兼容接口 base_url 填 https://integrate.api.nvidia.com/v1",
+      "url": "https://integrate.api.nvidia.com",
+      "deadline": "",
+      "deadlineText": "长期活动，以 NVIDIA 官方页面为准",
+      "requirements": "注册 NVIDIA 账号即可；试用条款写明仅限内部测试评估，提示词可能被收集用于改进模型，敏感数据不要发",
+      "region": "海外",
+      "source": "魔搭社区免费大模型 API 额度整理",
+      "sourceUrl": "https://www.modelscope.cn/posts/440339",
+      "tags": [
+        "免费额度",
+        "NVIDIA",
+        "GLM",
+        "无需绑卡"
+      ],
+      "notes": "NVIDIA NIM 提供免费 API 调用，可跑 GLM-5.3、GLM-5.3-Flash 等顶级开放模型，限速约 40 次/分钟、10000 次/天，不用绑卡，OpenAI 兼容接入，适合公开资料研究与脱敏代码分析，注意提示词可能被用于改进模型。",
+      "discoveredAt": "2026-12-27"
+    },
+    {
+      "id": "of-vikasit-ai",
+      "board": "offers",
+      "provider": "Vikasit AI",
+      "title": "Vikasit AI 每日送 200 万 Token，GitHub 登录即拿 Key，免绑卡",
+      "quota": "每天 200 万 tokens，仅限自家 Vikasit Nova 模型",
+      "quotaTier": "免费层（每日刷新）",
+      "cadence": "每日续杯，免绑卡",
+      "claimMethod": "用 GitHub 账号登录 Vikasit AI 开发者平台，创建 API Key 后即可调用",
+      "url": "https://vikasit.ai",
+      "deadline": "",
+      "deadlineText": "长期活动，以 Vikasit AI 官方页面为准",
+      "requirements": "GitHub 账号登录即可，无需绑卡；额度仅限 Vikasit Nova 模型调用",
+      "region": "海外",
+      "source": "apizhongzhuanzhan.com 免费 API 每日送 token 盘点",
+      "sourceUrl": "https://www.apizhongzhuanzhan.com/blog/tag/overseas-platform",
+      "tags": [
+        "免费额度",
+        "每日续杯",
+        "免绑卡",
+        "GitHub 登录"
+      ],
+      "notes": "Vikasit AI 每天免费送 200 万 tokens，仅支持自家 Vikasit Nova 模型，GitHub 登录即可拿 Key、免绑卡，OpenAI 兼容接入，适合日常推理与开发验证，是 12 月实测口径的两家每日免费额度之一。",
+      "discoveredAt": "2026-12-27"
     }
   ],
   "resources": [
@@ -8491,6 +8566,81 @@ window.TOKEN_WORKBENCH_DATA = {
       "notes": "百度飞桨 AI Studio 每日运行项目送 8 算力点，高级版 GPU 环境（V100 16G/32G、A100）可跑约 16 小时，新用户完成任务另送约 100 点（90 天有效），需实名认证，适合跑深度学习训练与实验。",
       "discoveredAt": "2026-12-26",
       "image": "img__res-aistudio-gpu.webp"
+    },
+    {
+      "id": "res-gcore-cdn",
+      "board": "resources",
+      "provider": "Gcore",
+      "title": "Gcore CDN 免费额度：每月 1TB 流量、10 亿次请求，免绑卡",
+      "quota": "每月 1TB 流量、10 亿次请求、1 万次图片优化，免费 SSL，首个域名免费 WAF",
+      "quotaTier": "免费层（按月刷新）",
+      "cadence": "每月续费，无到期日；超量自动转按量付费",
+      "claimMethod": "注册 Gcore 账号确认邮箱即可开通 CDN，添加首个域名后自动获得免费额度",
+      "url": "https://gcore.com",
+      "deadline": "",
+      "deadlineText": "长期有效，月月续，以 Gcore 官方页面为准",
+      "requirements": "注册确认邮箱即可，无需绑卡；适合面向海外访客的站点加速",
+      "region": "海外",
+      "source": "vpslu.com 免费云 CDN 边缘额度汇总",
+      "sourceUrl": "https://vpslu.com/yangmao/free-cloud-cdn-edge-roundup.html",
+      "tags": [
+        "免费 CDN",
+        "每月 1TB",
+        "免绑卡",
+        "WAF"
+      ],
+      "notes": "Gcore CDN 每月免费提供 1TB 流量、10 亿次请求与 1 万次图片优化，注册确认邮箱即可、免绑卡、月月续无到期日，含免费 SSL 与首个域名的免费 WAF，适合面向海外访客的站点多一个免费加速选择。",
+      "discoveredAt": "2026-12-27"
+    },
+    {
+      "id": "res-infinityfree",
+      "board": "resources",
+      "provider": "InfinityFree",
+      "title": "InfinityFree 免费虚拟主机：5GB 磁盘、400 个数据库，免绑卡无到期日",
+      "quota": "5GB 磁盘、400 个 MySQL 数据库、免费 SSL 与二级域名",
+      "quotaTier": "免费层（长期有效）",
+      "cadence": "无到期日，长期有效",
+      "claimMethod": "用邮箱注册 InfinityFree 账号，开通免费 PHP 虚拟主机，通过其控制面板上传网站文件",
+      "url": "https://infinityfree.com",
+      "deadline": "",
+      "deadlineText": "无到期日，长期有效，以 InfinityFree 官方页面为准",
+      "requirements": "邮箱注册即可，免绑卡；适合托管 PHP 网站、博客与小型动态站点",
+      "region": "海外",
+      "source": "vpslu.com VPS 优惠实测与羊毛",
+      "sourceUrl": "https://vpslu.com/?link=onlinedown",
+      "tags": [
+        "免费主机",
+        "免绑卡",
+        "PHP",
+        "无到期日"
+      ],
+      "notes": "InfinityFree 提供免费 PHP 虚拟主机，5GB 磁盘、400 个 MySQL 数据库、免费 SSL 与二级域名，邮箱注册免绑卡、无到期日，适合托管个人博客、小型动态站点与学习测试站点。",
+      "discoveredAt": "2026-12-27"
+    },
+    {
+      "id": "res-vertex-nodes",
+      "board": "resources",
+      "provider": "Vertex Nodes",
+      "title": "Vertex Nodes 免费 VPS：4GB 内存、2 核、50GB 硬盘的 KVM 实例",
+      "quota": "4GB 内存、2 核、50GB 硬盘 KVM VPS，另给一个 6GB 内存的 Docker 容器",
+      "quotaTier": "免费层（长期可用）",
+      "cadence": "长期可用，免绑卡但需 Discord 登录",
+      "claimMethod": "用 Discord 登录 Vertex Nodes，在控制台开通免费档 KVM VPS 实例",
+      "url": "https://vertexnodes.com",
+      "deadline": "",
+      "deadlineText": "长期可用，以 Vertex Nodes 官方页面为准",
+      "requirements": "需 Discord 登录，免绑卡；免费档只有 IPv6，公网 IPv4 需充值",
+      "region": "海外",
+      "source": "vpslu.com 免费云 CDN 边缘额度汇总",
+      "sourceUrl": "https://vpslu.com/yangmao/free-cloud-cdn-edge-roundup.html",
+      "tags": [
+        "免费 VPS",
+        "KVM",
+        "免绑卡",
+        "Discord 登录"
+      ],
+      "notes": "Vertex Nodes 免费档提供 4GB 内存、2 核、50GB 硬盘的 KVM VPS，另附 6GB 内存的 Docker 容器，免绑卡但要 Discord 登录，免费档仅 IPv6、公网 IPv4 需充值，适合需要大内存免费实例跑服务或容器的场景。",
+      "discoveredAt": "2026-12-27"
     }
   ],
   "githubTrending": [
@@ -11597,6 +11747,116 @@ window.TOKEN_WORKBENCH_DATA = {
       ],
       "notes": "skyfall 是本地优先的 macOS 电脑操作（computer-use）智能体，由 Gemma 模型与 Apple Core AI 驱动，可在本地完成屏幕操作与任务执行，MIT 协议，是 macOS 上本地化智能体的代表新项目。",
       "image": "img__gt-skyfall.webp"
+    },
+    {
+      "id": "gt-horizon",
+      "board": "githubTrending",
+      "rank": 1,
+      "period": "本周",
+      "fullName": "Thysrael/Horizon",
+      "language": "Python",
+      "stars": 19139,
+      "forks": 2676,
+      "license": "MIT",
+      "description": "用 AI 构建你专属的新闻雷达，自动生成中英双语每日简报",
+      "url": "https://github.com/Thysrael/Horizon",
+      "tags": [
+        "新闻聚合",
+        "MCP",
+        "中英双语",
+        "MIT"
+      ],
+      "notes": "Horizon 是一个 AI 驱动的新闻雷达，自动聚合信息并生成中英双语每日简报，支持 MCP、Webhook、飞书机器人等接入，MIT 协议，适合搭建个人化的每日资讯简报机器人。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__gt-horizon.webp"
+    },
+    {
+      "id": "gt-codex",
+      "board": "githubTrending",
+      "rank": 2,
+      "period": "本周",
+      "fullName": "openai/codex",
+      "language": "Rust",
+      "stars": 140133,
+      "forks": 22187,
+      "license": "Apache-2.0",
+      "description": "运行在终端里的编程智能体，Codex CLI 的开源实现",
+      "url": "https://github.com/openai/codex",
+      "tags": [
+        "编程 Agent",
+        "终端 CLI",
+        "Rust",
+        "Apache-2.0"
+      ],
+      "notes": "openai/codex 是 OpenAI 开源的终端编程智能体（Codex CLI），用 Rust 编写，在终端中运行编程 Agent，支持多模型接入、任务执行与代码生成，Apache-2.0 协议，是终端编程 Agent 方向的标杆开源项目。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__gt-codex.webp"
+    },
+    {
+      "id": "gt-litellm",
+      "board": "githubTrending",
+      "rank": 3,
+      "period": "本周",
+      "fullName": "BerriAI/litellm",
+      "language": "Python",
+      "stars": 66176,
+      "forks": 14442,
+      "license": "NOASSERTION",
+      "description": "最快最轻的 AI 网关：Rust 内核 + Python SDK，用 OpenAI 格式统一调用 100+ LLM API",
+      "url": "https://github.com/BerriAI/litellm",
+      "tags": [
+        "AI 网关",
+        "统一 API",
+        "Rust",
+        "LLM 路由"
+      ],
+      "notes": "LiteLLM 是最快的轻量 AI 网关，Rust 内核搭配 Python SDK，用 OpenAI 或原生格式统一调用 100+ LLM API（Bedrock、Azure、OpenAI、Anthropic、VertexAI、vLLM、Nvidia NIM），内置成本追踪、护栏、负载均衡与日志，适合多模型统一接入与成本管理。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__gt-litellm.webp"
+    },
+    {
+      "id": "gt-vibe-trading",
+      "board": "githubTrending",
+      "rank": 4,
+      "period": "本周",
+      "fullName": "HKUDS/Vibe-Trading",
+      "language": "Python",
+      "stars": 43873,
+      "forks": 6894,
+      "license": "MIT",
+      "description": "Vibe-Trading：你的个人交易智能体，多智能体量化交易框架",
+      "url": "https://github.com/HKUDS/Vibe-Trading",
+      "tags": [
+        "量化交易",
+        "多智能体",
+        "MCP",
+        "MIT"
+      ],
+      "notes": "Vibe-Trading 是港大数据科学实验室推出的个人交易智能体，基于多智能体协作做量化交易，集成 MCP、回测与多智能体框架，覆盖量化金融、算法交易与回测，MIT 协议，适合用 AI 智能体做量化策略研究与实盘辅助。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__gt-vibe-trading.webp"
+    },
+    {
+      "id": "gt-garak",
+      "board": "githubTrending",
+      "rank": 5,
+      "period": "本周",
+      "fullName": "NVIDIA/garak",
+      "language": "Python",
+      "stars": 13316,
+      "forks": 1953,
+      "license": "Apache-2.0",
+      "description": "LLM 漏洞扫描器，对大模型应用做安全评估与渗透测试",
+      "url": "https://github.com/NVIDIA/garak",
+      "tags": [
+        "LLM 安全",
+        "漏洞扫描",
+        "安全评估",
+        "Apache-2.0"
+      ],
+      "notes": "garak 是 NVIDIA 开源的 LLM 漏洞扫描器，针对大模型应用做安全评估与渗透测试，覆盖提示注入、越狱、数据泄露等攻击面，帮助团队在上线前发现 LLM 应用的安全弱点，Apache-2.0 协议。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__gt-garak.webp"
     }
   ],
   "skills": [
@@ -15465,6 +15725,69 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-25",
       "status": "active",
       "image": "img__sk-googlecreativelab.webp"
+    },
+    {
+      "id": "sk-gemini-demolab",
+      "board": "skills",
+      "name": "Gemini DemoLab Skills",
+      "repo": "google-gemini/demolab",
+      "category": "模型演示技能",
+      "install": "在支持 Agent Skills 的工具中加载 Gemini demolab 技能，按技能提示构建与复现 Gemini 模型演示",
+      "url": "https://github.com/google-gemini/demolab",
+      "sourceUrl": "https://github.com/google-gemini/demolab",
+      "installs": "通用 Agent Skills",
+      "tier": 50,
+      "tags": [
+        "Gemini",
+        "演示技能",
+        "JavaScript",
+        "Apache-2.0"
+      ],
+      "notes": "Gemini demolab 提供用于构建与复现 Gemini 模型演示的技能、提示词与脚本，Apache-2.0 协议，适合学习 Gemini 能力边界、快速搭建模型 Demo 原型的开发者。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__sk-gemini-demolab.webp"
+    },
+    {
+      "id": "sk-wondelai-skills",
+      "board": "skills",
+      "name": "Wondel.ai Skills",
+      "repo": "wondelai/skills",
+      "category": "商业与方法技能",
+      "install": "在 Claude Code、Codex、Cursor 等工具中加载 Wondel.ai 技能集，按书籍方法论解决商业、设计与代码问题",
+      "url": "https://github.com/wondelai/skills",
+      "sourceUrl": "https://github.com/wondelai/skills",
+      "installs": "通用 Agent Skills",
+      "tier": 50,
+      "tags": [
+        "商业方法",
+        "设计方法",
+        "代码方法",
+        "MIT"
+      ],
+      "notes": "Wondel.ai Skills 收录 67 个 Agent 技能，其中 52 个来自畅销书的专家方法论（商业、营销、UX、编程），另有 14 个引导式项目旅程，MIT 协议，适合用成熟方法论解决商业、设计与代码问题。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__sk-wondelai-skills.webp"
+    },
+    {
+      "id": "sk-awesome-llm-apps",
+      "board": "skills",
+      "name": "Awesome LLM Apps",
+      "repo": "Shubhamsaboo/awesome-llm-apps",
+      "category": "应用合集技能",
+      "install": "在支持 Agent Skills 的工具中加载 awesome-llm-apps 合集，按场景复用其中的 Agent 与 RAG 应用",
+      "url": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "sourceUrl": "https://github.com/Shubhamsaboo/awesome-llm-apps",
+      "installs": "通用 Agent Skills",
+      "tier": 50,
+      "tags": [
+        "应用合集",
+        "RAG",
+        "Agent",
+        "Apache-2.0"
+      ],
+      "notes": "Awesome LLM Apps 收录 100+ 个免费开源的 AI Agent、Agent 技能与 RAG 应用，Apache-2.0 协议，可直接复用其中的 Agent 与 RAG 应用作为技能参考，适合快速搭建 LLM 应用原型。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__sk-awesome-llm-apps.webp"
     }
   ],
   "tutorials": [
@@ -19023,6 +19346,52 @@ window.TOKEN_WORKBENCH_DATA = {
       "discoveredAt": "2026-12-26",
       "status": "active",
       "image": "img__tut-opencode-automation.webp"
+    },
+    {
+      "id": "tut-claude-code-opus56",
+      "board": "tutorials",
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 实战指南：放手派大活与 CLAUDE.md 自检",
+      "category": "Claude Code 进阶",
+      "org": "claude-cn.org",
+      "level": "进阶",
+      "format": "在线教程",
+      "lang": "中文",
+      "duration": "约 1 课时",
+      "url": "https://ai-pulse-lab.com/tips/tutorial-2135161533676003396",
+      "sourceUrl": "https://ai-pulse-lab.com/tips/tutorial-2135161533676003396",
+      "tags": [
+        "Claude Code",
+        "Opus 5.6",
+        "CLAUDE.md",
+        "实战"
+      ],
+      "tier": 50,
+      "notes": "教程梳理 Claude Opus 5.6 的实战用法，结合建筑图纸、白板草图、棋类引擎等实测场景，总结如何放手把大任务交给 Agent、用 CLAUDE.md 控制自检耗时、防止多代理盲从，以及自建 Harness 的 API 必配参数。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__tut-claude-code-opus56.webp"
+    },
+    {
+      "id": "tut-claude-code-projects",
+      "board": "tutorials",
+      "title": "Claude Code Projects 跨项目发消息（Beta）实战指南",
+      "category": "Claude Code 进阶",
+      "org": "claude-cn.org",
+      "level": "进阶",
+      "format": "在线教程",
+      "lang": "中文",
+      "duration": "约 1 课时",
+      "url": "https://www.claude-cn.org/posts/claude-code-projects-messaging",
+      "sourceUrl": "https://www.claude-cn.org/posts/claude-code-projects-messaging",
+      "tags": [
+        "Claude Code",
+        "跨项目协作",
+        "Beta",
+        "实战"
+      ],
+      "tier": 50,
+      "notes": "教程拆解 Claude Code Projects 在 2026 年 12 月上线的跨项目发消息能力（Beta）：在当前项目里可直接向另一个项目提问并带回上下文，首次访问需授权，涵盖权限边界、使用场景与注意事项，适合多项目并行协作的用户。",
+      "discoveredAt": "2026-12-27",
+      "image": "img__tut-claude-code-projects.webp"
     }
   ],
   "monetization": [
@@ -23402,6 +23771,35 @@ window.TOKEN_WORKBENCH_DATA = {
       "status": "active",
       "url": "https://www.yeyulingfeng.com/a/1846276.html#year-recap",
       "image": "img__mo-year-recap.webp"
+    },
+    {
+      "id": "mo-ai-money-handbook",
+      "board": "monetization",
+      "group": "三、资产型变现",
+      "track": "AI 副业变现手册（开源合集）",
+      "tagline": "400+ 篇程序员副业实操案例，四条入门路径从需求验证到资产沉淀",
+      "logic": "开源项目 ai-money-maker-handbook 收录 400+ 篇程序员副业实操案例与 70 篇创业问答，提炼出 AI 内容流量、卖铲子服务、平台接单、资产型产品四条路径，核心是「需求+流量+交付」组合，没收到第一笔钱前不投大额成本，适合想低成本验证 AI 副业的人。",
+      "source": "gitcode 开源项目解读",
+      "sourceUrl": "https://blog.gitcode.com/c055e03e7261e81a387948833e59e075.html",
+      "level": "路径参考",
+      "resources": [
+        {
+          "name": "项目仓库：ai-money-maker-handbook",
+          "url": "https://gitcode.com/GitHub_Trending/ai/ai-money-maker-handbook"
+        }
+      ],
+      "tools": [],
+      "tags": [
+        "AI 副业",
+        "开源合集",
+        "变现路径",
+        "实操案例"
+      ],
+      "tier": 50,
+      "notes": "ai-money-maker-handbook 是开源的 AI 副业变现手册，400+ 篇实操案例覆盖内容流量、卖铲子、平台接单、资产产品四条路径，给出「先验证需求、再放大收入、后沉淀资产」的启动顺序与 7 天启动清单，适合只会一点技术也想入局 AI 副业的人。",
+      "url": "https://blog.gitcode.com/c055e03e7261e81a387948833e59e075.html",
+      "discoveredAt": "2026-12-27",
+      "image": "img__mo-ai-money-handbook.webp"
     }
   ],
   "news": [
@@ -24991,6 +25389,33 @@ window.TOKEN_WORKBENCH_DATA = {
       "source": "CNBC",
       "image": "img__n-opus56.webp",
       "summary": "Anthropic 推出 Claude Opus 5.6 与 Sonnet 5.6，距上代约三个月。Opus 以 65 分登顶 Artificial Analysis 智能指数、领先次名 3 分，单任务成本不到对手一半；两款均支持 100 万 Token 上下文、API 定价不变，Sonnet 成为免费默认模型，主要强化编程与法律等专业工作能力。"
+    },
+    {
+      "board": "news",
+      "date": "2026-12-27",
+      "title": "至少 16 名安全研究员离开 OpenAI、Anthropic 与 DeepMind，多人转投 METR",
+      "url": "https://www.aiandtech.news/topics/anthropic",
+      "source": "AI and Tech News",
+      "image": "img__news-safety-researchers.webp",
+      "summary": "自 2026 年 2 月以来，至少 16 名安全研究员离开 OpenAI、Anthropic 与 DeepMind 三大 AI 实验室，其中多人转投独立评估机构 METR，包括 DeepMind 的 Neon Anda 与 Anthropic 的 Joe Benton。离职者称实验室推进能力的速度快于安全研究，有人直言不再确信公司让世界更好；Anthropic 已试点 14 天等待期，奥特曼呼吁设立联邦监管机构，但「谁来定速度」仍是未解难题，AI 安全监督格局正在生变。"
+    },
+    {
+      "board": "news",
+      "date": "2026-12-27",
+      "title": "加州、康涅狄格等州明年 1 月起实施新法，严管 AI 陪伴聊天机器人",
+      "url": "https://www.ozercemkelahmet.com/weekly/2026-w52",
+      "source": "AI Weekly",
+      "image": "img______________1___________AI________.webp",
+      "summary": "加州、康涅狄格等州将于 2027 年 1 月起实施新法，要求 AI 陪伴聊天机器人防范用户自残风险并主动披露自身 AI 身份，未成年人保护要求首次落到 AI 产品。这是各州对 AI 陪伴类产品监管的落地一步，也意味着 AI 陪伴应用在产品设计、风控与信息披露上需要满足新的合规门槛。"
+    },
+    {
+      "board": "news",
+      "date": "2026-12-27",
+      "title": "国家数据局称将加快 AI 数据政策，明确数据产权、收益分配与安全指引",
+      "url": "https://news.aibase.com/flash/617258357691150319",
+      "source": "AIBase",
+      "image": "img____________AI______________________.webp",
+      "summary": "国家数据局表示将加快 AI 数据政策制定，明确数据产权、收益分配与安全指引，训练数据权属将直接影响模型合规。此前中国信通院 2027 观察会上也指出，AI 发展需补上部署、组织变革与结果验证的「慢半」，企业应转向 AI 原生运营，从孤立试点走向重构业务流程，把技术真正转化为生产力。"
     }
   ],
   "projects": [
@@ -26207,6 +26632,54 @@ window.TOKEN_WORKBENCH_DATA = {
       "addedAt": "2026-12-26",
       "custom": "",
       "image": "img__pr-magic-scraper.webp"
+    },
+    {
+      "id": "pr-3fs",
+      "board": "projects",
+      "name": "3FS",
+      "url": "https://github.com/deepseek-ai/3FS",
+      "tags": [
+        "分布式文件系统",
+        "AI 基础设施",
+        "C++",
+        "MIT"
+      ],
+      "custom": "",
+      "notes": "3FS 是 DeepSeek 开源的高性能分布式文件系统，专为 AI 训练与推理工作负载设计，支持 RDMA、纠删码与 KV cache 优化，MIT 协议，是面向大模型训练与推理的存储基础设施新项目。",
+      "addedAt": "2026-12-27",
+      "image": "img__pr-3fs.webp"
+    },
+    {
+      "id": "pr-monty",
+      "board": "projects",
+      "name": "monty",
+      "url": "https://github.com/pydantic/monty",
+      "tags": [
+        "Python 沙箱",
+        "Rust",
+        "AI 代码安全",
+        "MIT"
+      ],
+      "custom": "",
+      "notes": "monty 是 pydantic 出品的用 Rust 编写的安全 Python 沙箱，专为 AI 编写的代码设计，让 AI 生成的 Python 代码在隔离环境中安全运行，MIT 协议，是 AI 编程安全运行的关键基础设施。",
+      "addedAt": "2026-12-27",
+      "image": "img__pr-monty.webp"
+    },
+    {
+      "id": "pr-reverse-api",
+      "board": "projects",
+      "name": "reverse-api-engineer",
+      "url": "https://github.com/kalil0321/reverse-api-engineer",
+      "tags": [
+        "逆向工程",
+        "API 客户端",
+        "Claude Code",
+        "MIT"
+      ],
+      "custom": "",
+      "notes": "reverse-api-engineer 能把任意网站逆向成类型化的 API 客户端，兼容 Claude Code、Codex、Cursor 与 OpenCode，让编程 Agent 直接调用从网页逆向出的接口，MIT 协议，适合为 Agent 补全无官方 API 的网站能力。",
+      "addedAt": "2026-12-27",
+      "image": "img__pr-reverse-api.webp"
     }
   ],
   "airdrops": [
@@ -27662,9 +28135,66 @@ window.TOKEN_WORKBENCH_DATA = {
       "addedAt": "2026-12-26",
       "custom": "",
       "image": "img__ad-strato.webp"
+    },
+    {
+      "id": "ad-dfusion-ai",
+      "board": "airdrops",
+      "name": "dFusion AI 测试网 Persona 积分",
+      "url": "https://testnet.dfusion.ai",
+      "chain": "测试网（Base 生态）",
+      "reward": "注册 Persona 固定奖励 10,000 分，真人验证再加 3,000 分并解锁 3 倍倍率，创建+验证最高约 22,000 分",
+      "claimMethod": "访问 testnet.dfusion.ai/persona，用邮箱注册并创建 Digital Persona，回答 Persona 问卷并给样本回答打分，注册后获固定奖励，再用 Yanez ID 做真人验证入账",
+      "deadline": "",
+      "status": "进行中",
+      "tags": [
+        "AI 知识网络",
+        "测试网",
+        "积分",
+        "免费路线"
+      ],
+      "steps": [
+        "打开 testnet.dfusion.ai/persona，点击 Create persona，用邮箱注册",
+        "回答 Persona 问卷并给生成的样本回答打分，调至符合本人说话风格",
+        "注册 Persona 获固定奖励 10,000 分",
+        "用 Yanez ID 完成真人验证再加 3,000 分并解锁 3 倍倍率"
+      ],
+      "safety": "积分为 pre-TGE 积分，官方未公布代币与兑换比例，不能当已确认空投；验证前积分为 pending 状态，Persona 条款要求 18 岁以上且内容授权不可撤销，私密内容不要上传。",
+      "custom": "",
+      "addedAt": "2026-12-27"
+    },
+    {
+      "id": "ad-zano",
+      "board": "airdrops",
+      "name": "Zano 空投任务",
+      "url": "https://airdrops.io/latest/",
+      "chain": "DeFi（多链）",
+      "reward": "完成 Quests 任务获 XP，另有推荐奖励 XP",
+      "claimMethod": "访问 airdrops.io 的 Zano 页面并跳转官方入口，注册账号、检查账户资格、登录并完成任务积累 XP",
+      "deadline": "",
+      "status": "进行中",
+      "tags": [
+        "DeFi",
+        "任务制",
+        "XP 积分",
+        "已确认"
+      ],
+      "steps": [
+        "访问 airdrops.io 的 Zano 页面并跳转官方入口",
+        "注册账号并检查账户资格",
+        "登录后完成 Quests 任务积累 XP",
+        "关注官方规则等待后续空投分配"
+      ],
+      "safety": "任务积分不保证最终空投，DeFi 项目存在市场与规则变动风险，参与前核对官方规则，不投入资金。",
+      "custom": "",
+      "addedAt": "2026-12-27"
     }
   ],
   "updateLog": [
+    {
+      "date": "2026-12-27",
+      "summary": "2026-12-27 全板块更新：新增 25 条、原地更新 0 条（offers +3、resources +3、githubTrending +5、skills +3、tutorials +2、monetization +1、news +3、projects +3、airdrops +2），首轮写入后自检修正 1 条教程 url 去重合并与 1 条变现条目字段。",
+      "source": "全网搜索（WebSearch/WebFetch，官方页面与近 30 天信息）"
+    },
     {
       "date": "2026-12-26",
       "summary": "2026-12-26 全板块更新：新增 2 条、原地更新 25 条（offers +3、resources +3、githubTrending +3、skills +3、tutorials +3、monetization +3、news +3、projects +3、airdrops +3），新条目字段补全。",
