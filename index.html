@@ -1317,6 +1317,11 @@ body.tw-modal-open{overflow:hidden}
 
 /* 头部工具区 */
 .header-tools{display:flex;align-items:center;gap:8px;flex:none}
+.hdr-blog{height:36px;padding:0 11px;display:inline-flex;align-items:center;gap:6px;
+  border:1px solid rgba(88,214,196,.34);border-radius:9px;background:rgba(88,214,196,.1);
+  color:var(--mint);text-decoration:none;font-size:12px;font-weight:600;white-space:nowrap;transition:.18s}
+.hdr-blog:hover{border-color:rgba(88,214,196,.7);background:rgba(88,214,196,.18);transform:translateY(-1px)}
+.hdr-blog svg{width:15px;height:15px;flex:none}
 .site-header .admin-entry{
   width:auto;height:36px;margin:0;padding:0 10px;display:flex;align-items:center;gap:7px;
   border:1px solid rgba(212,175,55,.28);border-radius:9px;background:var(--accent-soft);
@@ -1353,6 +1358,8 @@ body.tw-modal-open{overflow:hidden}
 .sj-btn-gold:hover{transform:translateY(-2px);filter:brightness(1.06)}
 .sj-btn-ghost{border:1px solid var(--border);color:var(--text);background:rgba(16,20,29,.6)}
 .sj-btn-ghost:hover{border-color:var(--gold-2);color:var(--gold-2)}
+.sj-btn-jade{border:1px solid rgba(88,214,196,.42);color:var(--mint);background:rgba(88,214,196,.09);text-decoration:none}
+.sj-btn-jade:hover{border-color:rgba(88,214,196,.8);background:rgba(88,214,196,.17);transform:translateY(-2px)}
 .sj-arr{display:inline-block;transition:transform .2s}
 .sj-btn:hover .sj-arr{transform:translateX(3px)}
 .sj-hero-contacts{display:flex;align-items:center;gap:9px;flex-wrap:wrap;margin-top:26px}
@@ -1391,9 +1398,30 @@ body.tw-modal-open{overflow:hidden}
 .main .topbar .brand-bar{display:none}
 .site-footer{border-top:1px solid var(--border-soft);background:linear-gradient(180deg,#0b0e15,#080a0f);padding:26px 0 40px}
 .site-footer .brand-banner{display:block;width:min(100%,1080px);margin:0 auto 26px;border-radius:10px;border:1px solid rgba(212,175,55,.22);box-shadow:0 12px 32px rgba(0,0,0,.35)}
+/* 更多站点（博客同款卡片，与博客站互链） */
+.sj-more-sites{margin:0 0 30px}
+.sj-more-head{display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;margin-bottom:14px}
+.sj-more-head>span{font-size:10px;letter-spacing:2.6px;color:var(--mint)}
+.sj-more-head h2{font-size:20px;color:var(--text);font-weight:700}
+.sj-more-head p{font-size:12px;color:var(--dim)}
+.sj-site-card{display:flex;align-items:flex-start;gap:16px;max-width:640px;padding:18px 20px;
+  border:1px solid rgba(212,175,55,.2);border-radius:12px;background:linear-gradient(135deg,rgba(16,20,29,.95),rgba(11,14,21,.95));
+  text-decoration:none;transition:.22s}
+.sj-site-card:hover{transform:translateY(-3px);border-color:rgba(212,175,55,.48);box-shadow:0 18px 38px rgba(0,0,0,.4)}
+.sj-site-glyph{flex:none;width:46px;height:46px;border-radius:10px;display:flex;align-items:center;justify-content:center;
+  font-family:var(--sj-serif);font-size:22px;color:var(--gold-2);background:rgba(212,175,55,.1);border:1px solid rgba(212,175,55,.28)}
+.sj-site-body{display:flex;flex-direction:column;gap:6px;min-width:0}
+.sj-site-meta{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.sj-site-tag{font-size:10px;padding:2px 8px;border-radius:999px;background:rgba(88,214,196,.13);color:var(--mint);border:1px solid rgba(88,214,196,.28)}
+.sj-site-en{font-size:10px;letter-spacing:1.6px;color:var(--dim)}
+.sj-site-name{font-size:16px;color:var(--text);font-weight:700}
+.sj-site-desc{font-size:12px;line-height:1.6;color:var(--muted)}
+.sj-site-more{font-size:12px;color:var(--gold-2);margin-top:2px}
+.sj-site-more .arr{display:inline-block;transition:transform .2s}
+.sj-site-card:hover .sj-site-more .arr{transform:translateX(4px)}
 .site-footer .side-foot{
-  display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
-  margin-top:0;padding:0;border-top:none;background:none;color:var(--dim);font-size:12px;
+  position:static;display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;
+  margin-top:22px;padding:18px 0 0;border-top:1px solid var(--border-soft);background:none;color:var(--dim);font-size:12px;
 }
 .site-footer .side-foot::before{display:none}
 .site-footer .contact-box{display:flex;align-items:center;gap:16px;flex-wrap:wrap;margin:0;padding:0;border:none}
@@ -1416,6 +1444,11 @@ body.tw-modal-open{overflow:hidden}
   }
   .site-header.nav-open .nav{display:flex}
   .site-header .admin-entry .ae-txt{display:none}
+  .hdr-blog span{display:none}
+  .hdr-blog{padding:0 10px}
+  .sj-more-head h2{font-size:17px}
+  .sj-site-card{padding:14px}
+  .sj-site-glyph{width:38px;height:38px;font-size:18px}
   .sj-hero{min-height:340px}
   .sj-hero-inner{padding:44px 0 76px}
   .sj-hero .hero-tags{left:16px;bottom:16px;gap:7px}
@@ -1492,6 +1525,10 @@ body.tw-modal-open{overflow:hidden}
         <button type="button" data-view="admin"><span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span><span data-i18n="nav_admin">管理系统</span></button>
       </nav>
       <div class="header-tools">
+        <a class="hdr-blog" href="https://blog134.cc.cd/" target="_blank" rel="noopener" title="神机 · SHENJI 博客（新窗口打开）" aria-label="神机 SHENJI 博客（新窗口打开）">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4.5A2.5 2.5 0 0 1 6.5 2H20v18H6.5A2.5 2.5 0 0 0 4 22V4.5z"/><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M8 7h8M8 10h5"/></svg>
+          <span>我的博客</span>
+        </a>
         <button type="button" class="admin-entry" id="admin-entry" data-act="admin-entry" title="管理系统">
           <span class="ae-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
           <span class="ae-txt"><b data-i18n="nav_admin">管理系统</b><small data-i18n="admin_entry_sub">管理员入口 · 需验证</small></span>
@@ -1518,6 +1555,7 @@ body.tw-modal-open{overflow:hidden}
       <div class="sj-hero-actions">
         <a class="sj-btn sj-btn-gold" href="#stats">浏览资源 <span class="sj-arr">→</span></a>
         <button type="button" class="sj-btn sj-btn-ghost" data-act="subscribe">订阅每日更新</button>
+        <a class="sj-btn sj-btn-jade" href="https://blog134.cc.cd/" target="_blank" rel="noopener">我的博客 <span class="sj-arr">↗</span></a>
       </div>
       <div class="sj-hero-contacts" aria-label="联系方式快捷入口">
         <span class="sj-hero-contacts-label">联系我</span>
@@ -2008,6 +2046,18 @@ body.tw-modal-open{overflow:hidden}
   <!-- ===== 页脚（保留原左下角联系信息全部绑定） ===== -->
   <footer class="site-footer">
     <div class="sj-container">
+      <div class="sj-more-sites" aria-label="更多站点">
+        <div class="sj-more-head"><span>MORE SITES</span><h2>更多站点</h2><p>除了本站，这些地方也有我整理的内容</p></div>
+        <a class="sj-site-card" href="https://blog134.cc.cd/" target="_blank" rel="noopener">
+          <span class="sj-site-glyph" aria-hidden="true">文</span>
+          <span class="sj-site-body">
+            <span class="sj-site-meta"><span class="sj-site-tag">原创 · 教程 · 随笔</span><span class="sj-site-en">SHENJI BLOG</span></span>
+            <strong class="sj-site-name">神机 · SHENJI 博客</strong>
+            <span class="sj-site-desc">分享经过筛选的实用资源、效率工具与上手教程，记录传统文化与玄学里的趣味知识，也聊聊 GitHub 上那些值得关注的开源项目。</span>
+            <span class="sj-site-more">访问站点 <span class="sj-arr">→</span></span>
+          </span>
+        </a>
+      </div>
       <img class="brand-banner" src="assets/brand-banner.webp" alt="神机 SHENJI 品牌横幅" width="1800" height="600" loading="lazy">
       <div class="side-foot">
         <div class="contact-box">
