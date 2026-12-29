@@ -1507,7 +1507,7 @@ body.tw-modal-open{overflow:hidden}
   <!-- ===== Hero 品牌主视觉（复用博客同款视觉资产） ===== -->
   <section class="sj-hero" aria-label="品牌主视觉">
     <div class="sj-hero-media" aria-hidden="true">
-      <img class="sj-hero-visual" src="assets/hero-banner.png" alt="神机 SHENJI 品牌主视觉" width="2000" height="1126" fetchpriority="high">
+      <img class="sj-hero-visual" src="assets/hero-banner.webp" alt="神机 SHENJI 品牌主视觉" width="2000" height="1126" fetchpriority="high">
       <div class="sj-hero-fade"></div>
     </div>
     <div class="sj-container sj-hero-inner">
@@ -2008,7 +2008,7 @@ body.tw-modal-open{overflow:hidden}
   <!-- ===== 页脚（保留原左下角联系信息全部绑定） ===== -->
   <footer class="site-footer">
     <div class="sj-container">
-      <img class="brand-banner" src="assets/brand-banner.png" alt="神机 SHENJI 品牌横幅" width="1800" height="600" loading="lazy">
+      <img class="brand-banner" src="assets/brand-banner.webp" alt="神机 SHENJI 品牌横幅" width="1800" height="600" loading="lazy">
       <div class="side-foot">
         <div class="contact-box">
           <div class="ti">联系方式</div>
@@ -34750,6 +34750,14 @@ else requestAnimationFrame(function(){setTimeout(bootApp,0);});
     fill.style.width=prog+'%';pct.textContent=Math.floor(prog)+'%';
   },60);
 })();
+</script>
+<script>
+/* 离线兜底：偶发网络抖动时由 Service Worker 回退已缓存页面，避免 ERR_FAILED 白屏 */
+if('serviceWorker' in navigator){
+  window.addEventListener('load',function(){
+    navigator.serviceWorker.register('sw.js').catch(function(){});
+  });
+}
 </script>
 </body>
 </html>
